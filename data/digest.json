@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-02",
-  "summary": "今天的条目集中在「用提示词当导演」这条主线上：先用构图逻辑和镜头描述把画面写清楚，再用分镜/镜头清单把一致性锁住，最后交给 AI 生成。剪辑侧可以学到 B-roll 复刻法、多机位自动切换和用 Claude Code 做剪辑辅助。整体属于上手就能用的工作流，不是新闻。",
+  "date": "2026-12-03",
+  "summary": "今天能学到的主线是「从提示词到镜头」：把提示词当导演功课来写，用构图逻辑而非堆词，配合运镜与镜头清单让 AI 视频可控；剪辑侧有 B-roll 复刻方法、长视频拆条流程，以及大模型调色能力的实测参照。分镜与图像迭代各有一条可照做的步骤。",
   "picks": [
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "中文实操：从复刻优秀 B-roll 入手反推 AI 生成方法，是最快建立素材审美与提示词库的路径。",
+      "why": "用「先复刻再创作」的路径练 AI B-roll，是能立刻照做的手感训练法。",
       "id": "524c8e0e12c5dce6"
     },
     {
-      "title": "How to automatically switch cameras in Final Cut Pro for your multicam podcast, in a fast and affo..",
-      "url": "https://medium.com/@autoswitcher/how-to-automatically-switch-cameras-in-final-cut-pro-for-your-multicam-podcast-in-a-fast-and-affo-77a87c829a45?source=rss------video_editing-5",
-      "why": "Final Cut Pro 多机位自动切换的具体流程，播客/访谈类长片剪辑能直接省下大量对轨时间。",
-      "id": "d61106c3e39a0912"
+      "title": "影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
+      "url": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article",
+      "why": "11 个模型集体失手的调色题，帮你判断哪些调色环节还得人工接手。",
+      "id": "e1ec392090c3aee1"
     },
     {
-      "title": "8 Claude Code Skills To Become a Better Video Editor",
-      "url": "https://tamimbuilds.medium.com/8-claude-code-skills-to-become-a-better-video-editor-498cbada3bcf?source=rss------video_editing-5",
-      "why": "把 Claude Code 技能串进剪辑流程，适合想把重复劳动（整理、命名、批处理）交给 AI 的人。",
-      "id": "63c8b5eaed51fe4f"
+      "title": "Turn a 2-Hour Video Into 10 Clips",
+      "url": "https://medium.com/@pattinghead/turn-a-2-hour-video-into-10-clips-8e318aff33a1?source=rss------video_editing-5",
+      "why": "两小时素材拆成 10 条短片的流程，直接可用在长转短的剪辑上。",
+      "id": "21568edb6eace57d"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把「提示词即导演」讲透：怎么像写分镜一样写镜头描述，是 AI 视频最核心的表达基本功。",
+      "why": "把提示词当分镜描述来写，是 AI 影视化最核心的一项可迁移技能。",
       "id": "87a34c0e0b39e005"
     },
     {
       "title": "不要用加法思维写提示词，构图逻辑更重要",
       "url": "https://www.digitaling.com/articles/1582727.html",
-      "why": "中文观点：提示词不是堆词，先定构图逻辑再加细节，能直接纠正大多数人的加法式写法。",
+      "why": "中文讲构图逻辑优先于堆词加料，纠正提示词写作的常见弯路。",
       "id": "9acc46cbdeb37daa"
     },
     {
-      "title": "AI Photoshoot Prompts for Small Clothing Brands Without a Model",
-      "url": "https://james-palm.medium.com/ai-photoshoot-clothing-brands-422ee6378024?source=rss------prompt_engineering-5",
-      "why": "无模特服装商拍提示词，布光、姿态、背景都可照搬，是电商方向最能立刻变现的 AI 创作技巧。",
-      "id": "b592978df6ffa1fa"
+      "title": "Learn AI Filmmaking Day 3 — Moving the Camera",
+      "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-3-moving-the-camera-4e719e32a144?source=rss------ai_video-5",
+      "why": "AI 电影课第三天的运镜练习，补上「怎么让镜头动起来」这一环。",
+      "id": "16df762f58b5b891"
     },
     {
-      "title": "What Actually Makes an AI Art Style Recognizable?",
-      "url": "https://medium.com/@ttrimm/what-actually-makes-an-ai-art-style-recognizable-962258cdef25?source=rss------ai_art-5",
-      "why": "拆解 AI 画面「风格可辨识」的构成要素，帮你把偶然出片变成可复现的个人视觉语言。",
-      "id": "d9d571d6dd976e9b"
+      "title": "How to Write a Shot List for an AI Video Model",
+      "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
+      "why": "给 AI 视频模型写 shot list 的实操模板，生成前先定镜头。",
+      "id": "f08d2875189be053"
     },
     {
-      "title": "The Prompt Is the Storyboard: How I Direct AI Video Scenes for Gulf Brands",
-      "url": "https://medium.com/@yehyamofed/the-prompt-is-the-storyboard-how-i-direct-ai-video-scenes-for-gulf-brands-1088eb7916bc?source=rss------video_production-5",
-      "why": "把提示词当成分镜表来写，用商业项目实战讲清 AI 场景调度的顺序与节奏。",
-      "id": "163b87eae2b40afb"
+      "title": "100+ AI Image Effect Prompts for Photos",
+      "url": "https://medium.com/@vireongrowth/100-ai-image-effect-prompts-for-photos-9598605c048b?source=rss------prompt_engineering-5",
+      "why": "100+ 图像效果提示词可当素材库，按效果反查写法。",
+      "id": "086fbf6b8c343aa2"
     },
     {
-      "title": "How to Storyboard a Phone Call in a Short Drama",
-      "url": "https://medium.com/@youzhenzuoteng843/how-to-storyboard-a-phone-call-in-a-short-drama-6f39d9738b4b?source=rss------storyboarding-5",
-      "why": "短剧里最难拍的电话戏怎么分镜，正反打与画外音的画法可直接套用到 AI 短剧。",
-      "id": "b4ffbe59681c6a9e"
+      "title": "How to Break Up a Monolithic AI Agent Prompt",
+      "url": "https://medium.com/@flowia.smart/how-to-break-up-a-monolithic-ai-agent-prompt-ecb65a79c247?source=rss------prompt_engineering-5",
+      "why": "拆分巨型提示词的方法，适合把复杂创作流程拆成可控步骤。",
+      "id": "8b81d2f8f9eb789b"
     },
     {
-      "title": "How to Turn Your Photo into a Fortnite Infinite Skin with AI",
-      "url": "https://allaiprompt.medium.com/how-to-turn-your-photo-into-a-fortnite-infinite-skin-with-ai-5c95a0364a30?source=rss------ai_art-5",
-      "why": "照片转游戏皮肤的完整教程，是练习垫图+风格迁移提示词的轻量练手项目。",
-      "id": "0a73cdda9e1c1b94"
+      "title": "Found One Great NovelAI Image in 200? How to Build on It Instead of Starting Over",
+      "url": "https://medium.com/@xauusdrucy/found-one-great-novelai-image-in-200-how-to-build-on-it-instead-of-starting-over-fd14fc5659d4?source=rss------ai_art-5",
+      "why": "200 张里挑出一张好图后如何迭代放大，而不是每次重开盲抽。",
+      "id": "482aadeb43fc1d78"
     }
   ]
 }
