@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-03",
-  "summary": "今天能学到的主线是「从提示词到镜头」：把提示词当导演功课来写，用构图逻辑而非堆词，配合运镜与镜头清单让 AI 视频可控；剪辑侧有 B-roll 复刻方法、长视频拆条流程，以及大模型调色能力的实测参照。分镜与图像迭代各有一条可照做的步骤。",
+  "date": "2026-12-04",
+  "summary": "今天的条目集中在「提示词即导演」这条主线：把构图逻辑、镜头描述、运镜写进提示词，用分镜和镜头清单把生成前置，能显著减少废片。剪辑侧可以学到 AI B-roll 的复刻式练法，以及「先有 60 秒故事再谈素材」的节奏思路。另有一条角色一致性的实测教程，直接可用于整片或短剧的素材生产。",
   "picks": [
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "用「先复刻再创作」的路径练 AI B-roll，是能立刻照做的手感训练法。",
+      "why": "用「复刻现成 B-roll」的方式倒推 AI 生成流程，是可以立刻上手的练习法。",
       "id": "524c8e0e12c5dce6"
     },
     {
-      "title": "影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
-      "url": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article",
-      "why": "11 个模型集体失手的调色题，帮你判断哪些调色环节还得人工接手。",
-      "id": "e1ec392090c3aee1"
+      "title": "Learn AI Filmmaking Day 5 — Editing Inside the Prompt",
+      "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-5-editing-inside-the-prompt-a00050fe7a85?source=rss------ai_video-5",
+      "why": "把剪辑思路前置到提示词里，讲清哪些节奏与转场该在生成阶段就定下来。",
+      "id": "7cbb408ba5ddf5f0"
     },
     {
-      "title": "Turn a 2-Hour Video Into 10 Clips",
-      "url": "https://medium.com/@pattinghead/turn-a-2-hour-video-into-10-clips-8e318aff33a1?source=rss------video_editing-5",
-      "why": "两小时素材拆成 10 条短片的流程，直接可用在长转短的剪辑上。",
-      "id": "21568edb6eace57d"
-    },
-    {
-      "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
-      "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把提示词当分镜描述来写，是 AI 影视化最核心的一项可迁移技能。",
-      "id": "87a34c0e0b39e005"
+      "title": "Your Travel Video Doesn’t Need Better Footage. It Needs a 60-Second Story.",
+      "url": "https://medium.com/@picksavvylab/your-travel-video-doesnt-need-better-footage-it-needs-a-60-second-story-5d8f408a9d8d?source=rss------video_editing-5",
+      "why": "旅行片的问题不在素材而在结构，这条给出 60 秒叙事的取舍方法，可直接套用到成片剪辑。",
+      "id": "8113daee05b60f3a"
     },
     {
       "title": "不要用加法思维写提示词，构图逻辑更重要",
       "url": "https://www.digitaling.com/articles/1582727.html",
-      "why": "中文讲构图逻辑优先于堆词加料，纠正提示词写作的常见弯路。",
+      "why": "反对堆砌形容词，主张用构图逻辑写提示词，是中文语境里少见的实操视角。",
       "id": "9acc46cbdeb37daa"
+    },
+    {
+      "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
+      "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
+      "why": "把镜头描述当成导演工作来写，给出可复用的分镜式提示词句式。",
+      "id": "87a34c0e0b39e005"
     },
     {
       "title": "Learn AI Filmmaking Day 3 — Moving the Camera",
       "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-3-moving-the-camera-4e719e32a144?source=rss------ai_video-5",
-      "why": "AI 电影课第三天的运镜练习，补上「怎么让镜头动起来」这一环。",
+      "why": "专门讲怎么让镜头「动」起来，运镜关键词与运动逻辑一次说清。",
       "id": "16df762f58b5b891"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "给 AI 视频模型写 shot list 的实操模板，生成前先定镜头。",
+      "why": "生成前先写镜头清单，是把废片率降下来的最直接一步。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "100+ AI Image Effect Prompts for Photos",
-      "url": "https://medium.com/@vireongrowth/100-ai-image-effect-prompts-for-photos-9598605c048b?source=rss------prompt_engineering-5",
-      "why": "100+ 图像效果提示词可当素材库，按效果反查写法。",
-      "id": "086fbf6b8c343aa2"
+      "title": "10 AI Product Shoots, Every Error Logged: What Went Wrong and the Fix (ExpertEx)",
+      "url": "https://medium.com/@ahmedhamdise/10-ai-product-shoots-every-error-logged-what-went-wrong-and-the-fix-expertex-ae398ee0a9bc?source=rss------prompt_engineering-5",
+      "why": "10 次 AI 产品拍摄的错误日志与修复方案，踩坑清单比教程更省时间。",
+      "id": "adca0c53b8158969"
     },
     {
-      "title": "How to Break Up a Monolithic AI Agent Prompt",
-      "url": "https://medium.com/@flowia.smart/how-to-break-up-a-monolithic-ai-agent-prompt-ecb65a79c247?source=rss------prompt_engineering-5",
-      "why": "拆分巨型提示词的方法，适合把复杂创作流程拆成可控步骤。",
-      "id": "8b81d2f8f9eb789b"
+      "title": "From User Preferences to AI-Generated Travel Plans: Understanding Prompt Engineering with Google…",
+      "url": "https://medium.com/@NimashaGamage/from-user-preferences-to-ai-generated-travel-plans-understanding-prompt-engineering-with-google-f143a7faf800?source=rss------prompt_engineering-5",
+      "why": "从用户偏好到成品的提示词拆解，适合用来搭自己的提示词模板。",
+      "id": "0e909b96c9746491"
     },
     {
-      "title": "Found One Great NovelAI Image in 200? How to Build on It Instead of Starting Over",
-      "url": "https://medium.com/@xauusdrucy/found-one-great-novelai-image-in-200-how-to-build-on-it-instead-of-starting-over-fd14fc5659d4?source=rss------ai_art-5",
-      "why": "200 张里挑出一张好图后如何迭代放大，而不是每次重开盲抽。",
-      "id": "482aadeb43fc1d78"
+      "title": "How to Keep the Same Character Across Images in Nano Banana (6 Tests That Help)",
+      "url": "https://medium.com/@MR.Insight/how-to-keep-the-same-character-across-images-in-nano-banana-6-tests-that-help-8c6826a9bfc5?source=rss------ai_art-5",
+      "why": "6 组对照测试讲 Nano Banana 的角色一致性，短剧与连载图直接可用。",
+      "id": "559949d720bd8b28"
     }
   ]
 }
