@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-06",
-  "summary": "今天可学的核心是「把提示词当导演功课」：先想清构图与镜头描述，再用分镜、镜头清单把 AI 视频拆成可执行的小步；剪辑侧有调色思路和 B-roll 复刻法可直接照做；另有一条手作质感的 AI 微缩模型教程，适合练细节控制。",
+  "date": "2026-12-07",
+  "summary": "今天的内容集中在「把想法变成可拍、可生成的画面」：先用动作、构图和揭示顺序写好提示词，再把脚本拆成分镜与镜头清单，最后进入剪辑节奏与关键帧。剪辑侧还能学到 AI B-roll 的复刻方法和时间线关键帧逻辑，另外有一条把一句话变成剪辑的国产工作流可以参考。",
   "picks": [
     {
-      "title": "不要用加法思维写提示词，构图逻辑更重要",
-      "url": "https://www.digitaling.com/articles/1582727.html",
-      "why": "讲构图逻辑优先于堆提示词，中文短文，能立刻改掉\"形容词加法\"的坏习惯。",
-      "id": "9acc46cbdeb37daa"
+      "title": "让 AI 做好 B-roll，我决定先从复刻开始",
+      "url": "https://www.woshipm.com/ai/6470298.html",
+      "why": "中文实操：用「复刻」拆解优秀 B-roll，把 AI 生成素材接到真实剪辑节奏上。",
+      "id": "524c8e0e12c5dce6"
+    },
+    {
+      "title": "Two keyframes, one sunrise: the timeline explained",
+      "url": "https://medium.com/@shinojcm01/two-keyframes-one-sunrise-the-timeline-explained-7fac6228d71a?source=rss------motion_design-5",
+      "why": "用日出两个关键帧讲清时间线逻辑，适合补上关键帧与变速的基础手感。",
+      "id": "553022177acd5738"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把镜头描述拆成可套用的写法（景别、机位、运动、光），是提示词即导演的实操范本。",
+      "why": "把「提示词即导演」讲透：如何写出带景别、机位与运动的镜头描述。",
       "id": "87a34c0e0b39e005"
     },
     {
-      "title": "I stopped running every scene myself. Claude projects gave me a first AD.",
-      "url": "https://medium.com/@LakshmiNarayana_U/i-stopped-running-every-scene-myself-claude-projects-gave-me-a-first-ad-f9bec99e5908?source=rss------filmmaking-5",
-      "why": "用 Claude 项目当副导演管场记与连续性，单人拍多场景时很实用。",
-      "id": "00fa46e58e9b4681"
+      "title": "不要用加法思维写提示词，构图逻辑更重要",
+      "url": "https://www.digitaling.com/articles/1582727.html",
+      "why": "中文视角提醒别用加法堆词，先定构图逻辑再写提示词，直接提升出片率。",
+      "id": "9acc46cbdeb37daa"
+    },
+    {
+      "title": "A Better AI Video Prompt Starts With the Reveal",
+      "url": "https://medium.com/@lunaarticle/a-better-ai-video-prompt-starts-with-the-reveal-ee8c4fe888a5?source=rss------ai_video-5",
+      "why": "提出「先写揭示、再写过程」的提示词结构，让 AI 视频有悬念和镜头感。",
+      "id": "fe63b1f372f48e7b"
+    },
+    {
+      "title": "7 Prompting Techniques to Get Better ChatGPT Answers",
+      "url": "https://medium.com/code-systems/7-prompting-techniques-to-get-better-chatgpt-answers-e0ec6c96f341?source=rss------prompt_engineering-5",
+      "why": "七种通用提示技巧汇总，适合当作日常创作前的检查清单。",
+      "id": "aa0905dbd93d1230"
+    },
+    {
+      "title": "The Prompt Is the Storyboard: How I Direct AI Video Scenes for Gulf Brands",
+      "url": "https://medium.com/@yehyamofed/the-prompt-is-the-storyboard-how-i-direct-ai-video-scenes-for-gulf-brands-1088eb7916bc?source=rss------video_production-5",
+      "why": "商业项目实战：提示词本身就是分镜，看如何为品牌逐镜组织画面。",
+      "id": "163b87eae2b40afb"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "手把手教你为 AI 视频模型写镜头清单，先列后生成，成片率明显提高。",
+      "why": "手把手教你为 AI 视频模型写 shot list，分镜到生成之间的关键一步。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "How to Storyboard a Phone Call in a Short Drama",
-      "url": "https://medium.com/@youzhenzuoteng843/how-to-storyboard-a-phone-call-in-a-short-drama-6f39d9738b4b?source=rss------storyboarding-5",
-      "why": "用一场电话戏示范分镜怎么切正反打与插入镜头，短剧创作直接可用。",
-      "id": "b4ffbe59681c6a9e"
+      "title": "How to Turn AI Influencer Photos Into Videos That Dance and Talk",
+      "url": "https://medium.com/@kelvinmathenge9/how-to-turn-ai-influencer-photos-into-videos-that-dance-and-talk-59c2a6a2aab9?source=rss------ai_video-5",
+      "why": "把静态 AI 人物照片变成会跳舞、会说话的成片，流程可迁移到短剧与口播。",
+      "id": "ef6decf8ae7fe885"
     },
     {
-      "title": "Live-Action AI Film with Google Flow: Nano Banana Stills First, Then Video | Image Model Study #35",
-      "url": "https://medium.com/@iamsupcat/live-action-ai-film-with-google-flow-nano-banana-stills-first-then-video-image-model-study-35-0c64f7655bbb?source=rss------ai_video-5",
-      "why": "先用图像模型出定妆静帧再做视频的完整流程，人物一致性更容易守住。",
-      "id": "921c8513afda60a8"
-    },
-    {
-      "title": "Prompt to Context to Harness Engineering",
-      "url": "https://medium.com/@anuradhaweer/prompt-to-context-to-harness-engineering-5cf6f0e516f4?source=rss------prompt_engineering-5",
-      "why": "从提示词到上下文再到工具编排的进阶思路，帮你想清楚工作流该搭在哪一层。",
-      "id": "a2c3403e83bf7aed"
-    },
-    {
-      "title": "Color Grading in Filmmaking: How Cinematic Colours Transform Visual Storytelling",
-      "url": "https://maacbangalore.medium.com/color-grading-in-filmmaking-how-cinematic-colours-transform-visual-storytelling-d4586b401e51?source=rss------filmmaking-5",
-      "why": "从叙事角度讲调色如何塑造情绪，适合建立自己的色彩判断而不是套 LUT。",
-      "id": "26b789de7e7c2ccf"
-    },
-    {
-      "title": "让 AI 做好 B-roll，我决定先从复刻开始",
-      "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "中文实操分享，用\"复刻\"现有 B-roll 的方法练 AI 生成镜头，路子很正。",
-      "id": "524c8e0e12c5dce6"
-    },
-    {
-      "title": "How to Make AI Miniatures Look Like Real Handcrafted Models",
-      "url": "https://medium.com/@ttrimm/how-to-make-ai-miniatures-look-like-real-handcrafted-models-ed4928e4dd5e?source=rss------ai_art-5",
-      "why": "教 AI 微缩模型做出真实手作的瑕疵与质感，练材质与光线细节控制。",
-      "id": "44c66ab0d07d96ed"
+      "title": "豆包工作接入剪映插件实现一句话剪辑视频",
+      "url": "https://www.woshipm.com/ai/6502216.html",
+      "why": "一句话触发剪辑的国产工作流，可先摸清 AI 接管粗剪的边界在哪。",
+      "id": "0755764463a0891c"
     }
   ]
 }
