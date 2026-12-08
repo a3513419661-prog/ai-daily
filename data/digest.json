@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-07",
-  "summary": "今天的内容集中在「把想法变成可拍、可生成的画面」：先用动作、构图和揭示顺序写好提示词，再把脚本拆成分镜与镜头清单，最后进入剪辑节奏与关键帧。剪辑侧还能学到 AI B-roll 的复刻方法和时间线关键帧逻辑，另外有一条把一句话变成剪辑的国产工作流可以参考。",
+  "date": "2026-12-08",
+  "summary": "今天的内容偏向「把提示词当导演功课来做」：用镜头描述、构图逻辑和运镜设计来写提示，而不是堆关键词；剪辑侧重点在 B-roll 的复刻方法和高留存节奏设计。另外补了分镜到镜号清单、带对白的动态分镜（animatic）两种前置预演方法，以及一条 Premiere 调色入门可以作为基础功课。",
   "picks": [
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "中文实操：用「复刻」拆解优秀 B-roll，把 AI 生成素材接到真实剪辑节奏上。",
+      "why": "从复刻已有成片入手打磨 AI B-roll，是能直接照做的一套练习路径。",
       "id": "524c8e0e12c5dce6"
     },
     {
-      "title": "Two keyframes, one sunrise: the timeline explained",
-      "url": "https://medium.com/@shinojcm01/two-keyframes-one-sunrise-the-timeline-explained-7fac6228d71a?source=rss------motion_design-5",
-      "why": "用日出两个关键帧讲清时间线逻辑，适合补上关键帧与变速的基础手感。",
-      "id": "553022177acd5738"
+      "title": "High-Retention YouTube Automation Strategies: Hooks, Pacing and Editing That Keep Viewers Watching",
+      "url": "https://medium.com/@ezesolwebsite/high-retention-youtube-automation-strategies-hooks-pacing-and-editing-that-keep-viewers-watching-0e9b5e95c54f?source=rss------video_editing-5",
+      "why": "讲清前 3 秒钩子、节奏切点与剪辑留人之间的关系，适合反推自己的成片。",
+      "id": "69aee522b5010f92"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把「提示词即导演」讲透：如何写出带景别、机位与运动的镜头描述。",
+      "why": "把提示词当分镜表写：景别、机位、光线、运动的描述范式，是 AI 影视化的核心基本功。",
       "id": "87a34c0e0b39e005"
     },
     {
       "title": "不要用加法思维写提示词，构图逻辑更重要",
       "url": "https://www.digitaling.com/articles/1582727.html",
-      "why": "中文视角提醒别用加法堆词，先定构图逻辑再写提示词，直接提升出片率。",
+      "why": "中文讲构图逻辑优于堆词，纠正“加法式提示词”的常见误区。",
       "id": "9acc46cbdeb37daa"
     },
     {
-      "title": "A Better AI Video Prompt Starts With the Reveal",
-      "url": "https://medium.com/@lunaarticle/a-better-ai-video-prompt-starts-with-the-reveal-ee8c4fe888a5?source=rss------ai_video-5",
-      "why": "提出「先写揭示、再写过程」的提示词结构，让 AI 视频有悬念和镜头感。",
-      "id": "fe63b1f372f48e7b"
+      "title": "Learn AI Filmmaking Day 3 — Moving the Camera",
+      "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-3-moving-the-camera-4e719e32a144?source=rss------ai_video-5",
+      "why": "专门练运镜的一节，把推拉摇移拆成可在提示词里复现的镜头运动指令。",
+      "id": "16df762f58b5b891"
     },
     {
-      "title": "7 Prompting Techniques to Get Better ChatGPT Answers",
-      "url": "https://medium.com/code-systems/7-prompting-techniques-to-get-better-chatgpt-answers-e0ec6c96f341?source=rss------prompt_engineering-5",
-      "why": "七种通用提示技巧汇总，适合当作日常创作前的检查清单。",
-      "id": "aa0905dbd93d1230"
+      "title": "How to Make a 45-Second AI Video With Sound From One Prompt (HappyWan Guide)",
+      "url": "https://medium.com/@sunluna668/how-to-make-a-45-second-ai-video-with-sound-from-one-prompt-happywan-guide-9c77db63b82c?source=rss------film_making-5",
+      "why": "单条提示词产出 45 秒带声完整片的可复用工作流，适合拆成模板。",
+      "id": "f98e217ddc933b8f"
     },
     {
-      "title": "The Prompt Is the Storyboard: How I Direct AI Video Scenes for Gulf Brands",
-      "url": "https://medium.com/@yehyamofed/the-prompt-is-the-storyboard-how-i-direct-ai-video-scenes-for-gulf-brands-1088eb7916bc?source=rss------video_production-5",
-      "why": "商业项目实战：提示词本身就是分镜，看如何为品牌逐镜组织画面。",
-      "id": "163b87eae2b40afb"
+      "title": "Claude Weak vs. Strong Prompts",
+      "url": "https://medium.com/the-money-guide/claude-weak-vs-strong-prompts-d2e1ca77364e?source=rss------prompt_engineering-5",
+      "why": "弱提示与强提示对照，能直观看出提示词里哪些信息真正起作用。",
+      "id": "7a058921b5154b09"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "手把手教你为 AI 视频模型写 shot list，分镜到生成之间的关键一步。",
+      "why": "面向 AI 视频模型的镜号清单写法，让生成前就有可执行的镜头表。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "How to Turn AI Influencer Photos Into Videos That Dance and Talk",
-      "url": "https://medium.com/@kelvinmathenge9/how-to-turn-ai-influencer-photos-into-videos-that-dance-and-talk-59c2a6a2aab9?source=rss------ai_video-5",
-      "why": "把静态 AI 人物照片变成会跳舞、会说话的成片，流程可迁移到短剧与口播。",
-      "id": "ef6decf8ae7fe885"
+      "title": "How to Make an Animatic With Dialogue Before You Generate Video",
+      "url": "https://hellobusinessdynamite.medium.com/how-to-make-an-animatic-with-dialogue-before-you-generate-video-bb34c3b18c2c?source=rss------film_making-5",
+      "why": "生成前先做带对白的动态分镜，解决 AI 视频节奏和对白不同步的老问题。",
+      "id": "e9794e83fa638eaa"
     },
     {
-      "title": "豆包工作接入剪映插件实现一句话剪辑视频",
-      "url": "https://www.woshipm.com/ai/6502216.html",
-      "why": "一句话触发剪辑的国产工作流，可先摸清 AI 接管粗剪的边界在哪。",
-      "id": "0755764463a0891c"
+      "title": "Color Mode in Adobe Premiere: Learn the Basics in 15 Minutes or Dig Deeper in an Hour",
+      "url": "https://www.provideocoalition.com/color-mode-in-adobe-premiere-learn-the-basics-in-15-minutes-or-dig-deeper-in-an-hour/",
+      "why": "Premiere 调色模式 15 分钟入门，作为调色基本功可以当天就练。",
+      "id": "d12fd6c442a8a37a"
     }
   ]
 }
