@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-08",
-  "summary": "今天的内容偏向「把提示词当导演功课来做」：用镜头描述、构图逻辑和运镜设计来写提示，而不是堆关键词；剪辑侧重点在 B-roll 的复刻方法和高留存节奏设计。另外补了分镜到镜号清单、带对白的动态分镜（animatic）两种前置预演方法，以及一条 Premiere 调色入门可以作为基础功课。",
+  "date": "2026-12-09",
+  "summary": "今天的内容集中在「用提示词当导演」这条主线上：把镜头描述、构图逻辑和分镜清单写成可执行的指令，再交给 AI 生成视频。剪辑侧的重点则是先从复刻优秀 B-roll 入手，以及在提示词阶段就完成剪辑决策。另有 AI 影像一致性的系统方法、日剧调色质感的拆解，以及一套可直接照做从零跑通 AI 视频系列的流程。",
   "picks": [
-    {
-      "title": "让 AI 做好 B-roll，我决定先从复刻开始",
-      "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "从复刻已有成片入手打磨 AI B-roll，是能直接照做的一套练习路径。",
-      "id": "524c8e0e12c5dce6"
-    },
-    {
-      "title": "High-Retention YouTube Automation Strategies: Hooks, Pacing and Editing That Keep Viewers Watching",
-      "url": "https://medium.com/@ezesolwebsite/high-retention-youtube-automation-strategies-hooks-pacing-and-editing-that-keep-viewers-watching-0e9b5e95c54f?source=rss------video_editing-5",
-      "why": "讲清前 3 秒钩子、节奏切点与剪辑留人之间的关系，适合反推自己的成片。",
-      "id": "69aee522b5010f92"
-    },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把提示词当分镜表写：景别、机位、光线、运动的描述范式，是 AI 影视化的核心基本功。",
+      "why": "把「提示词即导演」具体拆成镜头描述写法，是写 AI 视频提示词最直接可用的一课。",
       "id": "87a34c0e0b39e005"
     },
     {
       "title": "不要用加法思维写提示词，构图逻辑更重要",
       "url": "https://www.digitaling.com/articles/1582727.html",
-      "why": "中文讲构图逻辑优于堆词，纠正“加法式提示词”的常见误区。",
+      "why": "指出提示词别用加法堆形容词，要先立构图逻辑；中文讲解，改稿时立刻用得上。",
       "id": "9acc46cbdeb37daa"
     },
     {
-      "title": "Learn AI Filmmaking Day 3 — Moving the Camera",
-      "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-3-moving-the-camera-4e719e32a144?source=rss------ai_video-5",
-      "why": "专门练运镜的一节，把推拉摇移拆成可在提示词里复现的镜头运动指令。",
-      "id": "16df762f58b5b891"
+      "title": "Behind the Flat Look: The Cinematography of Japanese TV Dramas",
+      "url": "https://medium.com/@kenmuda/behind-the-flat-look-the-cinematography-of-japanese-tv-dramas-13d9694fdb77?source=rss------cinematography-5",
+      "why": "拆解日剧「扁平感」背后的布光与调色选择，学会有意控制画面的对比与层次。",
+      "id": "5d59d5e4b6c02316"
     },
     {
-      "title": "How to Make a 45-Second AI Video With Sound From One Prompt (HappyWan Guide)",
-      "url": "https://medium.com/@sunluna668/how-to-make-a-45-second-ai-video-with-sound-from-one-prompt-happywan-guide-9c77db63b82c?source=rss------film_making-5",
-      "why": "单条提示词产出 45 秒带声完整片的可复用工作流，适合拆成模板。",
-      "id": "f98e217ddc933b8f"
+      "title": "How Do You Make a Small Room Look Cinematic?",
+      "url": "https://roohdaarie.medium.com/how-do-you-make-a-small-room-look-cinematic-2ffc72c2fd01?source=rss------filmmaking-5",
+      "why": "小空间如何拍出电影感，属于马上能复用的场面调度与打光思路。",
+      "id": "f5d2993a4c361392"
     },
     {
-      "title": "Claude Weak vs. Strong Prompts",
-      "url": "https://medium.com/the-money-guide/claude-weak-vs-strong-prompts-d2e1ca77364e?source=rss------prompt_engineering-5",
-      "why": "弱提示与强提示对照，能直观看出提示词里哪些信息真正起作用。",
-      "id": "7a058921b5154b09"
+      "title": "让 AI 做好 B-roll，我决定先从复刻开始",
+      "url": "https://www.woshipm.com/ai/6470298.html",
+      "why": "从复刻现成 B-roll 入手学 AI 生成，是最务实的镜头质感训练法。",
+      "id": "524c8e0e12c5dce6"
+    },
+    {
+      "title": "Learn AI Filmmaking Day 5 — Editing Inside the Prompt",
+      "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-5-editing-inside-the-prompt-a00050fe7a85?source=rss------ai_video-5",
+      "why": "讲清「在提示词里完成剪辑」的思路，把节奏与转场决策前置到生成阶段。",
+      "id": "7cbb408ba5ddf5f0"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "面向 AI 视频模型的镜号清单写法，让生成前就有可执行的镜头表。",
+      "why": "手把手教为 AI 视频模型写镜头清单，可直接当分镜模板套用。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "How to Make an Animatic With Dialogue Before You Generate Video",
-      "url": "https://hellobusinessdynamite.medium.com/how-to-make-an-animatic-with-dialogue-before-you-generate-video-bb34c3b18c2c?source=rss------film_making-5",
-      "why": "生成前先做带对白的动态分镜，解决 AI 视频节奏和对白不同步的老问题。",
-      "id": "e9794e83fa638eaa"
+      "title": "How to Storyboard a Phone Call in a Short Drama",
+      "url": "https://medium.com/@youzhenzuoteng843/how-to-storyboard-a-phone-call-in-a-short-drama-6f39d9738b4b?source=rss------storyboarding-5",
+      "why": "短剧里打电话这种高频难拍段落的分镜解法，戏剧类创作直接受益。",
+      "id": "b4ffbe59681c6a9e"
     },
     {
-      "title": "Color Mode in Adobe Premiere: Learn the Basics in 15 Minutes or Dig Deeper in an Hour",
-      "url": "https://www.provideocoalition.com/color-mode-in-adobe-premiere-learn-the-basics-in-15-minutes-or-dig-deeper-in-an-hour/",
-      "why": "Premiere 调色模式 15 分钟入门，作为调色基本功可以当天就练。",
-      "id": "d12fd6c442a8a37a"
+      "title": "Same Girl, Same Mirror: The Consistency System Behind AI Fashion Accounts That Look Real",
+      "url": "https://medium.com/@luudinhloc/same-girl-same-mirror-the-consistency-system-behind-ai-fashion-accounts-that-look-real-eecffef7eae9?source=rss------ai_video-5",
+      "why": "拆解 AI 时尚账号做到「同人同镜」一致性的系统方法，人物连贯性难题有解。",
+      "id": "a5581f4779e2cbf7"
+    },
+    {
+      "title": "How to Run a First-Person History Series with an AI Video Skill (POV History, Step by Step)",
+      "url": "https://dev.to/carlosbergman84/how-to-run-a-first-person-history-series-with-an-ai-video-skill-pov-history-step-by-step-4n5k",
+      "why": "第一人称历史系列 AI 视频的完整分步流程，可当作练手项目的路线图。",
+      "id": "e5ad508e452a0efb"
     }
   ]
 }
