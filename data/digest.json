@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-10",
-  "summary": "今天的内容集中在「把提示词当导演语言来写」这条主线上：构图逻辑、镜头描述、运镜、分镜与镜头清单，都能直接套用到 AI 视频生成前后的流程里。剪辑侧偏向让 AI 接管 B-roll 与提示词内的剪辑决策，配合「AI 视频显廉价」的常见问题清单，可以在出片前做一轮自检。另有一条 HappyWan 实测带完整提示词，适合直接复现练手。",
+  "date": "2026-12-12",
+  "summary": "今天的内容集中在一件事上：把「导演思维」放回 AI 创作流程里。几条内容互为补充：先用构图与镜头语言写提示词，再用分镜和镜头清单把剧本拆成可执行的画面，最后用调色和 B-roll 复刻把成片质感拉齐。剪辑环节还补充了 Log 素材调色的一致性和节奏处理，适合直接照做。",
   "picks": [
     {
-      "title": "不要用加法思维写提示词，构图逻辑更重要",
-      "url": "https://www.digitaling.com/articles/1582727.html",
-      "why": "讲清提示词里构图的减法逻辑，比堆形容词更能决定画面好坏，可直接改写你现有的提示词模板。",
-      "id": "9acc46cbdeb37daa"
+      "title": "让 AI 做好 B-roll，我决定先从复刻开始",
+      "url": "https://www.woshipm.com/ai/6470298.html",
+      "why": "中文实操：从复刻一条参考 B-roll 入手，倒推 AI 生成的分镜、提示词与后期拼装流程。",
+      "id": "524c8e0e12c5dce6"
+    },
+    {
+      "title": "Five Practical Habits for More Consistent Log Footage Grades",
+      "url": "https://medium.com/@dottechsolution/five-practical-habits-for-more-consistent-log-footage-grades-680e1adcb21c?source=rss------color_grading-5",
+      "why": "五个可落地的 Log 素材调色习惯，解决多机位、多批次素材色调不统一的常见问题。",
+      "id": "c2e7a81b57efe6db"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把「写镜头描述」当成导演工作拆解，给出可复用的电影感提示词句式。",
+      "why": "把「提示词即导演」讲透：如何写出带机位、景别、光比的镜头描述，让 AI 视频有电影感。",
       "id": "87a34c0e0b39e005"
     },
     {
       "title": "Learn AI Filmmaking Day 3 — Moving the Camera",
       "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-3-moving-the-camera-4e719e32a144?source=rss------ai_video-5",
-      "why": "AI 电影制作系列里专讲运镜的一课，补上镜头运动这套最容易被忽略的语法。",
+      "why": "AI 电影制作第三天专讲运镜，推、拉、摇、移在提示词里的具体写法可以直接套用。",
       "id": "16df762f58b5b891"
+    },
+    {
+      "title": "不要用加法思维写提示词，构图逻辑更重要",
+      "url": "https://www.digitaling.com/articles/1582727.html",
+      "why": "中文观点：提示词别用加法堆砌形容词，先定构图逻辑再补细节，能显著提升出图稳定度。",
+      "id": "9acc46cbdeb37daa"
+    },
+    {
+      "title": "Ideogram 4.6 prompts for posters, product shots and one-line Precise Edits",
+      "url": "https://medium.com/@pixeldojo/ideogram-4-6-prompts-for-posters-product-shots-and-one-line-precise-edits-703a6ce1e4fc?source=rss------ai_art-5",
+      "why": "海报、产品图与一句话精准改图的提示词模板，属于能立刻复用的出图技巧。",
+      "id": "e030cd6ca37d4343"
+    },
+    {
+      "title": "Paint First, Then Animate.",
+      "url": "https://medium.com/@simon.thelin90/paint-first-then-animate-abfd49f3e145?source=rss------generative_ai-5",
+      "why": "「先画后动」的工作流思路：用静帧把构图与光影定死，再交给视频模型，减少废片率。",
+      "id": "ff1be0d361959dd0"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "教你为 AI 视频模型写镜头清单，把分镜直接变成可生成的指令序列。",
+      "why": "手把手教你怎么给 AI 视频模型写逐条镜头清单，是分镜进入生成环节的关键一步。",
       "id": "f08d2875189be053"
     },
     {
       "title": "How to Storyboard a Phone Call in a Short Drama",
       "url": "https://medium.com/@youzhenzuoteng843/how-to-storyboard-a-phone-call-in-a-short-drama-6f39d9738b4b?source=rss------storyboarding-5",
-      "why": "以短剧里的电话戏为例讲分镜切法，叙事调度上很好抄。",
+      "why": "短剧里电话戏最难拍，这篇拆解双人分屏与反应镜头的分镜编排，可直接用于 AI 短剧。",
       "id": "b4ffbe59681c6a9e"
     },
     {
-      "title": "让 AI 做好 B-roll，我决定先从复刻开始",
-      "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "中文实操，用「复刻」的方式让 AI 生成可用 B-roll，路径清晰可跟做。",
-      "id": "524c8e0e12c5dce6"
-    },
-    {
-      "title": "Learn AI Filmmaking Day 5 — Editing Inside the Prompt",
-      "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-5-editing-inside-the-prompt-a00050fe7a85?source=rss------ai_video-5",
-      "why": "把剪辑决策前移到提示词阶段，是当下 AI 剪辑工作流里最值得建立的新习惯。",
-      "id": "7cbb408ba5ddf5f0"
-    },
-    {
-      "title": "0.075 元/秒！我在 OiiOii 实测 HappyWan，3 块钱跑出 45 秒大片（附全部提示词）",
-      "url": "https://www.woshipm.com/ai/6508407.html",
-      "why": "完整附提示词的实测复盘，成本与产出都可对照，适合直接跑一遍。",
-      "id": "e9e2d35602aa1a79"
-    },
-    {
-      "title": "How to Write a Good AI Prompt: A Five-Part Structure That Works in Any Chatbot",
-      "url": "https://medium.com/@sunnyhaverford/how-to-write-good-ai-prompt-structure-ac4f4e2df91c?source=rss------prompt_engineering-5",
-      "why": "五段式提示词结构通用性强，可作为写分镜与镜头描述时的底层骨架。",
-      "id": "c4f0209c54c9ebae"
-    },
-    {
-      "title": "5 Mistakes That Make AI Videos Look Cheap (and How to Fix Them)",
-      "url": "https://medium.com/@ms7479181/5-mistakes-that-make-ai-videos-look-cheap-and-how-to-fix-them-75cb22f55ddd?source=rss------ai_video-5",
-      "why": "反向清单：先知道哪些细节让 AI 视频显廉价，再回头修提示词与后期。",
-      "id": "cae436c5031a64b6"
+      "title": "How to Make a Cinematic Scene in Higgsfield Cinema Studio",
+      "url": "https://medium.com/@khiziresmars/how-to-make-a-cinematic-scene-in-higgsfield-cinema-studio-65f98566493b?source=rss------cinematography-5",
+      "why": "在 Higgsfield Cinema Studio 里搭一个完整电影感场景的教程，从设定到出片走一遍。",
+      "id": "553609a6c5363d41"
     }
   ]
 }
