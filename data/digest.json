@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-12",
-  "summary": "今天最值得学的是「先测量再模仿」的思路：拆解一条你喜欢的成片节奏、B-roll 与构图，再把它转成可复用的提示词和分镜表。导演与镜头语言方面可以学到用构图逻辑而非形容词堆砌来控制画面，以及如何为 AI 视频写可执行的镜头描述与 shot list。AI 创作侧补上天气/氛围层和环境细节这类低成本提效技巧，再配一条让模型输出更稳定的方法。",
+  "date": "2026-12-13",
+  "summary": "今天的条目集中在「能把提示词当分镜、把分镜当导演」这条实操链路上：先想清楚构图与色彩要承担什么，再写镜头描述，最后用剪辑节奏把观众留到最后。AI 视频部分可直接照着抄的是镜头清单写法与提示词精简思路，实拍方向还有可复用的调色判断与微缩景别拍法。",
   "picks": [
+    {
+      "title": "Before You Add a LUT to a Fashion Reel, Decide What the Color Has to Do",
+      "url": "https://galibfashionedits.medium.com/before-you-add-a-lut-to-a-fashion-reel-decide-what-the-color-has-to-do-c808c9b44c8c?source=rss------video_production-5",
+      "why": "先定「色彩要完成什么任务」再决定要不要加 LUT，是把调色从滤镜审美拉回叙事目的的思路课。",
+      "id": "18b2c63580394379"
+    },
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "从复刻一条现成 B-roll 入手拆解镜头与提示词，是上手 AI 空镜最省力的路径。",
+      "why": "用「复刻」拆解优秀 B-roll 的机位、光线与节奏，是上手 AI 生成素材最稳的练法。",
       "id": "524c8e0e12c5dce6"
-    },
-    {
-      "title": "Found a Reel Whose Edit You Love? Measure It, Don’t Copy It.",
-      "url": "https://medium.com/@singhhimanshu27803/found-a-reel-whose-edit-you-love-measure-it-dont-copy-it-ae4286b37018?source=rss------video_editing-5",
-      "why": "教你量化喜欢的那条 Reel 的剪辑节奏（切点密度、时长分布），把灵感变成可复用参数而不是照抄。",
-      "id": "371664caa1fba69c"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把提示词当导演工作：用景别、机位、运镜、光比写镜头描述，让 AI 视频有电影感。",
+      "why": "把提示词当导演指令来写：镜头类型、主体动作、光位、运镜一次讲清，可直接套用改写自己的 prompt。",
       "id": "87a34c0e0b39e005"
     },
     {
       "title": "不要用加法思维写提示词，构图逻辑更重要",
       "url": "https://www.digitaling.com/articles/1582727.html",
-      "why": "中文实操：提示词别做加法堆形容词，先定构图逻辑才控得住画面。",
+      "why": "中文实操，讲清提示词别堆形容词、要按构图逻辑排布主体与空间关系。",
       "id": "9acc46cbdeb37daa"
     },
     {
       "title": "The Edit Is the Hook: How I Cut Short-Form Videos People Actually Finish",
       "url": "https://medium.com/@yuvrajsuthar0044/the-edit-is-the-hook-how-i-cut-short-form-videos-people-actually-finish-6fd1bf62203b?source=rss------film_making-5",
-      "why": "短视频留人的关键在剪辑点设计，给了可直接套用的开头节奏与切点思路。",
+      "why": "短视频的钩子在前三秒的剪辑里，给出可直接照做的节奏与切点判断。",
       "id": "eb1026563f63f6c9"
+    },
+    {
+      "title": "The Prompt Is the Storyboard: How I Direct AI Video Scenes for Gulf Brands",
+      "url": "https://medium.com/@yehyamofed/the-prompt-is-the-storyboard-how-i-direct-ai-video-scenes-for-gulf-brands-1088eb7916bc?source=rss------video_production-5",
+      "why": "把提示词本身当成故事板来写，展示商业项目里逐场导戏的工作流。",
+      "id": "163b87eae2b40afb"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "按 AI 视频模型的能力边界写 shot list，避免生成时才发现镜头不可控。",
+      "why": "教你把想法落成 AI 视频模型能读懂的镜头清单，含景别、运镜与顺序的写法模板。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "How to Storyboard a Phone Call in a Short Drama",
-      "url": "https://medium.com/@youzhenzuoteng843/how-to-storyboard-a-phone-call-in-a-short-drama-6f39d9738b4b?source=rss------storyboarding-5",
-      "why": "短剧里打电话这种高信息密度场景怎么分镜，是可迁移的对话戏拍法。",
-      "id": "b4ffbe59681c6a9e"
+      "title": "Anthropic Deleted 80% of Claude Code’s Prompt. Here’s What to Cut From Yours",
+      "url": "https://medium.com/@nolancaldwell/anthropic-deleted-80-of-claude-codes-prompt-here-s-what-to-cut-from-yours-6a588a257bff?source=rss------prompt_engineering-5",
+      "why": "Anthropic 砍掉 80% 提示词后剩下什么，反向指导你删掉自己 prompt 里的冗余。",
+      "id": "62aae4b045c3f09b"
     },
     {
-      "title": "Day 9/28 Days of AI Art: Add Weather",
-      "url": "https://medium.com/@k_abney/day-9-28-days-of-ai-art-add-weather-45492178be9d?source=rss------ai_art-5",
-      "why": "给画面加天气层是最快提升氛围的一招，案例短小可直接照着改提示词。",
-      "id": "e9d1209619694bd9"
+      "title": "10 Prompt Engineering Patterns That Actually Work",
+      "url": "https://medium.com/@zaimasohail20/10-prompt-engineering-patterns-that-actually-work-bf8a971abf72?source=rss------prompt_engineering-5",
+      "why": "10 个经得起验证的提示词模式，适合整理成自己的可复用模板库。",
+      "id": "df08a3c60d4532fc"
     },
     {
-      "title": "O prompt escondido atrás de cada filme de IA — e o que 3.400 deles me ensinaram",
-      "url": "https://medium.com/@jymk04130/o-prompt-escondido-atr%C3%A1s-de-cada-filme-de-ia-e-o-que-3-400-deles-me-ensinaram-bd55d627afd2?source=rss------prompt_engineering-5",
-      "why": "拆解 3400 条 AI 影片提示词后总结的隐藏结构，比零散模板更有参考价值。",
-      "id": "c75960fbebdf54e9"
-    },
-    {
-      "title": "How to Make AI Responses Consistent Every Time",
-      "url": "https://medium.com/@kajal_yadav/how-to-make-ai-responses-consistent-every-time-24e4b619242b?source=rss------prompt_engineering-5",
-      "why": "让模型每次输出风格与格式一致，是做系列化内容时最实用的基础功。",
-      "id": "b91bbfd10d5984e7"
+      "title": "How to Make Miniature Worlds Escape Their Containers",
+      "url": "https://medium.com/prompt-odyssey/how-to-make-miniature-worlds-escape-their-containers-7948c7257594?source=rss------ai_art-5",
+      "why": "微缩世界「逃出容器」的实拍小教程，涉及景别、景深与合成衔接，可迁移到短片视觉设计。",
+      "id": "a09e3388c8d96ca0"
     }
   ]
 }
