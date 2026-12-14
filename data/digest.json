@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-13",
-  "summary": "今天的条目集中在「能把提示词当分镜、把分镜当导演」这条实操链路上：先想清楚构图与色彩要承担什么，再写镜头描述，最后用剪辑节奏把观众留到最后。AI 视频部分可直接照着抄的是镜头清单写法与提示词精简思路，实拍方向还有可复用的调色判断与微缩景别拍法。",
+  "date": "2026-12-14",
+  "summary": "今天的内容集中在可立即上手的流程：长素材如何拆成主线与短视频、如何用开放式循环和转录本剪辑抓住观众，以及 AI 视频的提示词写法与分镜镜头清单。也提供了用摄影语言写镜头、让画面动起来，以及把角色插图变成 Live2D 头像的实操路径。",
   "picks": [
     {
-      "title": "Before You Add a LUT to a Fashion Reel, Decide What the Color Has to Do",
-      "url": "https://galibfashionedits.medium.com/before-you-add-a-lut-to-a-fashion-reel-decide-what-the-color-has-to-do-c808c9b44c8c?source=rss------video_production-5",
-      "why": "先定「色彩要完成什么任务」再决定要不要加 LUT，是把调色从滤镜审美拉回叙事目的的思路课。",
-      "id": "18b2c63580394379"
+      "title": "How I turn a 4-hour stream VOD into a YouTube episode and 10 shorts (without editing for 10 hours)",
+      "url": "https://medium.com/@fazilakbulut15/how-i-turn-a-4-hour-stream-vod-into-a-youtube-episode-and-10-shorts-without-editing-for-10-hours-ec8d784c1c66?source=rss------video_editing-5",
+      "why": "一套把 4 小时直播回放拆成一期正片加 10 条短视频的完整工作流，适合想减少重复剪辑的人。",
+      "id": "463e4a114eaf333d"
+    },
+    {
+      "title": "Open Loops in Video Editing: How to Keep Viewers Watching",
+      "url": "https://medium.com/@manthanbhendkaaar/open-loops-in-video-editing-how-to-keep-viewers-watching-806f1e9e8b08?source=rss------video_editing-5",
+      "why": "用开放式循环（open loop）设计剪辑节奏，直接解决观众中途划走的问题。",
+      "id": "fc77b05849f8e3e3"
     },
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "用「复刻」拆解优秀 B-roll 的机位、光线与节奏，是上手 AI 生成素材最稳的练法。",
+      "why": "中文实操记录：从复刻优秀 B-roll 入手，找到让 AI 生成可用插入镜头的路径。",
       "id": "524c8e0e12c5dce6"
-    },
-    {
-      "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
-      "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把提示词当导演指令来写：镜头类型、主体动作、光位、运镜一次讲清，可直接套用改写自己的 prompt。",
-      "id": "87a34c0e0b39e005"
     },
     {
       "title": "不要用加法思维写提示词，构图逻辑更重要",
       "url": "https://www.digitaling.com/articles/1582727.html",
-      "why": "中文实操，讲清提示词别堆形容词、要按构图逻辑排布主体与空间关系。",
+      "why": "中文讲透“构图优先于堆词”的提示词逻辑，对 AI 影像画面质量提升最直接。",
       "id": "9acc46cbdeb37daa"
     },
     {
-      "title": "The Edit Is the Hook: How I Cut Short-Form Videos People Actually Finish",
-      "url": "https://medium.com/@yuvrajsuthar0044/the-edit-is-the-hook-how-i-cut-short-form-videos-people-actually-finish-6fd1bf62203b?source=rss------film_making-5",
-      "why": "短视频的钩子在前三秒的剪辑里，给出可直接照做的节奏与切点判断。",
-      "id": "eb1026563f63f6c9"
+      "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
+      "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
+      "why": "把导演思维翻译成镜头描述模板，教你把提示词写成可执行的摄影语言。",
+      "id": "87a34c0e0b39e005"
     },
     {
-      "title": "The Prompt Is the Storyboard: How I Direct AI Video Scenes for Gulf Brands",
-      "url": "https://medium.com/@yehyamofed/the-prompt-is-the-storyboard-how-i-direct-ai-video-scenes-for-gulf-brands-1088eb7916bc?source=rss------video_production-5",
-      "why": "把提示词本身当成故事板来写，展示商业项目里逐场导戏的工作流。",
-      "id": "163b87eae2b40afb"
+      "title": "Learn AI Filmmaking Day 3 — Moving the Camera",
+      "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-3-moving-the-camera-4e719e32a144?source=rss------ai_video-5",
+      "why": "AI 电影制作第三课专门讲运镜，补上多数人生成视频时最缺的镜头运动控制。",
+      "id": "16df762f58b5b891"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "教你把想法落成 AI 视频模型能读懂的镜头清单，含景别、运镜与顺序的写法模板。",
+      "why": "给出面向 AI 视频模型的镜头清单写法，让生成结果从随机变可控。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "Anthropic Deleted 80% of Claude Code’s Prompt. Here’s What to Cut From Yours",
-      "url": "https://medium.com/@nolancaldwell/anthropic-deleted-80-of-claude-codes-prompt-here-s-what-to-cut-from-yours-6a588a257bff?source=rss------prompt_engineering-5",
-      "why": "Anthropic 砍掉 80% 提示词后剩下什么，反向指导你删掉自己 prompt 里的冗余。",
-      "id": "62aae4b045c3f09b"
+      "title": "Nano Banana 3 prompts: exact counts, edits with a keep clause, and 8K",
+      "url": "https://medium.com/@pixeldojo/nano-banana-3-prompts-exact-counts-edits-with-a-keep-clause-and-8k-32e8198aa0fe?source=rss------prompt_engineering-5",
+      "why": "Nano Banana 3 的精确数量、保留子句和 8K 编辑提示词，都是可直接套用的细节技巧。",
+      "id": "55d8b8bd85edcd1f"
     },
     {
-      "title": "10 Prompt Engineering Patterns That Actually Work",
-      "url": "https://medium.com/@zaimasohail20/10-prompt-engineering-patterns-that-actually-work-bf8a971abf72?source=rss------prompt_engineering-5",
-      "why": "10 个经得起验证的提示词模式，适合整理成自己的可复用模板库。",
-      "id": "df08a3c60d4532fc"
+      "title": "Why 30-to-45-Second Single-Pass Video Takes Are Replacing 5-Second Clip Stitching in Ad Production",
+      "url": "https://medium.com/@sunluna668/why-30-to-45-second-single-pass-video-takes-are-replacing-5-second-clip-stitching-in-ad-production-e30d2c5c5f1d?source=rss------generative_ai-5",
+      "why": "解释 30–45 秒单次生成取代 5 秒拼接的广告制作变化，帮你调整 AI 视频工作流。",
+      "id": "7d9c3c158c66124b"
     },
     {
-      "title": "How to Make Miniature Worlds Escape Their Containers",
-      "url": "https://medium.com/prompt-odyssey/how-to-make-miniature-worlds-escape-their-containers-7948c7257594?source=rss------ai_art-5",
-      "why": "微缩世界「逃出容器」的实拍小教程，涉及景别、景深与合成衔接，可迁移到短片视觉设计。",
-      "id": "a09e3388c8d96ca0"
+      "title": "How to Turn One Character Illustration into a Live2D-Style Avatar",
+      "url": "https://medium.com/@evan-dong/how-to-turn-one-character-illustration-into-a-live2d-style-avatar-4aca55a630d0?source=rss------ai_art-5",
+      "why": "从一张角色插图做成 Live2D 风格头像，是低门槛可复用的角色动画练习。",
+      "id": "3be8423fac39e6da"
     }
   ]
 }
