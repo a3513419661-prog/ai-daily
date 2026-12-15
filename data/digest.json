@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-14",
-  "summary": "今天的内容集中在可立即上手的流程：长素材如何拆成主线与短视频、如何用开放式循环和转录本剪辑抓住观众，以及 AI 视频的提示词写法与分镜镜头清单。也提供了用摄影语言写镜头、让画面动起来，以及把角色插图变成 Live2D 头像的实操路径。",
+  "date": "2026-12-16",
+  "summary": "今天的实用内容集中在三条线：把提示词当成导演脚本写镜头描述与分镜表，用复刻方式拆解 B-roll 和调色流程，以及用已有素材、角色三视图等办法稳定 AI 视频的角色与画面一致性。另有剪辑技能清单和中文实操案例，适合按顺序进行练习。",
   "picks": [
-    {
-      "title": "How I turn a 4-hour stream VOD into a YouTube episode and 10 shorts (without editing for 10 hours)",
-      "url": "https://medium.com/@fazilakbulut15/how-i-turn-a-4-hour-stream-vod-into-a-youtube-episode-and-10-shorts-without-editing-for-10-hours-ec8d784c1c66?source=rss------video_editing-5",
-      "why": "一套把 4 小时直播回放拆成一期正片加 10 条短视频的完整工作流，适合想减少重复剪辑的人。",
-      "id": "463e4a114eaf333d"
-    },
-    {
-      "title": "Open Loops in Video Editing: How to Keep Viewers Watching",
-      "url": "https://medium.com/@manthanbhendkaaar/open-loops-in-video-editing-how-to-keep-viewers-watching-806f1e9e8b08?source=rss------video_editing-5",
-      "why": "用开放式循环（open loop）设计剪辑节奏，直接解决观众中途划走的问题。",
-      "id": "fc77b05849f8e3e3"
-    },
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "中文实操记录：从复刻优秀 B-roll 入手，找到让 AI 生成可用插入镜头的路径。",
+      "why": "中文内容实战：用「复刻」拆解优秀 B-roll，是从模仿到独立产出的低成本练法。",
       "id": "524c8e0e12c5dce6"
     },
     {
-      "title": "不要用加法思维写提示词，构图逻辑更重要",
-      "url": "https://www.digitaling.com/articles/1582727.html",
-      "why": "中文讲透“构图优先于堆词”的提示词逻辑，对 AI 影像画面质量提升最直接。",
-      "id": "9acc46cbdeb37daa"
+      "title": "12 AI Skills That Help You Edit Videos Like a Professional",
+      "url": "https://ikh4ever.medium.com/12-ai-skills-that-help-you-edit-videos-like-a-professional-209fd22744c2?source=rss------video_editing-5",
+      "why": "列出 12 项可对照练习的 AI 剪辑技能，适合当作剪辑能力的自查清单。",
+      "id": "8fb0a95f25cb743a"
+    },
+    {
+      "title": "Why I Built LumaScope Pro: Because Your Eyes Lie After Four Hours of Color Grading",
+      "url": "https://medium.com/@gembalab/why-i-built-lumascope-pro-because-your-eyes-lie-after-four-hours-of-color-grading-db706bd7dcf2?source=rss------color_grading-5",
+      "why": "从调色四小时后眼睛「失灵」出发，讲清校色时人眼判断的偏差与辅助做法。",
+      "id": "d75432a81caba80c"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把导演思维翻译成镜头描述模板，教你把提示词写成可执行的摄影语言。",
+      "why": "把提示词写成镜头描述：景别、机位、光线、运动逐项怎么写，直接可套用。",
       "id": "87a34c0e0b39e005"
     },
     {
       "title": "Learn AI Filmmaking Day 3 — Moving the Camera",
       "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-3-moving-the-camera-4e719e32a144?source=rss------ai_video-5",
-      "why": "AI 电影制作第三课专门讲运镜，补上多数人生成视频时最缺的镜头运动控制。",
+      "why": "AI 电影学习第三天专讲「动镜头」，是运镜语言最容易上手的入门练习。",
       "id": "16df762f58b5b891"
+    },
+    {
+      "title": "HappyWan prompts: write a timed shot list, get a 45 second film with sound",
+      "url": "https://medium.com/@pixeldojo/happywan-prompts-write-a-timed-shot-list-get-a-45-second-film-with-sound-6f0a7fb95851?source=rss------ai_video-5",
+      "why": "写好带时间码的镜头清单即可生成 45 秒带声音成片，分镜直接变成指令。",
+      "id": "a03015812a517cab"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "给出面向 AI 视频模型的镜头清单写法，让生成结果从随机变可控。",
+      "why": "面向 AI 视频模型的镜头表写法，帮你把创意拆成模型能理解的逐条参数。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "Nano Banana 3 prompts: exact counts, edits with a keep clause, and 8K",
-      "url": "https://medium.com/@pixeldojo/nano-banana-3-prompts-exact-counts-edits-with-a-keep-clause-and-8k-32e8198aa0fe?source=rss------prompt_engineering-5",
-      "why": "Nano Banana 3 的精确数量、保留子句和 8K 编辑提示词，都是可直接套用的细节技巧。",
-      "id": "55d8b8bd85edcd1f"
+      "title": "How to Generate Orthographic 3-View Character Turnaround Sheets Without Local GPUs or Prompt Lotteries",
+      "url": "https://dev.to/quanxs/how-to-generate-orthographic-3-view-character-turnaround-sheets-without-local-gpus-or-prompt-4lnj",
+      "why": "无需本地显卡也能出角色三视图转面，解决角色一致性里最头疼的参考图问题。",
+      "id": "e0e94da1835259cf"
     },
     {
-      "title": "Why 30-to-45-Second Single-Pass Video Takes Are Replacing 5-Second Clip Stitching in Ad Production",
-      "url": "https://medium.com/@sunluna668/why-30-to-45-second-single-pass-video-takes-are-replacing-5-second-clip-stitching-in-ad-production-e30d2c5c5f1d?source=rss------generative_ai-5",
-      "why": "解释 30–45 秒单次生成取代 5 秒拼接的广告制作变化，帮你调整 AI 视频工作流。",
-      "id": "7d9c3c158c66124b"
+      "title": "Your Best AI Video Workflow Might Start With Footage You Already Have",
+      "url": "https://medium.com/@aiappninja/your-best-ai-video-workflow-might-start-with-footage-you-already-have-c6e30f5af747?source=rss------ai_video-5",
+      "why": "用已有素材起手做 AI 视频，比从零生成更容易控制构图和节奏。",
+      "id": "d98dd4c7993dcbdb"
     },
     {
-      "title": "How to Turn One Character Illustration into a Live2D-Style Avatar",
-      "url": "https://medium.com/@evan-dong/how-to-turn-one-character-illustration-into-a-live2d-style-avatar-4aca55a630d0?source=rss------ai_art-5",
-      "why": "从一张角色插图做成 Live2D 风格头像，是低门槛可复用的角色动画练习。",
-      "id": "3be8423fac39e6da"
+      "title": "我用 GPT-Astra 6.3 复刻复杂 UI 与可编辑 SVG，1:1 还原还带交互！(附 4 个实操案例)",
+      "url": "https://www.woshipm.com/ai/6510510.html",
+      "why": "中文 4 个实操案例拆解 1:1 复刻 UI 与可编辑 SVG，方法同样适用于做视觉素材与道具图。",
+      "id": "3b076f2c5ddcadd5"
     }
   ]
 }
