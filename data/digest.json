@@ -1,66 +1,66 @@
 {
   "date": "2026-12-16",
-  "summary": "今天的实用内容集中在三条线：把提示词当成导演脚本写镜头描述与分镜表，用复刻方式拆解 B-roll 和调色流程，以及用已有素材、角色三视图等办法稳定 AI 视频的角色与画面一致性。另有剪辑技能清单和中文实操案例，适合按顺序进行练习。",
+  "summary": "今天的内容聚焦可直接上手的实操：剪辑端有 AI B-roll 复刻法、播客拆条的筛选系统与 9 个提升完播率的节奏技巧；导演端强调「提示词就是导演」，教你把镜头描述写清、让运镜真正动起来。分镜与提示词方向则给出带时间轴的镜头表写法和 AI 视频镜头清单模板；提示词创作上，先定结尾情绪、用「场景」代替堆形容词，Suno 与人声/画面生成都更容易落地。",
   "picks": [
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "中文内容实战：用「复刻」拆解优秀 B-roll，是从模仿到独立产出的低成本练法。",
+      "why": "中文实操，用「复刻」拆解 AI B-roll 的生成流程，拍完就能照着做一遍。",
       "id": "524c8e0e12c5dce6"
     },
     {
-      "title": "12 AI Skills That Help You Edit Videos Like a Professional",
-      "url": "https://ikh4ever.medium.com/12-ai-skills-that-help-you-edit-videos-like-a-professional-209fd22744c2?source=rss------video_editing-5",
-      "why": "列出 12 项可对照练习的 AI 剪辑技能，适合当作剪辑能力的自查清单。",
-      "id": "8fb0a95f25cb743a"
+      "title": "How I Cut 20 Clips From One Podcast (The Selection System Mattered More Than the Editing)",
+      "url": "https://medium.com/@captainbanana/how-i-cut-20-clips-from-one-podcast-the-selection-system-mattered-more-than-the-editing-8e2d2ac4be56?source=rss------video_editing-5",
+      "why": "从一场播客里切出 20 条，真正值钱的是选段系统而不是剪辑动作。",
+      "id": "f4d7822e8d469d2a"
     },
     {
-      "title": "Why I Built LumaScope Pro: Because Your Eyes Lie After Four Hours of Color Grading",
-      "url": "https://medium.com/@gembalab/why-i-built-lumascope-pro-because-your-eyes-lie-after-four-hours-of-color-grading-db706bd7dcf2?source=rss------color_grading-5",
-      "why": "从调色四小时后眼睛「失灵」出发，讲清校色时人眼判断的偏差与辅助做法。",
-      "id": "d75432a81caba80c"
+      "title": "Reel editing that keeps people watching: 9 techniques that work",
+      "url": "https://medium.com/@aimergerindia/reel-editing-that-keeps-people-watching-9-techniques-that-work-d8d18cbe723f?source=rss------video_editing-5",
+      "why": "9 个留人技巧，直接对应短视频节奏与完播率调优。",
+      "id": "f40cf2dddbb8df9d"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把提示词写成镜头描述：景别、机位、光线、运动逐项怎么写，直接可套用。",
+      "why": "把镜头描述写成导演指令：景别、运镜、光线各写什么，AI 视频才有电影感。",
       "id": "87a34c0e0b39e005"
     },
     {
       "title": "Learn AI Filmmaking Day 3 — Moving the Camera",
       "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-3-moving-the-camera-4e719e32a144?source=rss------ai_video-5",
-      "why": "AI 电影学习第三天专讲「动镜头」，是运镜语言最容易上手的入门练习。",
+      "why": "AI 电影学习系列第 3 天专讲运镜，适合配合提示词一起练。",
       "id": "16df762f58b5b891"
+    },
+    {
+      "title": "Prompt the Ending Emotion First: Happy, Bittersweet or Unresolved",
+      "url": "https://medium.com/@kaverikaveri9853/prompt-the-ending-emotion-first-happy-bittersweet-or-unresolved-4d641472f758?source=rss------prompt_engineering-5",
+      "why": "先定结尾情绪（圆满/遗憾/开放）再写提示词，是很好迁移的故事结构技巧。",
+      "id": "4f34caddc0c9ccfe"
+    },
+    {
+      "title": "Stop Stacking Adjectives. Give Suno a Scene Instead.",
+      "url": "https://medium.com/@kaverikaveri9853/stop-stacking-adjectives-give-suno-a-scene-instead-eee8fb783b22?source=rss------prompt_engineering-5",
+      "why": "把形容词堆叠换成场景描述，写歌、写画面提示词都通用。",
+      "id": "78ea0123cde9eb9e"
     },
     {
       "title": "HappyWan prompts: write a timed shot list, get a 45 second film with sound",
       "url": "https://medium.com/@pixeldojo/happywan-prompts-write-a-timed-shot-list-get-a-45-second-film-with-sound-6f0a7fb95851?source=rss------ai_video-5",
-      "why": "写好带时间码的镜头清单即可生成 45 秒带声音成片，分镜直接变成指令。",
+      "why": "写一份带时间码的镜头表，直接换回 45 秒带声成片，值得拿来试跑。",
       "id": "a03015812a517cab"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "面向 AI 视频模型的镜头表写法，帮你把创意拆成模型能理解的逐条参数。",
+      "why": "给 AI 视频模型的镜头清单模板，是分镜到生成的关键中间层。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "How to Generate Orthographic 3-View Character Turnaround Sheets Without Local GPUs or Prompt Lotteries",
-      "url": "https://dev.to/quanxs/how-to-generate-orthographic-3-view-character-turnaround-sheets-without-local-gpus-or-prompt-4lnj",
-      "why": "无需本地显卡也能出角色三视图转面，解决角色一致性里最头疼的参考图问题。",
-      "id": "e0e94da1835259cf"
-    },
-    {
-      "title": "Your Best AI Video Workflow Might Start With Footage You Already Have",
-      "url": "https://medium.com/@aiappninja/your-best-ai-video-workflow-might-start-with-footage-you-already-have-c6e30f5af747?source=rss------ai_video-5",
-      "why": "用已有素材起手做 AI 视频，比从零生成更容易控制构图和节奏。",
-      "id": "d98dd4c7993dcbdb"
-    },
-    {
-      "title": "我用 GPT-Astra 6.3 复刻复杂 UI 与可编辑 SVG，1:1 还原还带交互！(附 4 个实操案例)",
-      "url": "https://www.woshipm.com/ai/6510510.html",
-      "why": "中文 4 个实操案例拆解 1:1 复刻 UI 与可编辑 SVG，方法同样适用于做视觉素材与道具图。",
-      "id": "3b076f2c5ddcadd5"
+      "title": "How Small Businesses Can Use AI Video Ads to Promote Their Services",
+      "url": "https://medium.com/@EllaMonroeFinds/how-small-businesses-can-use-ai-video-ads-to-promote-their-services-6b46a627553e?source=rss------ai_video-5",
+      "why": "把 AI 视频广告落到小商家真实场景，能对照自己的项目拆解交付方式。",
+      "id": "0ae936dde2436e73"
     }
   ]
 }
