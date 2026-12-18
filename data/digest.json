@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-17",
-  "summary": "今天的内容集中在可立即上手的实操：用色带统一镜头调色、复刻 B-roll 建立 AI 素材流程，以及短视频留存剪辑的节奏方法。导演与分镜部分重点是把镜头语言翻译成提示词和镜头清单，覆盖运镜、留白和 AI 视频模型选型；另有一篇教你不用艺术家名字也能写出可复现视觉风格。",
+  "date": "2026-12-18",
+  "summary": "今天的内容集中在能直接上手的实操：剪辑侧有 B-roll 复刻方法、45 秒产品短片的节奏设计与声音剪辑；导演侧教你用希区柯克式构图、把情绪转成画面，以及为 AI 视频写镜头描述；分镜与提示词工作流、AI 修图避坑和一条 3D 场景教程也值得跟着做一遍。",
   "picks": [
-    {
-      "title": "Pull a Color Strip From Your Best Shot and Check Every Later Shot",
-      "url": "https://medium.com/@metachain.art/pull-a-color-strip-from-your-best-shot-and-check-every-later-shot-36ebb9f2c3c7?source=rss------color_grading-5",
-      "why": "用一条色带检查后续镜头，低成本保持全片调色一致。",
-      "id": "91c40c10da353c51"
-    },
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "从复刻现成 B-roll 入手，建立可复用的 AI 素材工作流。",
+      "why": "从复刻优秀 B-roll 入手，给出可落地的 AI 素材制作路径，适合马上跟着练。",
       "id": "524c8e0e12c5dce6"
     },
     {
-      "title": "Short-Form Retention Editing: Shorts, Reels and TikTok",
-      "url": "https://medium.com/@manthanbhendkaaar/short-form-retention-editing-shorts-reels-and-tiktok-93801080fcfc?source=rss------video_editing-5",
-      "why": "讲短视频留存剪辑的节奏方法，可直接套用到 Shorts、Reels 和 TikTok。",
-      "id": "6f308a2ac6c01887"
+      "title": "Designing 45-Second Product Stories in One Pass: Hook, Demo and Callout Timing With Native Audio",
+      "url": "https://medium.com/@sunluna668/designing-45-second-product-stories-in-one-pass-hook-demo-and-callout-timing-with-native-audio-bb9272e5b386?source=rss------video_production-5",
+      "why": "拆解 45 秒产品短片的钩子、演示、标注时间点与原生音频配合，直接关系到剪辑节奏。",
+      "id": "3cd85ebe55827242"
+    },
+    {
+      "title": "What The Graduate Taught Me About Editing Sound",
+      "url": "https://medium.com/@partners_12121/what-the-graduate-taught-me-about-editing-sound-aca21b17762f?source=rss------film_making-5",
+      "why": "借《毕业生》讲声音剪辑的思路，帮你在后期里用声音而不是画面制造情绪。",
+      "id": "b381b043816bef97"
+    },
+    {
+      "title": "What Hitchcock’s Rear Window Taught Me About Framing a Shot",
+      "url": "https://medium.com/@partners_12121/what-hitchcocks-rear-window-taught-me-about-framing-a-shot-696476ee2608?source=rss------film_making-5",
+      "why": "用《后窗》讲清景框与视线的调度逻辑，是最经典的镜头语言教材级案例。",
+      "id": "d016808a6409fc47"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把镜头描述拆成可执行的提示词，是 AI 视频导演思维的直接训练。",
+      "why": "把提示词当导演指令写，给出电影感 AI 视频镜头描述的写法，兼顾导演思维与 AI 工作流。",
       "id": "87a34c0e0b39e005"
     },
     {
-      "title": "Learn AI Filmmaking Day 3 — Moving the Camera",
-      "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-3-moving-the-camera-4e719e32a144?source=rss------ai_video-5",
-      "why": "专注运镜这一项基本功，适合跟着练 AI 镜头运动。",
-      "id": "16df762f58b5b891"
+      "title": "Beyond the Script: How a Director Translates Emotion Into Visuals",
+      "url": "https://ankushkumarvideodirector.medium.com/beyond-the-script-how-a-director-translates-emotion-into-visuals-1db2f7c0ae48?source=rss------cinematography-5",
+      "why": "讲导演如何把抽象情绪翻译成具体视觉选择，适合拍摄前做视觉方案时参考。",
+      "id": "94de62702501dce7"
     },
     {
-      "title": "The Art of Leaving Things Out in Lawrence of Arabia",
-      "url": "https://medium.com/@partners_12121/the-art-of-leaving-things-out-in-lawrence-of-arabia-da98ef60fd4c?source=rss------filmmaking-5",
-      "why": "用经典案例讲“留白与省略”的镜头语言，提升叙事判断。",
-      "id": "91439dbefc518da6"
+      "title": "From Storyboard to Shot List: Planning an AI-Generated Brand Film Before You Type a Prompt",
+      "url": "https://medium.com/@heriona888/from-storyboard-to-shot-list-planning-an-ai-generated-brand-film-before-you-type-a-prompt-1e35233b35c5?source=rss------motion_design-5",
+      "why": "在输入提示词之前先完成分镜到镜头表的规划，避免 AI 生成时边想边改。",
+      "id": "1533f1e6b2f30d6b"
     },
     {
-      "title": "Google Flow Cinematic Camera & Motion Prompts: The Complete 6-Part Formula (+5 Tested Examples With…",
-      "url": "https://bynavika.medium.com/google-flow-cinematic-camera-motion-prompts-the-complete-6-part-formula-5-tested-examples-with-7340bce397ab?source=rss------ai_video-5",
-      "why": "给出 6 段式镜头与运动提示词公式和测试案例，可直接套用。",
-      "id": "235eeaa8b51986f3"
+      "title": "What Actually Breaks in AI Photo Edits (and How I Write Keep-Lists Now)",
+      "url": "https://medium.com/@timexplorestools/what-actually-breaks-in-ai-photo-edits-and-how-i-write-keep-lists-now-d8772f739480?source=rss------generative_ai-5",
+      "why": "总结 AI 修图常被改坏的地方，并给出「保留清单」写法，改图时能直接用。",
+      "id": "04761dfb8cc9408c"
     },
     {
-      "title": "HappyWan vs Kling 4.5",
-      "url": "https://medium.com/@bayedose/happywan-vs-kling-4-5-9b1129a28016?source=rss------generative_ai-5",
-      "why": "对比两个视频模型的实际表现，帮助按镜头需求选模型。",
-      "id": "e2a91e5e9372de5f"
+      "title": "Why Asking AI to Fix One Typo Quietly Ruins Your Best Image",
+      "url": "https://medium.com/@lili.hao.hl/why-asking-ai-to-fix-one-typo-quietly-ruins-your-best-image-926799de5f5e?source=rss------ai_art-5",
+      "why": "用一个「只改个错字」的例子提醒 AI 编辑的连锁破坏，帮你养成局部修改的习惯。",
+      "id": "e93e8000ea384af3"
     },
     {
-      "title": "How to Write a Shot List for an AI Video Model",
-      "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "把分镜落到 AI 视频模型能读懂的镜头清单，减少生成跑偏。",
-      "id": "f08d2875189be053"
-    },
-    {
-      "title": "How to Create a Recognizable Art Style Without Naming an Artist",
-      "url": "https://medium.com/prompt-odyssey/how-to-create-a-recognizable-art-style-without-naming-an-artist-8881448b9d7c?source=rss------ai_art-5",
-      "why": "不靠“某导演或画家风格”也能写出可复现的视觉风格提示词。",
-      "id": "e28fe770da7abe47"
+      "title": "我用 GPT-6.3Astra + Tripo 打造了一座能逛能玩的 3D 美食江湖（附教程）",
+      "url": "https://www.woshipm.com/ai/6512358.html",
+      "why": "中文附教程，完整走一遍从 AI 生成到 3D 可逛场景的流程，适合当练手项目。",
+      "id": "e19da93bedacc067"
     }
   ]
 }
