@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-18",
-  "summary": "今天的内容集中在能直接上手的实操：剪辑侧有 B-roll 复刻方法、45 秒产品短片的节奏设计与声音剪辑；导演侧教你用希区柯克式构图、把情绪转成画面，以及为 AI 视频写镜头描述；分镜与提示词工作流、AI 修图避坑和一条 3D 场景教程也值得跟着做一遍。",
+  "date": "2026-12-19",
+  "summary": "今天的内容集中在可直接上手的手艺：剪辑侧有 AI B-roll 复刻、调色校准和开头两秒的钩子设计；导演与分镜侧强调把提示词当镜头语言来写，并用分镜和镜头清单提前规划 AI 视频；AI 创作技巧则覆盖图层感知合成与提示词习惯修正。整体适合按“先规划镜头，再生成素材，最后剪辑调色”的流程学习。",
   "picks": [
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "从复刻优秀 B-roll 入手，给出可落地的 AI 素材制作路径，适合马上跟着练。",
+      "why": "从复刻优秀 B-roll 入手，能直接学到 AI 生成辅助镜头的实操路径。",
       "id": "524c8e0e12c5dce6"
     },
     {
-      "title": "Designing 45-Second Product Stories in One Pass: Hook, Demo and Callout Timing With Native Audio",
-      "url": "https://medium.com/@sunluna668/designing-45-second-product-stories-in-one-pass-hook-demo-and-callout-timing-with-native-audio-bb9272e5b386?source=rss------video_production-5",
-      "why": "拆解 45 秒产品短片的钩子、演示、标注时间点与原生音频配合，直接关系到剪辑节奏。",
-      "id": "3cd85ebe55827242"
+      "title": "How to Calibrate a Monitor for Accurate Color Grading",
+      "url": "https://medium.com/@techquantra/how-to-calibrate-a-monitor-for-accurate-color-grading-067e5736c3d4?source=rss------color_grading-5",
+      "why": "讲清显示器校准与调色准确性的基础，适合补齐后期色彩工作流。",
+      "id": "de67cda424a1c8a1"
     },
     {
-      "title": "What The Graduate Taught Me About Editing Sound",
-      "url": "https://medium.com/@partners_12121/what-the-graduate-taught-me-about-editing-sound-aca21b17762f?source=rss------film_making-5",
-      "why": "借《毕业生》讲声音剪辑的思路，帮你在后期里用声音而不是画面制造情绪。",
-      "id": "b381b043816bef97"
-    },
-    {
-      "title": "What Hitchcock’s Rear Window Taught Me About Framing a Shot",
-      "url": "https://medium.com/@partners_12121/what-hitchcocks-rear-window-taught-me-about-framing-a-shot-696476ee2608?source=rss------film_making-5",
-      "why": "用《后窗》讲清景框与视线的调度逻辑，是最经典的镜头语言教材级案例。",
-      "id": "d016808a6409fc47"
+      "title": "Clients Don’t Pay for Edits. They Pay for the First 2 Seconds.",
+      "url": "https://medium.com/@rawfootagehub/clients-dont-pay-for-edits-they-pay-for-the-first-2-seconds-8ddad33f64aa?source=rss------video_editing-5",
+      "why": "用“前两秒”解释剪辑如何抓注意力，适合优化短视频开头节奏。",
+      "id": "a291d34b95b55573"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把提示词当导演指令写，给出电影感 AI 视频镜头描述的写法，兼顾导演思维与 AI 工作流。",
+      "why": "把提示词写作类比为导演写镜头描述，直接提升 AI 视频的镜头语言控制。",
       "id": "87a34c0e0b39e005"
     },
     {
-      "title": "Beyond the Script: How a Director Translates Emotion Into Visuals",
-      "url": "https://ankushkumarvideodirector.medium.com/beyond-the-script-how-a-director-translates-emotion-into-visuals-1db2f7c0ae48?source=rss------cinematography-5",
-      "why": "讲导演如何把抽象情绪翻译成具体视觉选择，适合拍摄前做视觉方案时参考。",
-      "id": "94de62702501dce7"
+      "title": "Learn AI Filmmaking Day 3 — Moving the Camera",
+      "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-3-moving-the-camera-4e719e32a144?source=rss------ai_video-5",
+      "why": "聚焦 AI 电影制作中的摄影机运动，适合学习运镜提示词与镜头调度。",
+      "id": "16df762f58b5b891"
     },
     {
-      "title": "From Storyboard to Shot List: Planning an AI-Generated Brand Film Before You Type a Prompt",
-      "url": "https://medium.com/@heriona888/from-storyboard-to-shot-list-planning-an-ai-generated-brand-film-before-you-type-a-prompt-1e35233b35c5?source=rss------motion_design-5",
-      "why": "在输入提示词之前先完成分镜到镜头表的规划，避免 AI 生成时边想边改。",
-      "id": "1533f1e6b2f30d6b"
+      "title": "How to Write a Shot List for an AI Video Model",
+      "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
+      "why": "提供面向 AI 视频模型的镜头清单写法，便于从创意落到可执行提示词。",
+      "id": "f08d2875189be053"
     },
     {
-      "title": "What Actually Breaks in AI Photo Edits (and How I Write Keep-Lists Now)",
-      "url": "https://medium.com/@timexplorestools/what-actually-breaks-in-ai-photo-edits-and-how-i-write-keep-lists-now-d8772f739480?source=rss------generative_ai-5",
-      "why": "总结 AI 修图常被改坏的地方，并给出「保留清单」写法，改图时能直接用。",
-      "id": "04761dfb8cc9408c"
+      "title": "How to Storyboard a Phone Call in a Short Drama",
+      "url": "https://medium.com/@youzhenzuoteng843/how-to-storyboard-a-phone-call-in-a-short-drama-6f39d9738b4b?source=rss------storyboarding-5",
+      "why": "以短剧中的电话戏为例讲分镜，场景具体，适合短剧视觉规划。",
+      "id": "b4ffbe59681c6a9e"
     },
     {
-      "title": "Why Asking AI to Fix One Typo Quietly Ruins Your Best Image",
-      "url": "https://medium.com/@lili.hao.hl/why-asking-ai-to-fix-one-typo-quietly-ruins-your-best-image-926799de5f5e?source=rss------ai_art-5",
-      "why": "用一个「只改个错字」的例子提醒 AI 编辑的连锁破坏，帮你养成局部修改的习惯。",
-      "id": "e93e8000ea384af3"
+      "title": "Packaging & Banner Compositing With Layer-Aware AI: Cutting Manual Masking Time on Batch Shoots",
+      "url": "https://medium.com/@sunluna668/packaging-banner-compositing-with-layer-aware-ai-cutting-manual-masking-time-on-batch-shoots-58f8f85dfaac?source=rss------generative_ai-5",
+      "why": "图层感知 AI 合成能减少批量拍摄中的手动遮罩，适合商业视觉后期提效。",
+      "id": "880d97de167d0bd2"
     },
     {
-      "title": "我用 GPT-6.3Astra + Tripo 打造了一座能逛能玩的 3D 美食江湖（附教程）",
-      "url": "https://www.woshipm.com/ai/6512358.html",
-      "why": "中文附教程，完整走一遍从 AI 生成到 3D 可逛场景的流程，适合当练手项目。",
-      "id": "e19da93bedacc067"
+      "title": "12 Claude Prompting Habits You Need to Unlearn (Even Anthropic Says So)",
+      "url": "https://medium.com/@asheeshm81/12-claude-prompting-habits-you-need-to-unlearn-even-anthropic-says-so-e4b25fef40f2?source=rss------prompt_engineering-5",
+      "why": "纠正常见的 Claude 提示词习惯，适合优化日常 AI 创作工作流。",
+      "id": "03b78c4bc5889c35"
+    },
+    {
+      "title": "How to Turn an OC into a Chibi Sticker Pack and Animated Chibi Emotes",
+      "url": "https://medium.com/@merl98509/how-to-turn-an-oc-into-a-chibi-sticker-pack-and-animated-chibi-emotes-6e3ea48c6a2c?source=rss------ai_art-5",
+      "why": "从 OC 到 Q 版贴纸与动态表情的完整教程，适合学习 AI 角色衍生内容制作。",
+      "id": "51bf483a5668a83c"
     }
   ]
 }
