@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-19",
-  "summary": "今天的内容集中在可直接上手的手艺：剪辑侧有 AI B-roll 复刻、调色校准和开头两秒的钩子设计；导演与分镜侧强调把提示词当镜头语言来写，并用分镜和镜头清单提前规划 AI 视频；AI 创作技巧则覆盖图层感知合成与提示词习惯修正。整体适合按“先规划镜头，再生成素材，最后剪辑调色”的流程学习。",
+  "date": "2026-12-20",
+  "summary": "今天最值得学的是把「提示词写成镜头说明」这一套导演思路，以及把分镜落成可执行 shot list 的流程；剪辑侧有 B-roll 复刻法和把编剧、导演、剪辑串进一个 AI 工作流的实操；另外补上 AI 图像负向提示词、风格提示词与提示词测试方法，能直接用在日常出片上。",
   "picks": [
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "从复刻优秀 B-roll 入手，能直接学到 AI 生成辅助镜头的实操路径。",
+      "why": "中文实操：用「先复刻再改写」的方法让 AI 生成可用 B-roll，可直接照搬流程练手。",
       "id": "524c8e0e12c5dce6"
     },
     {
-      "title": "How to Calibrate a Monitor for Accurate Color Grading",
-      "url": "https://medium.com/@techquantra/how-to-calibrate-a-monitor-for-accurate-color-grading-067e5736c3d4?source=rss------color_grading-5",
-      "why": "讲清显示器校准与调色准确性的基础，适合补齐后期色彩工作流。",
-      "id": "de67cda424a1c8a1"
-    },
-    {
-      "title": "Clients Don’t Pay for Edits. They Pay for the First 2 Seconds.",
-      "url": "https://medium.com/@rawfootagehub/clients-dont-pay-for-edits-they-pay-for-the-first-2-seconds-8ddad33f64aa?source=rss------video_editing-5",
-      "why": "用“前两秒”解释剪辑如何抓注意力，适合优化短视频开头节奏。",
-      "id": "a291d34b95b55573"
+      "title": "我把编剧、导演、制片、剪辑，都装进了豆包工作",
+      "url": "https://www.woshipm.com/ai/6502812.html",
+      "why": "把编剧、导演、制片、剪辑四步塞进同一 AI 工作台的完整工作流拆解，豆包+剪映这条线只留这一条看即可。",
+      "id": "2ad9801860674b45"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把提示词写作类比为导演写镜头描述，直接提升 AI 视频的镜头语言控制。",
+      "why": "讲清「提示词即导演」：如何把镜头描述写成景别、机位、运动、光线齐全的句子，AI 视频出片稳定度立刻不同。",
       "id": "87a34c0e0b39e005"
     },
     {
-      "title": "Learn AI Filmmaking Day 3 — Moving the Camera",
-      "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-3-moving-the-camera-4e719e32a144?source=rss------ai_video-5",
-      "why": "聚焦 AI 电影制作中的摄影机运动，适合学习运镜提示词与镜头调度。",
-      "id": "16df762f58b5b891"
+      "title": "Why Modern Blockbusters Look Too Clean — and Why That’s Killing Their Texture",
+      "url": "https://medium.com/@gdfxtcpfck158988/why-modern-blockbusters-look-too-clean-and-why-thats-killing-their-texture-02e8883391b3?source=rss------filmmaking-5",
+      "why": "从胶片质感与画面「脏度」角度解释现代大片为何发塑料感，给调色与镜头选择提供可迁移的判断标准。",
+      "id": "e69af34161290a3f"
+    },
+    {
+      "title": "Before the Camera Rolls: How I Actually Build a Scene",
+      "url": "https://ankushkumarvideodirector.medium.com/before-the-camera-rolls-how-i-actually-build-a-scene-ffba4d73f966?source=rss------cinematography-5",
+      "why": "开拍前怎么把一场戏拆成可拍元素：人物目标、空间、镜头顺序，实拍与 AI 预演都能用的场面构建法。",
+      "id": "14554b931bdb9443"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "提供面向 AI 视频模型的镜头清单写法，便于从创意落到可执行提示词。",
+      "why": "手把手教给 AI 视频模型写 shot list，把抽象分镜转成模型能读懂逐条指令。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "How to Storyboard a Phone Call in a Short Drama",
-      "url": "https://medium.com/@youzhenzuoteng843/how-to-storyboard-a-phone-call-in-a-short-drama-6f39d9738b4b?source=rss------storyboarding-5",
-      "why": "以短剧中的电话戏为例讲分镜，场景具体，适合短剧视觉规划。",
-      "id": "b4ffbe59681c6a9e"
+      "title": "The 2026 Multi-Model Creative Workflow: How to Pair 8K Keyframe Art With 4K AI Cinema in One…",
+      "url": "https://medium.com/@cnych/the-2026-multi-model-creative-workflow-how-to-pair-8k-keyframe-art-with-4k-ai-cinema-in-one-6ae715dfd0a4?source=rss------ai_art-5",
+      "why": "8K 关键帧美术 + 4K AI 影像的多模型混搭工作流，解决单模型画质与一致性两头难兼顾的问题。",
+      "id": "abd92688d9c0b12e"
     },
     {
-      "title": "Packaging & Banner Compositing With Layer-Aware AI: Cutting Manual Masking Time on Batch Shoots",
-      "url": "https://medium.com/@sunluna668/packaging-banner-compositing-with-layer-aware-ai-cutting-manual-masking-time-on-batch-shoots-58f8f85dfaac?source=rss------generative_ai-5",
-      "why": "图层感知 AI 合成能减少批量拍摄中的手动遮罩，适合商业视觉后期提效。",
-      "id": "880d97de167d0bd2"
+      "title": "Complete List of Negative Prompts That Fix AI Images",
+      "url": "https://james-palm.medium.com/negative-prompts-ai-images-fd8566997771?source=rss------ai_art-5",
+      "why": "一份可直接抄的负向提示词清单，专治 AI 图片畸变、多余肢体与糊脸。",
+      "id": "87b98ce417cef110"
     },
     {
-      "title": "12 Claude Prompting Habits You Need to Unlearn (Even Anthropic Says So)",
-      "url": "https://medium.com/@asheeshm81/12-claude-prompting-habits-you-need-to-unlearn-even-anthropic-says-so-e4b25fef40f2?source=rss------prompt_engineering-5",
-      "why": "纠正常见的 Claude 提示词习惯，适合优化日常 AI 创作工作流。",
-      "id": "03b78c4bc5889c35"
+      "title": "Sci-Fi Art Styles for AI Prompts: Cyberpunk to Solarpunk (Part 5)",
+      "url": "https://medium.com/@korotkin/sci-fi-art-styles-for-ai-prompts-cyberpunk-to-solarpunk-part-5-65e7a0dc074c?source=rss------ai_art-5",
+      "why": "赛博朋克到太阳朋克的风格提示词词表，给 AI 视频做统一美术设定时最省时间的参考。",
+      "id": "e4ea83403f44df37"
     },
     {
-      "title": "How to Turn an OC into a Chibi Sticker Pack and Animated Chibi Emotes",
-      "url": "https://medium.com/@merl98509/how-to-turn-an-oc-into-a-chibi-sticker-pack-and-animated-chibi-emotes-6e3ea48c6a2c?source=rss------ai_art-5",
-      "why": "从 OC 到 Q 版贴纸与动态表情的完整教程，适合学习 AI 角色衍生内容制作。",
-      "id": "51bf483a5668a83c"
+      "title": "How to Test LLM Prompts: Structured Outputs, Model Settings, and Evaluation",
+      "url": "https://medium.com/@dassahil31998/how-to-test-llm-prompts-structured-outputs-model-settings-and-evaluation-beb4d8c9d47e?source=rss------prompt_engineering-5",
+      "why": "教你怎么测提示词：结构化输出、模型参数与评测方法，让 AI 工作流从碰运气变成可复现。",
+      "id": "250c41f4fb932c2b"
     }
   ]
 }
