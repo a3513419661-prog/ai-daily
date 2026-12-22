@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-21",
-  "summary": "今天的内容几乎全是「能直接照着做」的实操帖：怎么让 AI 出合格的 B-roll（补镜素材）、把剪辑思路直接写进提示词、用镜头描述和运镜指令来「导演」AI 视频，以及分镜脚本和镜头清单的写法流程。另有一篇专门讲脚本转分镜的步骤，还有关于打光和给宣传片做创作简报的反应拆解，适合当成工作流模板存下来。豆包工作接剪映的那条，值得看一眼它们怎么做流程编排，不必纠结合并了一堆插件新闻。",
+  "date": "2026-12-22",
+  "summary": "今天重点能学到 AI 视频的实操方法：B-roll 复刻、改场景不重拍、AE 合成与批量广告片拆解；导演侧聚焦镜头描述、运镜和提示词式调度；分镜侧给出 AI 视频可用的 shot list 写法。另补上 AI 视频画面畸变的 5 个修复思路和可版本化的提示词工作流。",
   "picks": [
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "从复刻优秀 B-roll 入手，反推 AI 出片可控的提示词与参数，中文实操完整。",
+      "why": "从复刻优质 B-roll 入手，适合直接练 AI 素材的镜头质感与剪辑衔接。",
       "id": "524c8e0e12c5dce6"
     },
     {
-      "title": "Learn AI Filmmaking Day 5 — Editing Inside the Prompt",
-      "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-5-editing-inside-the-prompt-a00050fe7a85?source=rss------ai_video-5",
-      "why": "把剪辑判断（节奏、切点、素材取舍）提前写进提示词，是 AI 视频里最容易被忽略的一环。",
-      "id": "7cbb408ba5ddf5f0"
+      "title": "AI Video Editing: How to Change a Scene Without Reshooting",
+      "url": "https://medium.com/@nina-chen/ai-video-editing-how-to-change-a-scene-without-reshooting-f68515958976?source=rss------filmmaking-5",
+      "why": "讲清如何用 AI 改场景而不重拍，对后期补拍和局部重制很实用。",
+      "id": "84b824062dd29480"
     },
     {
-      "title": "我把编剧、导演、制片、剪辑，都装进了豆包工作",
-      "url": "https://www.woshipm.com/ai/6502812.html",
-      "why": "作者把编剧到剪辑全线塞进同一个工作流，可拆出你要的环节复用。",
-      "id": "2ad9801860674b45"
+      "title": "You Can Use Substance in After Effects, and It’s Less Scary Than It Sounds",
+      "url": "https://www.provideocoalition.com/you-can-use-substance-in-after-effects-and-its-less-scary-than-it-sounds/",
+      "why": "把 Substance 放进 After Effects 的工作流讲得可上手，适合补材质与合成技巧。",
+      "id": "62b4c8a758ca79b3"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "讲清楚镜头描述该怎么写——景别、机位、运动、光影，是提示词变「导演语言」的核心方法。",
+      "why": "把提示词写成镜头描述，直接训练 AI 视频的导演思维和场面调度。",
       "id": "87a34c0e0b39e005"
     },
     {
       "title": "Learn AI Filmmaking Day 3 — Moving the Camera",
       "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-3-moving-the-camera-4e719e32a144?source=rss------ai_video-5",
-      "why": "专注运镜的第三天课程，把推拉摇移对应的提示词写法拆得最细。",
+      "why": "聚焦 AI 电影制作中的运镜练习，适合系统补镜头运动语言。",
       "id": "16df762f58b5b891"
+    },
+    {
+      "title": "Why AI Video Faces Warp Mid-Clip, and 5 Fixes That Help",
+      "url": "https://medium.com/@nue_ai_video/why-ai-video-faces-warp-mid-clip-and-5-fixes-that-help-1a6556ea77b3?source=rss------ai_video-5",
+      "why": "针对 AI 视频中段崩坏的常见问题给出 5 个可执行修复方法。",
+      "id": "54d8abfafa02e483"
+    },
+    {
+      "title": "A prompt is a work instruction: a six-part stack, versioned library, golden-set rubric and release…",
+      "url": "https://medium.com/@careernote/a-prompt-is-a-work-instruction-a-six-part-stack-versioned-library-golden-set-rubric-and-release-8c771ffab6ee?source=rss------prompt_engineering-5",
+      "why": "把提示词当工作指令管理，提供六段式结构、版本库和评测思路。",
+      "id": "785ce7d9fc29b23f"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "面向 AI 视频模型的镜头清单格式，一次生成前先把每个镜头定义清楚。",
+      "why": "专门讲如何为 AI 视频模型写 shot list，连接分镜与生成提示词。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "How to Storyboard a Phone Call in a Short Drama",
-      "url": "https://medium.com/@youzhenzuoteng843/how-to-storyboard-a-phone-call-in-a-short-drama-6f39d9738b4b?source=rss------storyboarding-5",
-      "why": "用「电话戏」这个具体难题讲分镜如何交代空间与信息，可迁移到短剧调度。",
-      "id": "b4ffbe59681c6a9e"
+      "title": "Lovart 上线 Video Agent！批量拆爆款、一张图直出完整广告片（附 3 个实操案例）",
+      "url": "https://www.woshipm.com/ai/6514494.html",
+      "why": "Lovart Video Agent 的 3 个实操案例，适合学批量拆爆款和广告片生成流程。",
+      "id": "4b9f4a00609d016c"
     },
     {
-      "title": "Stop Asking AI for Ideas: Use the 4-Slot Prompt Formula Instead",
-      "url": "https://medium.com/@seungil2269/stop-asking-ai-for-ideas-use-the-4-slot-prompt-formula-instead-483667a6562d?source=rss------prompt_engineering-5",
-      "why": "四槽位提示词公式，直接替代「让 AI 帮我想创意」的空转式提问法。",
-      "id": "095ce0505e1c51f4"
-    },
-    {
-      "title": "Your AI Photos Don’t Need More Filters — They Need Better Prompts",
-      "url": "https://medium.com/@cassaundrawilliams/your-ai-photos-dont-need-more-filters-they-need-better-prompts-1f325154c7ae?source=rss------ai_art-5",
-      "why": "用提示词而不是滤镜解决画面平淡的问题，适合当 AI 生成图的自查清单。",
-      "id": "a36198df671e28a1"
-    },
-    {
-      "title": "How to Make Tiny Fantasy Worlds Glow With Light",
-      "url": "https://medium.com/tanda-ai-art-library/how-to-make-tiny-fantasy-worlds-glow-with-light-e276cd4e21fb?source=rss------ai_art-5",
-      "why": "打光教程，讲小场景怎么用光线造氛围，剪辑调色前的视觉基础。",
-      "id": "202b90b8eed002ee"
+      "title": "How to Make the 2026 Explosion and La Bamba Subway AI Videos in ~75 Seconds",
+      "url": "https://medium.com/@owoamier/how-to-make-the-2026-explosion-and-la-bamba-subway-ai-videos-in-75-seconds-4868d03d3190?source=rss------ai_video-5",
+      "why": "用约 75 秒拆解热门 AI 短视频的做法，适合快速复现节奏与爆点。",
+      "id": "9f098fe60e24693c"
     }
   ]
 }
