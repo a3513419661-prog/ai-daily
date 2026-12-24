@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-23",
-  "summary": "今天的实操内容集中在三条线：AI 视频的提示词与镜头描述写法（把提示词当分镜/导演来写）、剪辑端的调色与 B-roll 复刻流程、以及分镜与镜头表的准备方法。另有几条关于提示词可靠性（让 AI 敢说“不知道”）与色彩工具的小技巧，可直接套用到日常制作里。",
+  "date": "2026-12-24",
+  "summary": "今天重点能学到三块实操：用复刻法打磨 AI B-roll 与转场剪辑，把提示词写成“导演/分镜”来组织 AI 视频，以及从声音分层、镜头清单到提示词习惯的完整工作流。也有一条从创意到 46 秒短片的创作过程，适合作为小型项目练习参考。",
   "picks": [
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "从复刻现成 B-roll 入手反向拆解 AI 生成流程，是当下最可落地的 AI 素材训练法。",
+      "why": "用复刻法拆解优秀 B-roll 的镜头与提示词，适合直接照着练 AI 素材生成。",
       "id": "524c8e0e12c5dce6"
     },
     {
-      "title": "Learn AI Filmmaking Day 5 — Editing Inside the Prompt",
-      "url": "https://medium.com/@Micheal-Lanham/learn-ai-filmmaking-day-5-editing-inside-the-prompt-a00050fe7a85?source=rss------ai_video-5",
-      "why": "把剪辑思维放进提示词里做“提示词内剪辑”，适合搭建 AI 视频的工作流顺序。",
-      "id": "7cbb408ba5ddf5f0"
+      "title": "How to Achieve Smooth Transitions: Best Techniques for Video Editing",
+      "url": "https://medium.com/@expertgraphicinternational/how-to-achieve-smooth-transitions-best-techniques-for-video-editing-e7af45ef11d4?source=rss------filmmaking-5",
+      "why": "讲清平滑转场的实用手法，可直接用于剪辑节奏与衔接练习。",
+      "id": "2db15492c130282b"
     },
     {
-      "title": "CapCut mobile cannot import custom LUTs. Here is what I use on iPhone.",
-      "url": "https://medium.com/@bukunmiakinfenwa/capcut-mobile-cannot-import-custom-luts-here-is-what-i-use-on-iphone-1217f40485d6?source=rss------color_grading-5",
-      "why": "剪映手机端无法导入自定义 LUT 的替代方案，直接解决手机调色的实际卡点。",
-      "id": "4a0db94f292ba04a"
+      "title": "How I edit my social media videos with Claude",
+      "url": "https://medium.com/write-a-catalyst/how-i-edit-my-social-media-videos-with-claude-c3cfa02998fe?source=rss------video_editing-5",
+      "why": "展示用 Claude 辅助社媒视频剪辑的实际流程，偏可复用的 AI 剪辑工作流。",
+      "id": "39d12dc18f32987f"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把镜头语言翻译成可写的镜头描述，是 AI 视频从“能出片”到“有电影感”的关键一课。",
+      "why": "把镜头描述拆成可执行的提示词写法，是 AI 视频导演思维的实操入口。",
       "id": "87a34c0e0b39e005"
     },
     {
-      "title": "Using color bars to calibrate a monitor",
-      "url": "https://www.videomaker.com/article/c10/17816-how-to-calibrate-a-monitor/",
-      "why": "用彩条校准监视器，后期看片和调色判断的基础功，操作简单但很多人跳过了。",
-      "id": "a958008040caa3ce"
+      "title": "Stop Prompting Claude for Videos. Give It a Director",
+      "url": "https://medium.com/cross-commit/stop-prompting-claude-for-videos-give-it-a-director-af6f5ca1195b?source=rss------ai_video-5",
+      "why": "主张给 Claude 一个“导演”角色来组织视频生成，适合学 AI 视频工作流。",
+      "id": "7c1333928bec84d4"
     },
     {
-      "title": "How to Storyboard a Phone Call in a Short Drama",
-      "url": "https://medium.com/@youzhenzuoteng843/how-to-storyboard-a-phone-call-in-a-short-drama-6f39d9738b4b?source=rss------storyboarding-5",
-      "why": "短剧里最难拍的电话戏该怎么拆成分镜，有具体场景可照着改。",
-      "id": "b4ffbe59681c6a9e"
+      "title": "The Prompt Is the Storyboard: How I Direct AI Video Scenes for Gulf Brands",
+      "url": "https://medium.com/@yehyamofed/the-prompt-is-the-storyboard-how-i-direct-ai-video-scenes-for-gulf-brands-1088eb7916bc?source=rss------video_production-5",
+      "why": "把提示词当分镜来写，讲 AI 视频场景调度与品牌片叙事。",
+      "id": "163b87eae2b40afb"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "给 AI 视频模型写镜头表的写法，能让一次生成的成功率明显提升。",
+      "why": "教你为 AI 视频模型写镜头清单，直接补足生成前的分镜规划环节。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "How the Top 1% Use Claude: 6 Smart Ways to Get Better Results",
-      "url": "https://medium.com/@gawaisgtasleem/how-the-top-1-use-claude-6-smart-ways-to-get-better-results-16fe0bf510c7?source=rss------prompt_engineering-5",
-      "why": "6 个进阶提示词用法，适合把 Claude 从“聊天”推向“按流程干活”。",
-      "id": "9418fbe6cfff5361"
+      "title": "Foley, Ambience, Dialogue: Sort the Sound Layers Before You Prompt a Short Clip",
+      "url": "https://medium.com/@7w0g2qv3/foley-ambience-dialogue-sort-the-sound-layers-before-you-prompt-a-short-clip-a60ac519cedd?source=rss------filmmaking-5",
+      "why": "先梳理对白、环境声、拟音再写提示词，适合提升短片声音层次。",
+      "id": "bef3c042bc0c50f6"
     },
     {
-      "title": "My AI Sounds Certain When It’s Guessing. I Made “Unknown” a Valid Answer",
-      "url": "https://medium.com/@goma-ai-practice/my-ai-sounds-certain-when-its-guessing-i-made-unknown-a-valid-answer-459286b819eb?source=rss------prompt_engineering-5",
-      "why": "把“不确定”设为合法输出，是减少 AI 一本正经胡说的实用提示词约束。",
-      "id": "f494f7f4c36917fe"
+      "title": "Prompt Engineering for Business Users: Seven Habits That Work",
+      "url": "https://merfantz.medium.com/prompt-engineering-for-business-users-seven-habits-that-work-c7a8960e46e1?source=rss------prompt_engineering-5",
+      "why": "给出七条可落地的提示词习惯，适合把提示词工程变成日常流程。",
+      "id": "fdcd520d229760ec"
     },
     {
-      "title": "How to use Adobe Color to perfect your design",
-      "url": "https://www.videomaker.com/how-to/editing/color-correction/adobe-color/",
-      "why": "用 Adobe Color 快速取配色，可直接迁移到剪辑调色与画面色彩统一上。",
-      "id": "9cdce91681494652"
+      "title": "He Said I Was Guarding Myself Against Him: Turning an AI's Sense of Boundaries Into a 46-Second Short Film",
+      "url": "https://dev.to/engine7/he-said-i-was-guarding-myself-against-him-turning-an-ais-sense-of-boundaries-into-a-46-second-3164",
+      "why": "从 AI 边界感到 46 秒短片，展示一个完整的小型创作过程，偏方法而非新闻。",
+      "id": "432631e6dd450509"
     }
   ]
 }
