@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-24",
-  "summary": "今天重点能学到三块实操：用复刻法打磨 AI B-roll 与转场剪辑，把提示词写成“导演/分镜”来组织 AI 视频，以及从声音分层、镜头清单到提示词习惯的完整工作流。也有一条从创意到 46 秒短片的创作过程，适合作为小型项目练习参考。",
+  "date": "2026-12-25",
+  "summary": "今天最值得学的是把 AI 视频拆成可执行的流程：先用分镜和镜头清单确定要拍什么，再用导演式提示词控制画面；剪辑侧可以借鉴 B-roll 复刻、预设决策和豆包工作流，AI 创作上则要建立反馈循环而不是只改提示词。",
   "picks": [
     {
       "title": "让 AI 做好 B-roll，我决定先从复刻开始",
       "url": "https://www.woshipm.com/ai/6470298.html",
-      "why": "用复刻法拆解优秀 B-roll 的镜头与提示词，适合直接照着练 AI 素材生成。",
+      "why": "从复刻优秀 B-roll 入手，适合直接拆解并练习 AI 画面质感与剪辑插入逻辑。",
       "id": "524c8e0e12c5dce6"
     },
     {
-      "title": "How to Achieve Smooth Transitions: Best Techniques for Video Editing",
-      "url": "https://medium.com/@expertgraphicinternational/how-to-achieve-smooth-transitions-best-techniques-for-video-editing-e7af45ef11d4?source=rss------filmmaking-5",
-      "why": "讲清平滑转场的实用手法，可直接用于剪辑节奏与衔接练习。",
-      "id": "2db15492c130282b"
+      "title": "我把编剧、导演、制片、剪辑，都装进了豆包工作",
+      "url": "https://www.woshipm.com/ai/6502812.html",
+      "why": "把编剧、导演、制片、剪辑串进豆包工作流，能直接借鉴 AI 协同制作流程。",
+      "id": "2ad9801860674b45"
     },
     {
-      "title": "How I edit my social media videos with Claude",
-      "url": "https://medium.com/write-a-catalyst/how-i-edit-my-social-media-videos-with-claude-c3cfa02998fe?source=rss------video_editing-5",
-      "why": "展示用 Claude 辅助社媒视频剪辑的实际流程，偏可复用的 AI 剪辑工作流。",
-      "id": "39d12dc18f32987f"
+      "title": "A preset is a decision you make once",
+      "url": "https://medium.com/@rabhikhalid70/a-preset-is-a-decision-you-make-once-e15df4c87aff?source=rss------color_grading-5",
+      "why": "用“预设是一次性决策”的思路讲调色与风格统一，适合剪辑时建立稳定视觉规则。",
+      "id": "8d9c0a2937734a29"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把镜头描述拆成可执行的提示词写法，是 AI 视频导演思维的实操入口。",
+      "why": "把提示词写成镜头描述，直接训练 AI 视频的机位、景别和运动语言。",
       "id": "87a34c0e0b39e005"
     },
     {
-      "title": "Stop Prompting Claude for Videos. Give It a Director",
-      "url": "https://medium.com/cross-commit/stop-prompting-claude-for-videos-give-it-a-director-af6f5ca1195b?source=rss------ai_video-5",
-      "why": "主张给 Claude 一个“导演”角色来组织视频生成，适合学 AI 视频工作流。",
-      "id": "7c1333928bec84d4"
-    },
-    {
-      "title": "The Prompt Is the Storyboard: How I Direct AI Video Scenes for Gulf Brands",
-      "url": "https://medium.com/@yehyamofed/the-prompt-is-the-storyboard-how-i-direct-ai-video-scenes-for-gulf-brands-1088eb7916bc?source=rss------video_production-5",
-      "why": "把提示词当分镜来写，讲 AI 视频场景调度与品牌片叙事。",
-      "id": "163b87eae2b40afb"
+      "title": "When Should Music Enter a Scene, and When Should It Stay Silent?",
+      "url": "https://roohdaarie.medium.com/when-should-music-enter-a-scene-and-when-should-it-stay-silent-2c7281f53598?source=rss------film_making-5",
+      "why": "讲清楚音乐何时进、何时留白，是提升情绪节奏和导演判断的实用切入点。",
+      "id": "6cf8cf2345223842"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "教你为 AI 视频模型写镜头清单，直接补足生成前的分镜规划环节。",
+      "why": "面向 AI 视频模型写 shot list，能把创意转成可执行镜头清单。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "Foley, Ambience, Dialogue: Sort the Sound Layers Before You Prompt a Short Clip",
-      "url": "https://medium.com/@7w0g2qv3/foley-ambience-dialogue-sort-the-sound-layers-before-you-prompt-a-short-clip-a60ac519cedd?source=rss------filmmaking-5",
-      "why": "先梳理对白、环境声、拟音再写提示词，适合提升短片声音层次。",
-      "id": "bef3c042bc0c50f6"
+      "title": "The Prompt Is the Storyboard: How I Direct AI Video Scenes for Gulf Brands",
+      "url": "https://medium.com/@yehyamofed/the-prompt-is-the-storyboard-how-i-direct-ai-video-scenes-for-gulf-brands-1088eb7916bc?source=rss------video_production-5",
+      "why": "把提示词当分镜来用，适合学习如何用文字组织场景顺序与镜头意图。",
+      "id": "163b87eae2b40afb"
     },
     {
-      "title": "Prompt Engineering for Business Users: Seven Habits That Work",
-      "url": "https://merfantz.medium.com/prompt-engineering-for-business-users-seven-habits-that-work-c7a8960e46e1?source=rss------prompt_engineering-5",
-      "why": "给出七条可落地的提示词习惯，适合把提示词工程变成日常流程。",
-      "id": "fdcd520d229760ec"
+      "title": "I Thought I Needed a Better Prompt. I Actually Needed a Better Feedback Loop.",
+      "url": "https://medium.com/@baheldeepti/i-thought-i-needed-a-better-prompt-i-actually-needed-a-better-feedback-loop-f873ea48f2ea?source=rss------prompt_engineering-5",
+      "why": "提醒创作者先搭建反馈循环，而不是不断换提示词，适合优化 AI 创作工作流。",
+      "id": "5d95b8d7ca46ea0f"
     },
     {
-      "title": "He Said I Was Guarding Myself Against Him: Turning an AI's Sense of Boundaries Into a 46-Second Short Film",
-      "url": "https://dev.to/engine7/he-said-i-was-guarding-myself-against-him-turning-an-ais-sense-of-boundaries-into-a-46-second-3164",
-      "why": "从 AI 边界感到 46 秒短片，展示一个完整的小型创作过程，偏方法而非新闻。",
-      "id": "432631e6dd450509"
+      "title": "Placing a Cosmetic Product Inside a Family Story",
+      "url": "https://medium.com/@wb6464/placing-a-cosmetic-product-inside-a-family-story-c41f747cd4c4?source=rss------ai_video-5",
+      "why": "用家庭故事承载化妆品产品，能学到产品植入与叙事融合的 AI 创作思路。",
+      "id": "9fd940e6430ee9a8"
+    },
+    {
+      "title": "How to Make Clothing Behave Like Real Fabric in AI Portraits",
+      "url": "https://medium.com/prompt-odyssey/how-to-make-clothing-behave-like-real-fabric-in-ai-portraits-07ef506d2222?source=rss------ai_art-5",
+      "why": "讲 AI 人像中衣物如何像真实面料一样运动，适合补充 AI 图像与视频的细节控制。",
+      "id": "d2ad0337045cea8b"
     }
   ]
 }
