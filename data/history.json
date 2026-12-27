@@ -3,14 +3,14 @@
     "title": "alibaba/open-code-review",
     "url": "https://github.com/alibaba/open-code-review",
     "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS,…",
-    "published": "2026-12-26T07:06:15Z",
+    "published": "2026-12-27T06:58:20Z",
     "source": "GitHub Trending",
     "source_id": "github_trending",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 61373,
-    "extra": "今日 +469 · Go",
+    "stars": 62000,
+    "extra": "今日 +433 · Go",
     "category": "tools",
     "tags": [],
     "score": 48.4,
@@ -52,7 +52,7 @@
       "cli",
       "toolkit"
     ],
-    "score": 30.7,
+    "score": 25.9,
     "id": "48b28923bbeb952e",
     "first_seen": "2026-09-16"
   },
@@ -84,15 +84,15 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 40213,
-    "extra": "★ 40,213",
+    "stars": 40344,
+    "extra": "★ 40,344",
     "category": "drama",
     "tags": [
       "sora",
       "veo",
       "kling"
     ],
-    "score": 46.04,
+    "score": 30.3,
     "id": "8e1745e015e50e9e",
     "first_seen": "2026-09-16"
   },
@@ -106,8 +106,8 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 25282,
-    "extra": "★ 25,282",
+    "stars": 25343,
+    "extra": "★ 25,343",
     "category": "drama",
     "tags": [
       "短剧",
@@ -151,8 +151,8 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 29074,
-    "extra": "★ 29,074",
+    "stars": 29275,
+    "extra": "★ 29,275",
     "category": "tools",
     "tags": [
       "capcut",
@@ -240,8 +240,8 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 33544,
-    "extra": "★ 33,544",
+    "stars": 33613,
+    "extra": "★ 33,613",
     "category": "tools",
     "tags": [
       "workflow"
@@ -260,8 +260,8 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 329129,
-    "extra": "★ 329,129",
+    "stars": 329897,
+    "extra": "★ 329,897",
     "category": "tools",
     "tags": [],
     "score": 23.8,
@@ -272,20 +272,20 @@
     "title": "Graphify-Labs/graphify",
     "url": "https://github.com/Graphify-Labs/graphify",
     "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained,…",
-    "published": "2026-12-23T23:33:17Z",
+    "published": "2026-12-26T19:17:04Z",
     "source": "GitHub · Codex Skill",
     "source_id": "github_search",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 165038,
-    "extra": "★ 165,038",
+    "stars": 165347,
+    "extra": "★ 165,347",
     "category": "tools",
     "tags": [
       "explained",
       "cli"
     ],
-    "score": 26.6,
+    "score": 42.08,
     "id": "79cd21bd93d525b2",
     "first_seen": "2026-09-16"
   },
@@ -299,8 +299,8 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 61757,
-    "extra": "★ 61,757",
+    "stars": 61855,
+    "extra": "★ 61,855",
     "category": "tools",
     "tags": [],
     "score": 22.4,
@@ -337,8 +337,8 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 72802,
-    "extra": "★ 72,802",
+    "stars": 72991,
+    "extra": "★ 72,991",
     "category": "tools",
     "tags": [],
     "score": 23.8,
@@ -368,20 +368,20 @@
   "b43cfacc12a5a525": {
     "title": "sickn33/agentic-awesome-skills",
     "url": "https://github.com/sickn33/agentic-awesome-skills",
-    "summary": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "published": "2026-12-25T19:39:56Z",
+    "summary": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "published": "2026-12-27T00:40:58Z",
     "source": "GitHub · Codex 生态",
     "source_id": "github_search",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 55095,
-    "extra": "★ 55,095",
+    "stars": 55266,
+    "extra": "★ 55,266",
     "category": "tools",
     "tags": [
       "cli"
     ],
-    "score": 42.3,
+    "score": 46.94,
     "id": "b43cfacc12a5a525",
     "first_seen": "2026-09-16"
   },
@@ -395,11 +395,11 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 58293,
-    "extra": "★ 58,293",
+    "stars": 58360,
+    "extra": "★ 58,360",
     "category": "tools",
     "tags": [],
-    "score": 23.65,
+    "score": 21.0,
     "id": "badb0e3c83b528bf",
     "first_seen": "2026-09-16"
   },
@@ -413,8 +413,8 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 31637,
-    "extra": "★ 31,637",
+    "stars": 31673,
+    "extra": "★ 31,673",
     "category": "tools",
     "tags": [
       "cli"
@@ -693,775 +693,6 @@
     "id": "647b067e74f72ecf",
     "first_seen": "2026-09-27"
   },
-  "a9ecba354440c514": {
-    "title": "How to Remove a Watermark From Your Own Video Without Re-Editing the Whole Thing",
-    "url": "https://medium.com/@abhigyansaikia362/how-to-remove-a-watermark-from-your-own-video-without-re-editing-the-whole-thing-3473c012c1f6?source=rss------video_editing-5",
-    "summary": "You finally finish editing a video. Continue reading on Medium »",
-    "published": "2026-09-27T16:46:37Z",
-    "source": "Medium · 剪辑",
-    "source_id": "medium_editing",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "editing",
-    "craft_source": true,
-    "category": "editing",
-    "tags": [
-      "editing",
-      "how to"
-    ],
-    "score": 12.8,
-    "id": "a9ecba354440c514",
-    "first_seen": "2026-09-28"
-  },
-  "2a13f3d5ddb22a29": {
-    "title": "Nine Years of Game Commentary Led Me to Build My Own Editing Tools",
-    "url": "https://medium.com/@takatin/nine-years-of-game-commentary-led-me-to-build-my-own-editing-tools-63eaae62f5e7?source=rss------video_editing-5",
-    "summary": "Hi, I’m TAKATIN, a Japanese game commentator on YouTube. I’m starting this blog today. Here I’ll write about something I rarely talk about… Continue reading on Medium »",
-    "published": "2026-09-27T14:49:40Z",
-    "source": "Medium · 剪辑",
-    "source_id": "medium_editing",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "editing",
-    "craft_source": true,
-    "category": "editing",
-    "tags": [
-      "editing"
-    ],
-    "score": 11.4,
-    "id": "2a13f3d5ddb22a29",
-    "first_seen": "2026-09-28"
-  },
-  "2d483de107e69a79": {
-    "title": "I Built a Top-Rated YouTube Editing Business from Sargodha, Pakistan — Here’s Exactly How",
-    "url": "https://medium.com/@faizigfx6/i-built-a-top-rated-youtube-editing-business-from-sargodha-pakistan-heres-exactly-how-d7086ae4108d?source=rss------video_editing-5",
-    "summary": "Most people assume Top Rated on Upwork means you are based in the US or UK. I am based in Sargodha, Pakistan. I did it anyway. Continue reading on Medium »",
-    "published": "2026-09-27T08:04:04Z",
-    "source": "Medium · 剪辑",
-    "source_id": "medium_editing",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "editing",
-    "craft_source": true,
-    "category": "editing",
-    "tags": [
-      "editing"
-    ],
-    "score": 11.4,
-    "id": "2d483de107e69a79",
-    "first_seen": "2026-09-28"
-  },
-  "20e2135f8ed3e7bb": {
-    "title": "Your Protagonist Doesn’t Need to Be Likeable — They Need to Be Compelling",
-    "url": "https://filmwithchandrama.medium.com/your-protagonist-doesnt-need-to-be-likeable-they-need-to-be-compelling-bd666f743762?source=rss------screenwriting-5",
-    "summary": "A common piece of screenwriting advice says: Continue reading on Medium »",
-    "published": "2026-09-27T17:52:25Z",
-    "source": "Medium · 编剧",
-    "source_id": "medium_screenwriting",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "directing",
-    "craft_source": true,
-    "category": "directing",
-    "tags": [],
-    "score": 10.0,
-    "id": "20e2135f8ed3e7bb",
-    "first_seen": "2026-09-28"
-  },
-  "2f77f346d9f91b63": {
-    "title": "Good Architecture Deletes the Signals Your Agent Depends On",
-    "url": "https://towardsdatascience.com/good-architecture-deletes-the-signals-your-agent-depends-on/",
-    "summary": "Every boundary you draw removes a signal your tooling was relying on. That is a structure problem, not a search problem. \n The post Good Architecture Deletes the Signals Your Agent Depends On appeared first on Towards Data Science .",
-    "published": "2026-09-27T12:00:02Z",
-    "source": "Towards Data Science",
-    "source_id": "towardsdatascience",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "learning",
-    "craft_source": false,
-    "category": "learning",
-    "tags": [],
-    "score": 10.7,
-    "id": "2f77f346d9f91b63",
-    "first_seen": "2026-09-28"
-  },
-  "bce156ec3dd69554": {
-    "title": "In Defense of Anthropomorphism (Kind Of)",
-    "url": "https://medium.com/the-repo/in-defense-of-anthropomorphism-kind-of-20d33a64066b?source=rss------prompt_engineering-5",
-    "summary": "On manners, machines, and the habits that leak backwards into our organic little lives Continue reading on The Repo »",
-    "published": "2026-09-27T22:31:42Z",
-    "source": "Medium · 提示词",
-    "source_id": "medium_prompt_engineering",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "tools",
-    "tags": [
-      "repo"
-    ],
-    "score": 11.9,
-    "id": "bce156ec3dd69554",
-    "first_seen": "2026-09-28"
-  },
-  "08faf0a2c1d5eeec": {
-    "title": "Deterministic vs Indeterministic — The Two Instruction Styles Every AI Agent Needs",
-    "url": "https://donebutwhy.medium.com/deterministic-vs-indeterministic-the-two-instruction-styles-every-ai-agent-needs-c53137d9ba3b?source=rss------prompt_engineering-5",
-    "summary": "Why does the exact same agent setup nail a task on one run and go sideways on the next? Continue reading on Medium »",
-    "published": "2026-09-27T21:34:17Z",
-    "source": "Medium · 提示词",
-    "source_id": "medium_prompt_engineering",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 11.9,
-    "id": "08faf0a2c1d5eeec",
-    "first_seen": "2026-09-28"
-  },
-  "d2fc84fe691a69d6": {
-    "title": "I Sent GPT-6 Astra the Same Job Twice. One Brief Got Refused.",
-    "url": "https://medium.com/@lazargrr1/i-sent-gpt-6-astra-the-same-job-twice-one-brief-got-refused-a57dc1a1d951?source=rss------prompt_engineering-5",
-    "summary": "The version that produced nothing taught me more about my own business than the one that wrote a full listing. Continue reading on Medium »",
-    "published": "2026-09-27T20:54:31Z",
-    "source": "Medium · 提示词",
-    "source_id": "medium_prompt_engineering",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 11.2,
-    "id": "d2fc84fe691a69d6",
-    "first_seen": "2026-09-28"
-  },
-  "c82e0fb338c0589b": {
-    "title": "My Company Put My Copilot on a Diet",
-    "url": "https://medium.com/@pragadeeshgg/my-company-put-my-copilot-on-a-diet-d6446a056f1c?source=rss------prompt_engineering-5",
-    "summary": "Its diet was terrible. Turns out I was doing the cooking. Continue reading on Medium »",
-    "published": "2026-09-27T17:47:00Z",
-    "source": "Medium · 提示词",
-    "source_id": "medium_prompt_engineering",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 11.2,
-    "id": "c82e0fb338c0589b",
-    "first_seen": "2026-09-28"
-  },
-  "1e5125e0830a68b7": {
-    "title": "The English Compiler: Why Prompt Engineering Isn’t Just Fancy Googling",
-    "url": "https://medium.com/@satyearth/the-english-compiler-why-prompt-engineering-isnt-just-fancy-googling-67f20f48d912?source=rss------prompt_engineering-5",
-    "summary": "How talking to machines became a legitimate craft—and why clearer thinking is the only moat that matters. Continue reading on Medium »",
-    "published": "2026-09-27T17:43:31Z",
-    "source": "Medium · 提示词",
-    "source_id": "medium_prompt_engineering",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [
-      "prompt"
-    ],
-    "score": 12.6,
-    "id": "1e5125e0830a68b7",
-    "first_seen": "2026-09-28"
-  },
-  "e53f8658400b93ad": {
-    "title": "Prompt Engineering Is Dead. The Skill Everyone Spent Two Years Learning Is Already Being Automated.",
-    "url": "https://medium.com/@elias.codeforge/prompt-engineering-dead-what-replaced-it-2026-de77d39ace3f?source=rss------prompt_engineering-5",
-    "summary": "Prompts still matter. What is disappearing is the idea that manually finding the perfect wording is a durable engineering skill. Continue reading on Medium »",
-    "published": "2026-09-27T17:37:03Z",
-    "source": "Medium · 提示词",
-    "source_id": "medium_prompt_engineering",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [
-      "prompt"
-    ],
-    "score": 12.6,
-    "id": "e53f8658400b93ad",
-    "first_seen": "2026-09-28"
-  },
-  "b8dc88dc726b028d": {
-    "title": "Front-End Form Validation",
-    "url": "https://medium.com/@hennitdave8/front-end-form-validation-568e6b46e17a?source=rss------prompt_engineering-5",
-    "summary": "The Friendly Check Before Submission Continue reading on Medium »",
-    "published": "2026-09-27T16:45:14Z",
-    "source": "Medium · 提示词",
-    "source_id": "medium_prompt_engineering",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 10.5,
-    "id": "b8dc88dc726b028d",
-    "first_seen": "2026-09-28"
-  },
-  "280e8944fdbbcc6b": {
-    "title": "How to Write AI Prompts for Marketing That Actually Work — BuzzRiding",
-    "url": "https://medium.com/@buzzriding/how-to-write-ai-prompts-for-marketing-that-actually-work-buzzriding-38db561bfe9d?source=rss------prompt_engineering-5",
-    "summary": "Why your AI marketing prompts produce generic output Continue reading on Medium »",
-    "published": "2026-09-27T16:16:04Z",
-    "source": "Medium · 提示词",
-    "source_id": "medium_prompt_engineering",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "learning",
-    "tags": [
-      "how to"
-    ],
-    "score": 12.6,
-    "id": "280e8944fdbbcc6b",
-    "first_seen": "2026-09-28"
-  },
-  "5dfd7ac1c055f702": {
-    "title": "A Practical Guide to Configuring Claude Desktop with a Third-Party Inference Gateway",
-    "url": "https://dev.to/germey/a-practical-guide-to-configuring-claude-desktop-with-a-third-party-inference-gateway-4bea",
-    "summary": "If you use Claude Desktop as a daily coding or research companion, a third-party inference gateway gives you a cleaner way to route model calls while keeping the desktop workflow familiar. \n This guide focuses on one specific setup: configu…",
-    "published": "2026-09-28T01:08:30Z",
-    "source": "DEV · AI",
-    "source_id": "devto_ai",
-    "lang": "en",
-    "weight": 0.9,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "learning",
-    "craft_source": false,
-    "category": "learning",
-    "tags": [
-      "workflow",
-      "guide"
-    ],
-    "score": 12.5,
-    "id": "5dfd7ac1c055f702",
-    "first_seen": "2026-09-28"
-  },
-  "e0773a6cc5f82cc4": {
-    "title": "Meta Muse Code Tutorial: Build with Meta’s Terminal Coding Agent and OpenAI-Compatible Model API",
-    "url": "https://medium.com/@adityasavaliya/meta-muse-code-tutorial-build-with-metas-terminal-coding-agent-and-openai-compatible-model-api-cb8bf5e124f5?source=rss------generative_ai-5",
-    "summary": "A practical developer guide to Muse Code, Muse Spark 1.3, Meta Model API, multi-agent coding, repository-level changes, testing workflows… Continue reading on Medium »",
-    "published": "2026-09-28T00:20:02Z",
-    "source": "Medium · 生成式 AI",
-    "source_id": "medium_generative_ai",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "learning",
-    "tags": [
-      "tutorial",
-      "guide"
-    ],
-    "score": 13.5,
-    "id": "e0773a6cc5f82cc4",
-    "first_seen": "2026-09-28"
-  },
-  "8d5e978eba91e538": {
-    "title": "MIT & 마이클 스톤브레이커 교수 연구진 — 벤치마크 착시를 깨트린 엔터프라이즈 Text-to-SQL 실체 분석",
-    "url": "https://medium.com/@mdpman/mit-%EB%A7%88%EC%9D%B4%ED%81%B4-%EC%8A%A4%ED%86%A4%EB%B8%8C%EB%A0%88%EC%9D%B4%EC%BB%A4-%EA%B5%90%EC%88%98-%EC%97%B0%EA%B5%AC%EC%A7%84-%EB%B2%A4%EC%B9%98%EB%A7%88%ED%81%AC-%EC%B0%A9%EC%8B%9C%EB%A5%BC-%EA%B9%A8%ED%8A%B8%EB%A6%B0-%EC%97%94%ED%84%B0%ED%94%84%EB%9D%BC%EC%9D%B4%EC%A6%88-text-to-sql-%EC%8B%A4%EC%B2%B4-%EB%B6%84%EC%84%9D-a3b5671b6c5a?source=rss------generative_ai-5",
-    "summary": "1. 한눈에 보는 핵심 요약 (Executive Summary) Continue reading on Medium »",
-    "published": "2026-09-27T23:32:25Z",
-    "source": "Medium · 生成式 AI",
-    "source_id": "medium_generative_ai",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 10.0,
-    "id": "8d5e978eba91e538",
-    "first_seen": "2026-09-28"
-  },
-  "ddde7046c98f15eb": {
-    "title": "Qwen-Audio-3.1-Realtime — 에이전틱 실시간 음성 상호작용의 신뢰성 확보",
-    "url": "https://medium.com/@mdpman/qwen-audio-3-1-realtime-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8B%B1-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9D%8C%EC%84%B1-%EC%83%81%ED%98%B8%EC%9E%91%EC%9A%A9%EC%9D%98-%EC%8B%A0%EB%A2%B0%EC%84%B1-%ED%99%95%EB%B3%B4-198574b3a746?source=rss------generative_ai-5",
-    "summary": "1. 한눈에 보는 핵심 요약 (Executive Summary) Continue reading on Medium »",
-    "published": "2026-09-27T23:32:07Z",
-    "source": "Medium · 生成式 AI",
-    "source_id": "medium_generative_ai",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 10.7,
-    "id": "ddde7046c98f15eb",
-    "first_seen": "2026-09-28"
-  },
-  "adb42569e178c9a3": {
-    "title": "AI in Politics",
-    "url": "https://nadinbrzezinski.medium.com/ai-in-politics-007e4ee78d0a?source=rss------generative_ai-5",
-    "summary": "Eisenkot will form a left-wing government with Lieberman, Yair Golan, Bennett, and the Arab parties. Only a large Likud will stop them. Continue reading on Medium »",
-    "published": "2026-09-27T20:47:17Z",
-    "source": "Medium · 生成式 AI",
-    "source_id": "medium_generative_ai",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 10.7,
-    "id": "adb42569e178c9a3",
-    "first_seen": "2026-09-28"
-  },
-  "e227f9e053d7bce5": {
-    "title": "Why Do AI Search Engines Recommend Different Businesses? | Scorivra",
-    "url": "https://medium.com/@scorivra/why-do-ai-search-engines-recommend-different-businesses-scorivra-a7a467571d57?source=rss------generative_ai-5",
-    "summary": "Why Do AI Search Engines Recommend Different Businesses for the Same Question? Continue reading on Medium »",
-    "published": "2026-09-27T20:35:18Z",
-    "source": "Medium · 生成式 AI",
-    "source_id": "medium_generative_ai",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 10.7,
-    "id": "e227f9e053d7bce5",
-    "first_seen": "2026-09-28"
-  },
-  "4c3421e32050d12e": {
-    "title": "The 47 Ronin Myth: How Japan Launders Systemic Irresponsibility into Sublimity",
-    "url": "https://medium.com/@yungzan/the-47-ronin-myth-how-japan-launders-systemic-irresponsibility-into-sublimity-f240a0b20a7b?source=rss------generative_ai-5",
-    "summary": "The Bloody Festival of ‘Chushingura,’ or Japan’s Cultural System of Institutional Irresponsibility Continue reading on Medium »",
-    "published": "2026-09-27T19:08:49Z",
-    "source": "Medium · 生成式 AI",
-    "source_id": "medium_generative_ai",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 10.0,
-    "id": "4c3421e32050d12e",
-    "first_seen": "2026-09-28"
-  },
-  "c95072d1b4ad245a": {
-    "title": "Beyond the Trinitarian Bottleneck: Why Native American Languages Are the Ultimate Cheat Code for…",
-    "url": "https://medium.com/@yungzan/beyond-the-trinitarian-bottleneck-why-native-american-languages-are-the-ultimate-cheat-code-for-83b7b88ba95f?source=rss------generative_ai-5",
-    "summary": "What if I told you that Big Tech is spending billions of dollars chasing a ghost? Continue reading on Medium »",
-    "published": "2026-09-27T19:00:29Z",
-    "source": "Medium · 生成式 AI",
-    "source_id": "medium_generative_ai",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 10.0,
-    "id": "c95072d1b4ad245a",
-    "first_seen": "2026-09-28"
-  },
-  "61b2734017987fc0": {
-    "title": "K2 Horizon: Open Models with a Training Trail to Follow",
-    "url": "https://medium.com/@ibokkon/k2-horizon-open-models-with-a-training-trail-to-follow-44080cb82a52?source=rss------generative_ai-5",
-    "summary": "IFM’s six-model family promises more than final weights. Its public artifact ledger shows how much of that promise has arrived. Continue reading on Medium »",
-    "published": "2026-09-27T18:35:19Z",
-    "source": "Medium · 生成式 AI",
-    "source_id": "medium_generative_ai",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 10.0,
-    "id": "61b2734017987fc0",
-    "first_seen": "2026-09-28"
-  },
-  "b7bed11d16f84e4f": {
-    "title": "2026 in LLMs (so far)",
-    "url": "https://simonwillison.net/2026/Sep/27/2026-in-llms-so-far/",
-    "summary": "On Friday I gave the closing keynote at the WeAreDevelopers World Congress North America in San Jose. I tied together the key trends from the past year into a chronological exploration of everything that happened in 2026. The video is on Yo…",
-    "published": "2026-09-27T23:54:15Z",
-    "source": "Simon Willison",
-    "source_id": "simonwillison",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "learning",
-    "craft_source": false,
-    "category": "learning",
-    "tags": [],
-    "score": 10.5,
-    "id": "b7bed11d16f84e4f",
-    "first_seen": "2026-09-28"
-  },
-  "3de97ed771277374": {
-    "title": "How to Publish AI-Generated HTML When You Do Not Use Git",
-    "url": "https://dev.to/neurobin_/how-to-publish-ai-generated-html-when-you-do-not-use-git-97",
-    "summary": "AI can generate a useful web page before you have learned Git, domains, deployment pipelines, or servers. \n That is good news. It also creates a very practical question: \n How do you turn the file into a link that another person can open?…",
-    "published": "2026-09-28T01:09:22Z",
-    "source": "DEV · AI",
-    "source_id": "devto_ai",
-    "lang": "en",
-    "weight": 0.9,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": null,
-    "category": "learning",
-    "tags": [
-      "how to"
-    ],
-    "score": 11.1,
-    "id": "3de97ed771277374",
-    "first_seen": "2026-09-28"
-  },
-  "31a27d8f928b8756": {
-    "title": "31 New Descriptive Midjourney SREFs for October 2026",
-    "url": "https://medium.com/enthusiastically-midjourney/31-new-descriptive-midjourney-srefs-for-october-2026-a2e2ac030cd5?source=rss------ai_art-5",
-    "summary": "View this group of Diverse Midjourney Style References from the folks at Midlibrary.io Continue reading on Enthusiastically Midjourney »",
-    "published": "2026-09-28T00:27:28Z",
-    "source": "Medium · AI 绘画",
-    "source_id": "medium_ai_art",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 10.7,
-    "id": "31a27d8f928b8756",
-    "first_seen": "2026-09-28"
-  },
-  "a4334a92c2f9ecaf": {
-    "title": "I Turned My Weird Doodles Into AI Art - And It Changed How I Think About Creativity",
-    "url": "https://medium.com/kairi-ai/i-turned-my-weird-doodles-into-ai-art-and-it-changed-how-i-think-about-creativity-ddb5b8cb37b2?source=rss------ai_art-5",
-    "summary": "Continue reading on KAIRI »",
-    "published": "2026-09-27T15:51:39Z",
-    "source": "Medium · AI 绘画",
-    "source_id": "medium_ai_art",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 10.7,
-    "id": "a4334a92c2f9ecaf",
-    "first_seen": "2026-09-28"
-  },
-  "fc82374f3a442721": {
-    "title": "How I Keep the Same AI Character in Every Shot",
-    "url": "https://medium.com/@skysf/how-i-keep-the-same-ai-character-in-every-shot-4974ca3650cf?source=rss------ai_art-5",
-    "summary": "One character sheet, one name and one cast list per scene: the shot-by-shot workflow I use for AI short films. Continue reading on Medium »",
-    "published": "2026-09-27T14:23:43Z",
-    "source": "Medium · AI 绘画",
-    "source_id": "medium_ai_art",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [
-      "workflow"
-    ],
-    "score": 12.1,
-    "id": "fc82374f3a442721",
-    "first_seen": "2026-09-28"
-  },
-  "930c11e81ff53930": {
-    "title": "The Man Who Found Something Worth Doing",
-    "url": "https://plume.obsidianeagle.com/the-man-who-found-something-worth-doing-0c9fd7e3a82f?source=rss------ai_art-5",
-    "summary": "Why the water is gone and nobody is harvesting in Thomas 73–75 Continue reading on The Pen & Plume »",
-    "published": "2026-09-27T13:01:02Z",
-    "source": "Medium · AI 绘画",
-    "source_id": "medium_ai_art",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 10.0,
-    "id": "930c11e81ff53930",
-    "first_seen": "2026-09-28"
-  },
-  "d212b2dec4412985": {
-    "title": "SeaArt vs PixAI: One Anime Character, Four Tests, Three Wooden Spoons",
-    "url": "https://medium.com/@merl98509/seaart-vs-pixai-one-anime-character-four-tests-three-wooden-spoons-f782600d5201?source=rss------ai_art-5",
-    "summary": "For this SeaArt vs PixAI comparison, I wrote every prompt twice: once in plain sentences for PixAI’s Tsubaki.3, and once as a… Continue reading on Medium »",
-    "published": "2026-09-27T11:56:32Z",
-    "source": "Medium · AI 绘画",
-    "source_id": "medium_ai_art",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [
-      "prompt"
-    ],
-    "score": 12.1,
-    "id": "d212b2dec4412985",
-    "first_seen": "2026-09-28"
-  },
-  "769f95c434feafb1": {
-    "title": "How to Level Up Your Portfolio in the AI Era: From Technical Writer to Developer Educator",
-    "url": "https://www.freecodecamp.org/news/how-to-level-up-your-portfolio-in-the-ai-era-from-technical-writer-to-developer-educator/",
-    "summary": "Until recently, building a technical writing portfolio could be as simple as creating a website, adding a list of articles, describing your writing experience, and linking to your social profiles. Tha",
-    "published": "2026-09-27T07:57:15Z",
-    "source": "freeCodeCamp",
-    "source_id": "freecodecamp",
-    "lang": "en",
-    "weight": 0.9,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "learning",
-    "craft_source": false,
-    "category": "learning",
-    "tags": [
-      "how to"
-    ],
-    "score": 11.1,
-    "id": "769f95c434feafb1",
-    "first_seen": "2026-09-28"
-  },
-  "6b5a22bbb006957b": {
-    "title": "中信证券：预计2026年三季度电子行业在AI趋势浪潮下整体业绩维持高景气",
-    "url": "https://www.jiemian.com/article/15143229.html",
-    "summary": "",
-    "published": "2026-09-28T00:31:58Z",
-    "source": "界面新闻",
-    "source_id": "jiemian",
-    "lang": "zh",
-    "weight": 0.9,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": null,
-    "category": "trend",
-    "tags": [
-      "趋势"
-    ],
-    "score": 11.1,
-    "id": "6b5a22bbb006957b",
-    "first_seen": "2026-09-28"
-  },
-  "271b3ac33b739028": {
-    "title": "豆包工作，一款符合中国宝宝体质的 AI 工具",
-    "url": "https://www.woshipm.com/ai/6470648.html",
-    "summary": "字节豆包工作杀入办公 Agent 战场，低价策略能否撬动中国用户的付费意愿？本文从产品视角深度实测，拆解其侧边工作台、飞书生态联动与 Skill 机制，并与竞品对比，揭示办公 Agent 如何从黑盒执行走向白盒可控，以及大厂生态壁垒下的真实竞争力。 \n \n 字节八月底发了豆包工作，一个面向办公场景的 Agent 产品。这段时间讨论不少，但多数是通稿式的功能介绍。我自己用了一段时间，又把它近期的深度实测和这些年对 Agent 产品的理解捋了一遍，包括科技媒体智东西的四十八小时体…",
-    "published": "2026-09-28T00:47:42Z",
-    "source": "人人都是产品经理",
-    "source_id": "woshipm",
-    "lang": "zh",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": null,
-    "category": "learning",
-    "tags": [
-      "如何",
-      "拆解",
-      "竞争",
-      "深度"
-    ],
-    "score": 18.2,
-    "id": "271b3ac33b739028",
-    "first_seen": "2026-09-28",
-    "zh": "豆包工作在国内办公场景的实操用法，适合中文团队落地参考。"
-  },
-  "524c8e0e12c5dce6": {
-    "title": "让 AI 做好 B-roll，我决定先从复刻开始",
-    "url": "https://www.woshipm.com/ai/6470298.html",
-    "summary": "想让 AI 做出我喜欢的 B-roll，我选择先从复刻开始。这篇文章记录了我从黑白灰结构图绕路，到自己动手梳理剪辑流程，再把经验写进 Skill 的过程。里面有具体的错误、调整和案例，也有我对可编辑、可复用以及产品成本的思考。适合正在做 AI 产品，或搭建 Agent、Skill 工作流的人阅读。 \n \n 最近，我看了一些博主用 AI 做的剪辑同时我也做视频剪辑，为了探索方法找了不少相关产品和开源项目。 \n 最常见的做法：先用 AI 生成图片，再把这些图片放进视频，配上转场和…",
-    "published": "2026-09-28T00:46:37Z",
-    "source": "人人都是产品经理",
-    "source_id": "woshipm",
-    "lang": "zh",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": null,
-    "category": "editing",
-    "tags": [
-      "剪辑",
-      "转场",
-      "构图",
-      "工作流",
-      "开源",
-      "开源项目"
-    ],
-    "score": 20.3,
-    "id": "524c8e0e12c5dce6",
-    "first_seen": "2026-09-28",
-    "zh": "用「先复刻再创作」的方法练 AI B-roll，拆解镜头元素逐步替换，适合新手建立手感。"
-  },
-  "adf7fab50c15b6f2": {
-    "title": "微软 CEO 最新谈 AI agent 时代：比云计算大几个数量级的机会正在到来",
-    "url": "https://www.woshipm.com/share/6470475.html",
-    "summary": "Satya Nadella 在 Sources Podcast 谈到 AI 形态与能力的进化是两条曲线：从 ChatGPT 的对话，到 coding agent，再到 OpenClaw 预见的长时运行 agent，他说 agent 时代的市场会比云计算大几个数量级。 \n \n 你有没有想过，微软这家公司在 AI 时代到底在下一盘什么棋？很多人觉得微软只是 OpenAI 的大股东，靠着 Azure 卖算力赚差价。但当我看完 Satya Nadella 最近在 Sources Po…",
-    "published": "2026-09-27T09:03:07Z",
-    "source": "人人都是产品经理",
-    "source_id": "woshipm",
-    "lang": "zh",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": null,
-    "category": "trend",
-    "tags": [
-      "市场"
-    ],
-    "score": 14.7,
-    "id": "adf7fab50c15b6f2",
-    "first_seen": "2026-09-28"
-  },
-  "522a7f2e198fb5ba": {
-    "title": "【视频附送提示词】【AI教学技巧之 - 场景一致性】AI生图场景一致性不会控？保姆级教程教会你新手如何保持场景一致性",
-    "url": "https://www.youtube.com/watch?v=i9g-uz4vf5c",
-    "summary": "",
-    "published": "2026-09-27T09:36:04Z",
-    "source": "AI漫剧工作流",
-    "source_id": "youtube",
-    "lang": "zh",
-    "weight": 1.1,
-    "kind": "video",
-    "publisher": "",
-    "publisher_url": "",
-    "extra": "视频",
-    "category": "video",
-    "tags": [
-      "提示词",
-      "一致性",
-      "技巧",
-      "教程",
-      "保姆级",
-      "如何"
-    ],
-    "score": 20.8,
-    "id": "522a7f2e198fb5ba",
-    "first_seen": "2026-09-28"
-  },
-  "459a8233b25b2fd9": {
-    "title": "Cinematography Style: Łukasz Żal",
-    "url": "https://www.youtube.com/watch?v=kIACDwJRdko",
-    "summary": "From Paweł Pawlikowski’s black and white trio of films, to Jonathon Glazer’s The Zone of Interest and Chloe Zhao’s Hamnet, I’ll look at Żal's work through a philosophical lens, as well as break down some of the gear and techniques he uses t…",
-    "published": "2026-09-27T13:00:05Z",
-    "source": "In Depth Cine",
-    "source_id": "youtube",
-    "lang": "en",
-    "weight": 1.1,
-    "kind": "video",
-    "publisher": "",
-    "publisher_url": "",
-    "extra": "视频",
-    "category": "video",
-    "tags": [
-      "cinematography"
-    ],
-    "score": 12.4,
-    "id": "459a8233b25b2fd9",
-    "first_seen": "2026-09-28"
-  },
   "3024b017386b351a": {
     "title": "mvschwarz/openrig",
     "url": "https://github.com/mvschwarz/openrig",
@@ -1593,78 +824,6 @@
     "id": "8a27d6879b35002d",
     "first_seen": "2026-09-29",
     "zh": "一份外包前的提问清单，帮你在报价、交付节奏和版权归属上少踩坑。"
-  },
-  "27cdd856170d151d": {
-    "title": "Video Editing Course in Jalandhar",
-    "url": "https://medium.com/@dhimanabhinav257/video-editing-course-in-jalandhar-48f84a55157f?source=rss------video_editing-5",
-    "summary": "What Is a Video Editing Course? Continue reading on Medium »",
-    "published": "2026-09-28T06:51:07Z",
-    "source": "Medium · 剪辑",
-    "source_id": "medium_editing",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "editing",
-    "craft_source": true,
-    "category": "editing",
-    "tags": [
-      "editing",
-      "course"
-    ],
-    "score": 12.8,
-    "id": "27cdd856170d151d",
-    "first_seen": "2026-09-29",
-    "zh": "一则本地剪辑课程招生信息，可了解基础课的模块设置，参考价值有限。"
-  },
-  "819d2794f24b9fd0": {
-    "title": "Why I Learned Video Editing: More Than Just a Creative Skill",
-    "url": "https://medium.com/@digitalmetamonk/why-i-learned-video-editing-more-than-just-a-creative-skill-a36d328c4828?source=rss------video_editing-5",
-    "summary": "I initially thought video editing was simply about cutting clips, adding music and putting everything together. Continue reading on Medium »",
-    "published": "2026-09-28T06:07:44Z",
-    "source": "Medium · 剪辑",
-    "source_id": "medium_editing",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "editing",
-    "craft_source": true,
-    "category": "editing",
-    "tags": [
-      "editing"
-    ],
-    "score": 11.4,
-    "id": "819d2794f24b9fd0",
-    "first_seen": "2026-09-29",
-    "zh": "作者复盘学剪辑带来的思维转变，适合犹豫要不要入门的读者做心理建设。"
-  },
-  "aea22442238fa933": {
-    "title": "Stop Retyping Captions: How to Extract Clean SRT Subtitles Directly from CapCut Draft Files",
-    "url": "https://medium.com/@zrr6062/stop-retyping-captions-how-to-extract-clean-srt-subtitles-directly-from-capcut-draft-files-c731019d44c1?source=rss------video_editing-5",
-    "summary": "A breakdown of CapCut’s internal JSON schema and a zero-install browser workflow to recover your timeline captions. Continue reading on Medium »",
-    "published": "2026-09-28T01:55:44Z",
-    "source": "Medium · 剪辑",
-    "source_id": "medium_editing",
-    "lang": "en",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "editing",
-    "craft_source": true,
-    "category": "editing",
-    "tags": [
-      "capcut",
-      "workflow",
-      "how to"
-    ],
-    "score": 14.2,
-    "id": "aea22442238fa933",
-    "first_seen": "2026-09-29",
-    "zh": "直接读取 CapCut 草稿文件导出干净 SRT，省去逐句重打字幕的重复劳动，附操作步骤。"
   },
   "4bbcb430a4468a2e": {
     "title": "Audio-Only Feels Safer. For a Business Podcast, It Might Be the Riskier Choice.",
@@ -2249,26 +1408,6 @@
     "id": "4cbb43d54879d6b1",
     "first_seen": "2026-09-29"
   },
-  "02e87b8637e6ac77": {
-    "title": "A simple two-step test for AI images and short videos",
-    "url": "https://medium.com/@xzmowei/a-simple-two-step-test-for-ai-images-and-short-videos-2296e81d43a8?source=rss------ai_video-5",
-    "summary": "When testing an AI visual idea, I find it easier to separate the still image from the motion. Changing both at once makes it hard to tell… Continue reading on Medium »",
-    "published": "2026-09-28T02:37:31Z",
-    "source": "Medium · AI 视频",
-    "source_id": "medium_ai_video",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "aicraft",
-    "craft_source": false,
-    "category": "aicraft",
-    "tags": [],
-    "score": 11.2,
-    "id": "02e87b8637e6ac77",
-    "first_seen": "2026-09-29"
-  },
   "29ddc7d386e53062": {
     "title": "The AI that can inspire us through its art",
     "url": "https://medium.com/@glarrainv/the-ai-that-can-inspire-us-through-its-art-f18738a6ff5c?source=rss------ai_art-5",
@@ -2519,68 +1658,6 @@
     "tags": [],
     "score": 10.5,
     "id": "3746ac874242d79c",
-    "first_seen": "2026-09-29"
-  },
-  "05fd81a017db8f47": {
-    "title": "Quoting Muse AI Agent",
-    "url": "https://simonwillison.net/2026/Sep/28/muse-ai-agent/",
-    "summary": "Bad news on the MX Keys Mini pickup. Usman showed up at your building around 9:15 and waited, messaged a bunch of times, and nobody came down. He left angry at 9:38 and left a negative rating. \n Worse, my auto-reply told him \"Yep I'm here!\"…",
-    "published": "2026-09-28T04:01:30Z",
-    "source": "Simon Willison",
-    "source_id": "simonwillison",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "learning",
-    "craft_source": false,
-    "category": "learning",
-    "tags": [],
-    "score": 11.9,
-    "id": "05fd81a017db8f47",
-    "first_seen": "2026-09-29"
-  },
-  "e44d571652b01740": {
-    "title": "S3 Is the Future, S3 Is the Past",
-    "url": "https://simonwillison.net/2026/Sep/27/hn-49871741/",
-    "summary": "My comment on S3 Is the Future, S3 Is the Past — Hacker News. One thing I find notable about S3 today is that, while it used to drop in price reasonably often, there hasn't been a price drop in a full decade : \n 2006-03-14 $0.150/GB-month\n2…",
-    "published": "2026-09-27T23:09:19Z",
-    "source": "Simon Willison",
-    "source_id": "simonwillison",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "learning",
-    "craft_source": false,
-    "category": "learning",
-    "tags": [
-      "future"
-    ],
-    "score": 11.9,
-    "id": "e44d571652b01740",
-    "first_seen": "2026-09-29"
-  },
-  "2911bc83be2644fa": {
-    "title": "Bluesky reply bot checker",
-    "url": "https://simonwillison.net/2026/Sep/27/bluesky-bot-check/",
-    "summary": "Tool: Bluesky reply bot checker \n Automated reply bots on Twitter are a scourge - as someone with a decent number of followers I attract a swarm of these, such that anything I post there attracts dozens of mindless automated replies. \n They…",
-    "published": "2026-09-27T18:41:44Z",
-    "source": "Simon Willison",
-    "source_id": "simonwillison",
-    "lang": "en",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": "learning",
-    "craft_source": false,
-    "category": "learning",
-    "tags": [],
-    "score": 10.5,
-    "id": "2911bc83be2644fa",
     "first_seen": "2026-09-29"
   },
   "bd76ca6833be488b": {
@@ -2868,25 +1945,6 @@
     "id": "299abd634a119c50",
     "first_seen": "2026-09-29"
   },
-  "537e50ce8603aefa": {
-    "title": "斯坦福团队将 LLM 后训练思路引入机器人，VLA 开始从真实经验中继续学",
-    "url": "https://www.woshipm.com/embodied/6471254.html",
-    "summary": "斯坦福博士生 Perry Dong 与导师 Chelsea Finn 提出面向机器人的通用后训练思路。预训练模型已能完成复杂任务，却卡在可靠性上：95% 的成功率放进有玻璃、宠物和孩子的家庭，剩下的 5% 仍会不断制造事故，机器人要学的是稳定把事做对。 \n \n 近日，斯坦福大学计算机科学博士生 Perry Dong 与导师 Chelsea Finn 发布长文《Towards Universal Post-Training for Robotics》，讨论机器人基础模型继续 S…",
-    "published": "2026-09-28T06:26:58Z",
-    "source": "人人都是产品经理",
-    "source_id": "woshipm",
-    "lang": "zh",
-    "weight": 1.05,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": null,
-    "category": "trend",
-    "tags": [],
-    "score": 11.9,
-    "id": "537e50ce8603aefa",
-    "first_seen": "2026-09-29"
-  },
   "d846297b23452bfd": {
     "title": "“国产外语剧”风起：各省的AI留子，抢着去韩美日谈恋爱",
     "url": "https://www.tmtpost.com/8154645.html",
@@ -2932,28 +1990,6 @@
     ],
     "score": 17.4,
     "id": "c94ec49dc001dcbf",
-    "first_seen": "2026-09-29"
-  },
-  "b9911b1f6e940c40": {
-    "title": "从「算得快」到「干得了活」：AI推理时代，CPU如何重塑算力版图",
-    "url": "https://www.leiphone.com/category/chipdesign/v7Oa5s4M9TfJpegJ.html",
-    "summary": "记者：郭思 编辑：包永刚 “善弈者谋势，不善弈者谋子。”这句古老的智慧，正精准地映射出当下AI产业的演进轨迹。 当行业狂热于大模型训练阶段的算力军备竞赛时，一场更为深刻的重心迁移正在悄然发生，AI已经从回答问题走向解决问题，从单纯的模型训练走向复杂的智能体推理。这种转变对底层算力架构的冲击，远比表面看起来要深远得多。 如果说训练阶段是GPU闷头计算的大兵团作战，那么推理时代则是一场需要精密调度的现代化战争。 在这场变革中，英特尔在9月22的Connection大会上给出了一个…",
-    "published": "2026-09-28T05:51:00Z",
-    "source": "雷锋网",
-    "source_id": "leiphone",
-    "lang": "zh",
-    "weight": 1.0,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": null,
-    "category": "learning",
-    "tags": [
-      "调度",
-      "如何"
-    ],
-    "score": 17.0,
-    "id": "b9911b1f6e940c40",
     "first_seen": "2026-09-29"
   },
   "f58f1f4c1022b0b8": {
@@ -3040,49 +2076,6 @@
     ],
     "score": 13.0,
     "id": "044c5c64764f089a",
-    "first_seen": "2026-09-29"
-  },
-  "afe40b68de33ee21": {
-    "title": "开源 AI 终端 uniTerm v1.9.5 发布: 工作区管理全面升级、终端图片显示、SFTP 提速等 50 余项更新",
-    "url": "https://www.oschina.net/news/502766",
-    "summary": "uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身，覆盖 30+ 协议，安装包仅 15MB；内置可自主执行的 AI Agent，能规划并执行多轮 Shell 命令。 v1.9.5 是一次面向「工作区」与「终端体验」的全面升级：工作区支持点选创建与拖拽分屏，可保存为连接随时重...",
-    "published": "2026-09-28T04:54:43Z",
-    "source": "开源中国",
-    "source_id": "oschina",
-    "lang": "zh",
-    "weight": 0.95,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": null,
-    "category": "tools",
-    "tags": [
-      "分屏",
-      "开源"
-    ],
-    "score": 13.7,
-    "id": "afe40b68de33ee21",
-    "first_seen": "2026-09-29"
-  },
-  "f08a74a65d0301f0": {
-    "title": "MrDoc v1.1.1 发布，全平台多终端的私有部署AI知识库系统",
-    "url": "https://www.oschina.net/news/502756",
-    "summary": "觅思文档（MrDoc）是一款面向团队与企业的私有化知识管理解决方案，致力于帮助组织构建结构化、可沉淀、可复用的知识体系。 通过「文集 + 文档」的组织方式，结合 Markdown、富文本、Office 文档、表格、图表等多种内容形态，以及完善的权限控制与协作能力，MrDoc 帮助团队将分散的信息沉淀为统一管理的知识资产。 同时，...",
-    "published": "2026-09-28T01:30:45Z",
-    "source": "开源中国",
-    "source_id": "oschina",
-    "lang": "zh",
-    "weight": 0.95,
-    "kind": "article",
-    "publisher": "",
-    "publisher_url": "",
-    "default_category": null,
-    "category": "tools",
-    "tags": [
-      "部署"
-    ],
-    "score": 11.6,
-    "id": "f08a74a65d0301f0",
     "first_seen": "2026-09-29"
   },
   "15c3ab38749132ba": {
@@ -9215,7 +8208,7 @@
     "extra": "今日 +267 · Python",
     "category": "tools",
     "tags": [],
-    "score": 26.5,
+    "score": 21.7,
     "id": "6955b23f62487636",
     "first_seen": "2026-10-03"
   },
@@ -11453,17 +10446,17 @@
     "title": "tt-a1i/archify",
     "url": "https://github.com/tt-a1i/archify",
     "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "published": "2026-12-26T07:00:30Z",
+    "published": "2026-12-27T05:17:10Z",
     "source": "GitHub · Codex Skill",
     "source_id": "github_search",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 114168,
-    "extra": "★ 114,168",
+    "stars": 114461,
+    "extra": "★ 114,461",
     "category": "tools",
     "tags": [],
-    "score": 49.71,
+    "score": 48.28,
     "id": "4c39e73047dd30a6",
     "first_seen": "2026-10-05"
   },
@@ -16066,8 +15059,8 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 18172,
-    "extra": "★ 18,172",
+    "stars": 18197,
+    "extra": "★ 18,197",
     "category": "tools",
     "tags": [],
     "score": 21.7,
@@ -19454,7 +18447,7 @@
     "tags": [
       "sdk"
     ],
-    "score": 49.8,
+    "score": 28.32,
     "id": "38e0a083cacb4533",
     "first_seen": "2026-10-10"
   },
@@ -29406,7 +28399,7 @@
     "extra": "今日 +3,035 · TypeScript",
     "category": "tools",
     "tags": [],
-    "score": 27.9,
+    "score": 23.1,
     "id": "4c626f16410767d0",
     "first_seen": "2026-10-18"
   },
@@ -38466,8 +37459,8 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 33387,
-    "extra": "★ 33,387",
+    "stars": 33670,
+    "extra": "★ 33,670",
     "category": "tools",
     "tags": [
       "video model",
@@ -46691,7 +45684,7 @@
     "extra": "今日 +414 · Python",
     "category": "tools",
     "tags": [],
-    "score": 26.5,
+    "score": 21.7,
     "id": "7d9b91592a8f406c",
     "first_seen": "2026-10-31"
   },
@@ -54647,17 +53640,17 @@
     "title": "Thysrael/Horizon",
     "url": "https://github.com/Thysrael/Horizon",
     "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-    "published": "2026-12-25T07:32:49Z",
+    "published": "2026-12-27T06:58:20Z",
     "source": "GitHub Trending",
     "source_id": "github_trending",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 17266,
-    "extra": "今日 +361 · Python",
+    "stars": 19965,
+    "extra": "今日 +1,276 · Python",
     "category": "tools",
     "tags": [],
-    "score": 26.5,
+    "score": 47.7,
     "id": "a83e895ba6f684c4",
     "first_seen": "2026-11-05"
   },
@@ -57811,19 +56804,19 @@
     "title": "meta/astryx",
     "url": "https://github.com/meta/astryx",
     "summary": "An open source design system that's fully customizable and agent ready",
-    "published": "2026-11-13T07:43:59Z",
+    "published": "2026-12-27T06:58:20Z",
     "source": "GitHub Trending",
     "source_id": "github_trending",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 26921,
-    "extra": "今日 +1,830 · TypeScript",
+    "stars": 37918,
+    "extra": "今日 +183 · TypeScript",
     "category": "tools",
     "tags": [
       "open source"
     ],
-    "score": 23.1,
+    "score": 49.1,
     "id": "a7f12d63ee0b4792",
     "first_seen": "2026-11-08"
   },
@@ -57855,8 +56848,8 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 91113,
-    "extra": "★ 91,113",
+    "stars": 91278,
+    "extra": "★ 91,278",
     "category": "tools",
     "tags": [
       "editing"
@@ -73359,20 +72352,20 @@
     "title": "JuneYaooo/rea-video",
     "url": "https://github.com/JuneYaooo/rea-video",
     "summary": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-    "published": "2026-12-25T13:13:32Z",
+    "published": "2026-12-27T02:58:01Z",
     "source": "GitHub · AI 短剧/视频工具",
     "source_id": "github_search",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 21917,
-    "extra": "★ 21,917",
+    "stars": 22135,
+    "extra": "★ 22,135",
     "category": "tools",
     "tags": [
       "拆解",
       "how to"
     ],
-    "score": 34.41,
+    "score": 46.89,
     "id": "f9c541cb1520f9fa",
     "first_seen": "2026-11-17"
   },
@@ -82273,19 +81266,19 @@
     "title": "heygen-com/hyperframes",
     "url": "https://github.com/heygen-com/hyperframes",
     "summary": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-    "published": "2026-12-26T07:05:41Z",
+    "published": "2026-12-27T06:55:15Z",
     "source": "GitHub · AI 短剧/视频工具",
     "source_id": "github_search",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 113997,
-    "extra": "★ 113,997",
+    "stars": 114565,
+    "extra": "★ 114,565",
     "category": "tools",
     "tags": [
       "editor"
     ],
-    "score": 50.49,
+    "score": 50.45,
     "id": "b64bbf8d64f1c8a1",
     "first_seen": "2026-11-23"
   },
@@ -115437,8 +114430,8 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 38586,
-    "extra": "★ 38,586",
+    "stars": 38621,
+    "extra": "★ 38,621",
     "category": "tools",
     "tags": [
       "cli"
@@ -117281,19 +116274,19 @@
     "title": "doorlessai/stickman-video-director",
     "url": "https://github.com/doorlessai/stickman-video-director",
     "summary": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-    "published": "2026-12-26T05:23:58Z",
+    "published": "2026-12-26T13:18:59Z",
     "source": "GitHub · AI 视频生成",
     "source_id": "github_search",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 14111,
-    "extra": "★ 14,111",
+    "stars": 14413,
+    "extra": "★ 14,413",
     "category": "directing",
     "tags": [
       "director"
     ],
-    "score": 49.66,
+    "score": 35.31,
     "id": "9cb4a9f6b1a40ffd",
     "first_seen": "2026-12-14",
     "zh": "看开源项目如何把分镜脚本转成镜头指令，可借鉴其镜头调度与提示词结构。"
@@ -117322,11 +116315,11 @@
   },
   "d75432a81caba80c": {
     "title": "Why I Built LumaScope Pro: Because Your Eyes Lie After Four Hours of Color Grading",
-    "url": "https://medium.com/@gembalab/why-i-built-lumascope-pro-because-your-eyes-lie-after-four-hours-of-color-grading-db706bd7dcf2?source=rss------color_grading-5",
+    "url": "https://medium.com/@gembalab/why-i-built-lumascope-pro-because-your-eyes-lie-after-four-hours-of-color-grading-db706bd7dcf2?source=rss------post_production-5",
     "summary": "Dedicated hardware scopes are heavy, expensive, and single-purpose. Built-in NLE scopes are cramped in the corner. I wanted a massive… Continue reading on Medium »",
     "published": "2026-12-14T23:49:46Z",
-    "source": "Medium · 调色",
-    "source_id": "medium_color_grading",
+    "source": "Medium · 后期",
+    "source_id": "medium_post_production",
     "lang": "en",
     "weight": 1.05,
     "kind": "article",
@@ -119349,19 +118342,19 @@
     "title": "KnowifyLab/Understand-Anything",
     "url": "https://github.com/KnowifyLab/Understand-Anything",
     "summary": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-    "published": "2026-12-23T15:38:47Z",
+    "published": "2026-12-27T03:17:25Z",
     "source": "GitHub · Codex 生态",
     "source_id": "github_search",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 97694,
-    "extra": "★ 97,694",
+    "stars": 97831,
+    "extra": "★ 97,831",
     "category": "tools",
     "tags": [
       "cli"
     ],
-    "score": 25.9,
+    "score": 48.58,
     "id": "83ab4b8cbf4ca33d",
     "first_seen": "2026-12-16"
   },
@@ -126201,7 +125194,7 @@
     "extra": "今日 +373 · Rust",
     "category": "tools",
     "tags": [],
-    "score": 26.49,
+    "score": 21.7,
     "id": "1d1e6b20a53ef0bf",
     "first_seen": "2026-12-19"
   },
@@ -127511,7 +126504,7 @@
     "title": "Filmmaker Sidharth Jain's new book Boring Companies Die First tells you how to build a company using filmmaking",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOODhlRnNkVzJSTTRUVGc0eGVHQjV4OVJoekI0V1lRT3dXQ2ZveEJIM1ZsQjlpdE5Tc3FDOUVQVW9zdDFKYWpQZk51RG45ei1CbENQOU93cUczbVl0X0NiRVpFRGVGSzYxbkwxSHJUU2FLTXllY1k1S1o5a2JQbHJDNGx0WDh2dDJFcHdsdGFJNkR2LXZGWFROOVJxengzY2lpX0FxX2ZiTzBLVE1QLXdGUVczTVpZbzlyZ2hkNS00TV9aU2pmWEY4dDd0My1EazU4SDVudFZHaC1OOF9PQWw2bnh5MA?oc=5",
     "summary": "Filmmaker Sidharth Jain's new book Boring Companies Die First tells you how to build a company using filmmaking    Mid-Day",
-    "published": "2026-12-21T08:29:27Z",
+    "published": "2026-12-24T21:13:10Z",
     "source": "Mid-Day",
     "source_id": "google_news",
     "lang": "en",
@@ -132021,7 +131014,7 @@
     "tags": [
       "cli"
     ],
-    "score": 28.59,
+    "score": 23.8,
     "id": "04ce89b12310b1c2",
     "first_seen": "2026-12-23"
   },
@@ -132029,14 +131022,14 @@
     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "published": "2026-12-26T07:06:15Z",
+    "published": "2026-12-27T06:58:20Z",
     "source": "GitHub Trending",
     "source_id": "github_trending",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 172055,
-    "extra": "今日 +1,962 · Python",
+    "stars": 173303,
+    "extra": "今日 +1,299 · Python",
     "category": "tools",
     "tags": [],
     "score": 47.7,
@@ -133689,7 +132682,7 @@
     "tags": [
       "open source"
     ],
-    "score": 49.1,
+    "score": 27.61,
     "id": "9b3d1b2aac06504d",
     "first_seen": "2026-12-24"
   },
@@ -133718,17 +132711,17 @@
     "title": "kalil0321/reverse-api-engineer",
     "url": "https://github.com/kalil0321/reverse-api-engineer",
     "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "published": "2026-12-26T07:06:15Z",
+    "published": "2026-12-27T06:58:20Z",
     "source": "GitHub Trending",
     "source_id": "github_trending",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 11878,
-    "extra": "今日 +1,504 · Python",
+    "stars": 13260,
+    "extra": "今日 +1,380 · Python",
     "category": "tools",
     "tags": [],
-    "score": 49.01,
+    "score": 49.1,
     "id": "0384c0b3d699e91d",
     "first_seen": "2026-12-24"
   },
@@ -133752,7 +132745,7 @@
       "workflow",
       "how to"
     ],
-    "score": 17.52,
+    "score": 14.2,
     "id": "77e0324dcc8ca476",
     "first_seen": "2026-12-25",
     "zh": "讲自动剪掉口播重录与停顿的方法，不依赖时间线软件，适合批量处理口播素材。"
@@ -133775,7 +132768,7 @@
     "tags": [
       "guide"
     ],
-    "score": 13.19,
+    "score": 12.1,
     "id": "ec8c2e5ff0b0c28f",
     "first_seen": "2026-12-25"
   },
@@ -133795,7 +132788,7 @@
     "craft_source": true,
     "category": "directing",
     "tags": [],
-    "score": 11.61,
+    "score": 10.7,
     "id": "eab56540a7c7a5e1",
     "first_seen": "2026-12-25",
     "zh": "讲 AI 生成空镜在什么情况下值得插入，避免为了多一个画面而打断叙事。"
@@ -133907,7 +132900,7 @@
     "craft_source": true,
     "category": "directing",
     "tags": [],
-    "score": 12.97,
+    "score": 10.0,
     "id": "6cf8cf2345223842",
     "first_seen": "2026-12-25",
     "zh": "讨论配乐进入与留白的判断标准，帮你决定一场戏何时该有音乐、何时该安静。"
@@ -133928,7 +132921,7 @@
     "craft_source": true,
     "category": "editing",
     "tags": [],
-    "score": 10.83,
+    "score": 10.5,
     "id": "0212dff67c22311b",
     "first_seen": "2026-12-25",
     "zh": "排查素材离线的原因与重新链接路径，避免项目打开后片段丢失。"
@@ -133951,7 +132944,7 @@
     "tags": [
       "how to"
     ],
-    "score": 16.09,
+    "score": 12.1,
     "id": "7c3beb7139a53683",
     "first_seen": "2026-12-25",
     "zh": "教你在不靠猜的情况下检查 ChatGPT 是否推荐你的产品。"
@@ -133974,7 +132967,7 @@
     "tags": [
       "prompt"
     ],
-    "score": 16.67,
+    "score": 12.8,
     "id": "9d12da9525f0e92c",
     "first_seen": "2026-12-25",
     "zh": "看看一个带审美筛选的 AI 图像与视频生成工具，关注可控性与风格一致性。"
@@ -133995,7 +132988,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 13.51,
+    "score": 10.7,
     "id": "e158c372cf7955da",
     "first_seen": "2026-12-25"
   },
@@ -134018,7 +133011,7 @@
       "notes",
       "explained"
     ],
-    "score": 16.83,
+    "score": 14.2,
     "id": "b00f499e6d31966c",
     "first_seen": "2026-12-25",
     "zh": "用通俗方式解释 RAG 如何基于个人笔记回答问题，适合入门。"
@@ -134039,7 +133032,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 13.47,
+    "score": 11.4,
     "id": "0ec714d13232f4e9",
     "first_seen": "2026-12-25"
   },
@@ -134059,7 +133052,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 12.77,
+    "score": 10.7,
     "id": "b949b21e64a5d044",
     "first_seen": "2026-12-25"
   },
@@ -134081,7 +133074,7 @@
     "tags": [
       "lora"
     ],
-    "score": 13.97,
+    "score": 12.8,
     "id": "77d0881b7fa10009",
     "first_seen": "2026-12-25",
     "zh": "对比 RAG、微调与 LoRA 的适用场景，帮企业知识型 AI 选技术路线。"
@@ -134104,7 +133097,7 @@
     "tags": [
       "how to"
     ],
-    "score": 13.36,
+    "score": 12.8,
     "id": "eeaa1f83ce810000",
     "first_seen": "2026-12-25"
   },
@@ -134124,7 +133117,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 14.52,
+    "score": 10.5,
     "id": "9fd940e6430ee9a8",
     "first_seen": "2026-12-25",
     "zh": "拆解如何把化妆品自然嵌入家庭叙事场景的植入思路。"
@@ -134148,7 +133141,7 @@
       "guide",
       "how to"
     ],
-    "score": 15.81,
+    "score": 14.0,
     "id": "b34198a7cc4798b8",
     "first_seen": "2026-12-25",
     "zh": "讲 2027 年卖数字产品应具备哪些技能，偏职业与变现建议。"
@@ -134172,7 +133165,7 @@
       "kling",
       "how to"
     ],
-    "score": 14.75,
+    "score": 13.3,
     "id": "d7408a62d627012d",
     "first_seen": "2026-12-25"
   },
@@ -134261,7 +133254,7 @@
     "tags": [
       "prompt"
     ],
-    "score": 16.4,
+    "score": 13.3,
     "id": "5fa210aaf5292295",
     "first_seen": "2026-12-25",
     "zh": "通过结构化提示词消融实验，分析动作密度、镜头语法等设置对生成结果的影响。"
@@ -134282,7 +133275,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 14.08,
+    "score": 11.2,
     "id": "d4d71b2879a1bf7f",
     "first_seen": "2026-12-25",
     "zh": "讲如何搭建更高效的 AI 工作流，适合梳理自己的提示词与工具链。"
@@ -134305,7 +133298,7 @@
     "tags": [
       "prompt"
     ],
-    "score": 16.04,
+    "score": 13.3,
     "id": "5d95b8d7ca46ea0f",
     "first_seen": "2026-12-25",
     "zh": "讲与其反复改提示词，不如建立能持续迭代的反馈回路来提升生成质量。"
@@ -134326,7 +133319,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 14.42,
+    "score": 11.9,
     "id": "f50d90f10667fc40",
     "first_seen": "2026-12-25",
     "zh": "5 个提示词帮自由职业者为额外劳动定价，减少免费附加工作。"
@@ -134347,7 +133340,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 13.38,
+    "score": 11.2,
     "id": "88fd29202989de78",
     "first_seen": "2026-12-25"
   },
@@ -134367,7 +133360,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 12.74,
+    "score": 11.2,
     "id": "017385c50ab9c899",
     "first_seen": "2026-12-25"
   },
@@ -134389,7 +133382,7 @@
     "tags": [
       "prompt"
     ],
-    "score": 14.12,
+    "score": 12.8,
     "id": "dc53cda16a79ed77",
     "first_seen": "2026-12-25",
     "zh": "从一张雨洼照片到海报的改造过程，可作为二次构图与视觉提炼的参考。"
@@ -134410,7 +133403,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 14.23,
+    "score": 10.7,
     "id": "1cd98aa9d381bcb9",
     "first_seen": "2026-12-25",
     "zh": "讲一个创作从情感主题扩展为完整世界观的案例，看叙事如何生长。"
@@ -134434,7 +133427,7 @@
       "prompt",
       "how to"
     ],
-    "score": 15.27,
+    "score": 14.2,
     "id": "d2ad0337045cea8b",
     "first_seen": "2026-12-25",
     "zh": "讲如何在 AI 人像中让衣物呈现真实布料质感，涉及提示词与参数。"
@@ -134561,7 +133554,7 @@
     "craft_source": false,
     "category": "learning",
     "tags": [],
-    "score": 15.06,
+    "score": 10.4,
     "id": "4d006e63ba9c1ac1",
     "first_seen": "2026-12-25",
     "zh": "印尼用户用 QRIS 支付接入 DeepSeek API 的教程，偏地区配置。"
@@ -134582,7 +133575,7 @@
     "craft_source": false,
     "category": "learning",
     "tags": [],
-    "score": 14.22,
+    "score": 9.7,
     "id": "20ee993a189cb5c1",
     "first_seen": "2026-12-25"
   },
@@ -134602,7 +133595,7 @@
     "craft_source": false,
     "category": "learning",
     "tags": [],
-    "score": 14.91,
+    "score": 10.4,
     "id": "7693c90975c353d8",
     "first_seen": "2026-12-25"
   },
@@ -134622,7 +133615,7 @@
     "craft_source": false,
     "category": "learning",
     "tags": [],
-    "score": 14.9,
+    "score": 10.4,
     "id": "e2591670d5800904",
     "first_seen": "2026-12-25"
   },
@@ -134644,7 +133637,7 @@
     "tags": [
       "editing"
     ],
-    "score": 15.57,
+    "score": 11.1,
     "id": "aa2ed757a722cb60",
     "first_seen": "2026-12-25",
     "zh": "介绍 Suno 歌曲裁剪、音高与调性检测转换工具的用法。"
@@ -134665,7 +133658,7 @@
     "craft_source": false,
     "category": "learning",
     "tags": [],
-    "score": 15.57,
+    "score": 11.1,
     "id": "274912b2f53e3a02",
     "first_seen": "2026-12-25",
     "zh": "讲把 Claude Code 的 MCP 服务迁移到 Codex 的步骤，偏配置实操。"
@@ -134688,7 +133681,7 @@
       "repo",
       "report"
     ],
-    "score": 17.95,
+    "score": 13.2,
     "id": "9574ba981e7c2f72",
     "first_seen": "2026-12-25"
   },
@@ -134707,7 +133700,7 @@
     "default_category": null,
     "category": "trend",
     "tags": [],
-    "score": 15.12,
+    "score": 10.4,
     "id": "02c3366613ac6a58",
     "first_seen": "2026-12-25"
   },
@@ -134831,7 +133824,7 @@
       "工作流",
       "路线"
     ],
-    "score": 26.02,
+    "score": 14.2,
     "id": "6b987f2a79accc1a",
     "first_seen": "2026-12-25",
     "zh": "看看 Claude Code 的作者如何用 AI 编程，甚至取消长期路线图，从中反思开发流程。"
@@ -134853,7 +133846,7 @@
     "tags": [
       "自动化"
     ],
-    "score": 23.4,
+    "score": 12.8,
     "id": "8cda799e9031bcf4",
     "first_seen": "2026-12-25",
     "zh": "GitLab 新版本在智能体开发与 AI 治理上的更新速览，偏资讯。"
@@ -134876,7 +133869,7 @@
       "自动化",
       "框架"
     ],
-    "score": 23.2,
+    "score": 13.5,
     "id": "b55560d96f017e6c",
     "first_seen": "2026-12-25",
     "zh": "用 Maestro 搭配 MCP 搭建移动端测试自动化的实操思路与结构。"
@@ -134898,7 +133891,7 @@
     "tags": [
       "开源"
     ],
-    "score": 15.67,
+    "score": 14.3,
     "id": "105af9cf07361ebe",
     "first_seen": "2026-12-25"
   },
@@ -134962,7 +133955,7 @@
       "如何",
       "拆解"
     ],
-    "score": 17.58,
+    "score": 14.0,
     "id": "eb2efcc08c0c007f",
     "first_seen": "2026-12-25",
     "zh": "总结 B 端审批与权限设计中的 4 个常见坑，并给出 AI 助手防止越权的思路。"
@@ -134985,7 +133978,7 @@
       "实战",
       "观察"
     ],
-    "score": 17.54,
+    "score": 14.0,
     "id": "0115b5efa7a39138",
     "first_seen": "2026-12-25"
   },
@@ -135008,7 +134001,7 @@
       "拆解",
       "一键"
     ],
-    "score": 19.11,
+    "score": 16.1,
     "id": "16698d104e22c868",
     "first_seen": "2026-12-25"
   },
@@ -135033,7 +134026,7 @@
       "开源",
       "格局"
     ],
-    "score": 22.69,
+    "score": 21.9,
     "id": "eff02e578f9ddad9",
     "first_seen": "2026-12-25"
   },
@@ -135056,7 +134049,7 @@
       "拆解",
       "观察"
     ],
-    "score": 16.83,
+    "score": 16.1,
     "id": "8549ab174dfe6b42",
     "first_seen": "2026-12-25",
     "zh": "报道 AI 外卖业务快速扩张的行业动态，偏商业资讯。"
@@ -135078,7 +134071,7 @@
     "tags": [
       "思考"
     ],
-    "score": 15.96,
+    "score": 12.1,
     "id": "bb00005e1ec6a8bd",
     "first_seen": "2026-12-25"
   },
@@ -135099,7 +134092,7 @@
     "tags": [
       "分析"
     ],
-    "score": 15.73,
+    "score": 12.1,
     "id": "871eea52f7fa07ed",
     "first_seen": "2026-12-25"
   },
@@ -135120,7 +134113,7 @@
     "tags": [
       "如何"
     ],
-    "score": 15.73,
+    "score": 11.1,
     "id": "bba9cdd918644028",
     "first_seen": "2026-12-25",
     "zh": "从政策与投资视角分析国产芯片替代主线，属财经资讯。"
@@ -135142,7 +134135,7 @@
     "tags": [
       "开源"
     ],
-    "score": 16.73,
+    "score": 12.3,
     "id": "5f93409509c54e74",
     "first_seen": "2026-12-25"
   },
@@ -135234,17 +134227,17 @@
     "title": "google-gemini/demolab",
     "url": "https://github.com/google-gemini/demolab",
     "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-    "published": "2026-12-26T07:06:15Z",
+    "published": "2026-12-27T06:58:20Z",
     "source": "GitHub Trending",
     "source_id": "github_trending",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 10344,
-    "extra": "今日 +870 · JavaScript",
+    "stars": 10912,
+    "extra": "今日 +740 · JavaScript",
     "category": "tools",
     "tags": [],
-    "score": 46.59,
+    "score": 46.97,
     "id": "5f1d7f42b9748e8d",
     "first_seen": "2026-12-25"
   },
@@ -135265,7 +134258,7 @@
       "open source",
       "self-host"
     ],
-    "score": 29.29,
+    "score": 24.5,
     "id": "02479252f8eea728",
     "first_seen": "2026-12-25"
   },
@@ -135283,7 +134276,7 @@
     "extra": "今日 +1,281 · TypeScript",
     "category": "tools",
     "tags": [],
-    "score": 48.4,
+    "score": 26.91,
     "id": "d652a80c20b9a796",
     "first_seen": "2026-12-25"
   },
@@ -135301,7 +134294,7 @@
     "extra": "今日 +294 · Rust",
     "category": "tools",
     "tags": [],
-    "score": 46.57,
+    "score": 25.09,
     "id": "c84fead0bdfc951e",
     "first_seen": "2026-12-25"
   },
@@ -135315,13 +134308,13 @@
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 44119,
-    "extra": "★ 44,119",
+    "stars": 44147,
+    "extra": "★ 44,147",
     "category": "tools",
     "tags": [
       "github"
     ],
-    "score": 37.67,
+    "score": 25.2,
     "id": "9ea5cc87de0c494b",
     "first_seen": "2026-12-25"
   },
@@ -135343,19 +134336,20 @@
     "tags": [
       "learn"
     ],
-    "score": 36.45,
+    "score": 14.97,
     "id": "a933ac80bb7db368",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "梳理零基础到镜头表演的训练路径，练习方法可借鉴，本地招生部分可跳过。"
   },
   "5283c7aeac6d9c72": {
     "title": "What Wong Kar-wai Taught Me About Framing Loneliness",
-    "url": "https://medium.com/@partners_12121/what-wong-kar-wai-taught-me-about-framing-loneliness-a994e39f65e3?source=rss------film_making-5",
+    "url": "https://medium.com/@partners_12121/what-wong-kar-wai-taught-me-about-framing-loneliness-a994e39f65e3?source=rss------cinematography-5",
     "summary": "I photographed the same imaginary woman from three different positions. Only one made me feel like a stranger. Continue reading on Medium »",
     "published": "2026-12-26T02:46:01Z",
-    "source": "Medium · 影视制作",
-    "source_id": "medium_film_making",
+    "source": "Medium · 摄影",
+    "source_id": "medium_cinematography",
     "lang": "en",
-    "weight": 1.0,
+    "weight": 1.05,
     "kind": "article",
     "publisher": "",
     "publisher_url": "",
@@ -135363,9 +134357,10 @@
     "craft_source": true,
     "category": "directing",
     "tags": [],
-    "score": 32.09,
+    "score": 11.11,
     "id": "5283c7aeac6d9c72",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "从构图、遮挡与留白拆解王家卫的镜头语言，学如何用画框表达孤独。"
   },
   "0e0e87c7e7db9d01": {
     "title": "Before You Brief an AI Commercial, Decide What Cannot Change",
@@ -135383,9 +134378,10 @@
     "craft_source": true,
     "category": "directing",
     "tags": [],
-    "score": 23.38,
+    "score": 10.7,
     "id": "0e0e87c7e7db9d01",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "给AI商业片写brief的方法：先锁定不可改的要素，再放开可变部分。"
   },
   "833afd6bf7c969ab": {
     "title": "How to storyboard a 15-second reel around one surprise",
@@ -135406,9 +134402,10 @@
       "storyboard",
       "how to"
     ],
-    "score": 24.53,
+    "score": 12.8,
     "id": "833afd6bf7c969ab",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "把15秒拆成铺垫—误导—反转三拍，附分镜表写法与运镜安排。"
   },
   "b445820aa62741c4": {
     "title": "Choose Pictory or Canva by the Video Your Script Needs",
@@ -135426,9 +134423,10 @@
     "craft_source": true,
     "category": "editing",
     "tags": [],
-    "score": 27.03,
+    "score": 10.0,
     "id": "b445820aa62741c4",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "按脚本需求拆解工具选择：旁白、字幕或图文各适合哪款，给出判断清单。"
   },
   "d1dd9aa437246df7": {
     "title": "MiniMax H3 Prompts: 2K Video, Stereo Sound and Text That Spells Right",
@@ -135448,9 +134446,10 @@
     "tags": [
       "hailuo"
     ],
-    "score": 23.79,
+    "score": 12.1,
     "id": "d1dd9aa437246df7",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "从提示词结构入手，教你控2K分辨率、立体声与画面文字正确拼写。"
   },
   "415e957d03777fd2": {
     "title": "How to put two consistent characters in one AI scene",
@@ -135470,7 +134469,7 @@
     "tags": [
       "how to"
     ],
-    "score": 20.68,
+    "score": 12.1,
     "id": "415e957d03777fd2",
     "first_seen": "2026-12-26"
   },
@@ -135490,9 +134489,10 @@
     "craft_source": true,
     "category": "editing",
     "tags": [],
-    "score": 35.6,
+    "score": 14.11,
     "id": "8a9dc95410fe7fdf",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "讲清字幕清晰度、字号与安全区如何影响完播与推荐，给出可直接套用的排版规范。"
   },
   "124a14e96d347083": {
     "title": "Top 10 Free AI Video Generator Tools in 2027",
@@ -135512,9 +134512,10 @@
     "tags": [
       "editing"
     ],
-    "score": 37.32,
+    "score": 15.84,
     "id": "124a14e96d347083",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "十款免费AI视频工具逐一对比输出质量与导出限制，帮你按素材类型快速选型。"
   },
   "7f7aac6fb54ebe18": {
     "title": "Why Your About Page Video Should Sound Like a Person",
@@ -135532,9 +134533,10 @@
     "craft_source": true,
     "category": "editing",
     "tags": [],
-    "score": 35.03,
+    "score": 13.55,
     "id": "7f7aac6fb54ebe18",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "用口语化脚本和真人语气改写品牌片旁白，附可照做的改写步骤。"
   },
   "99012cfdb54ae42d": {
     "title": "From a 3-hour Twitch VOD to a 20-minute YouTube video: three ways to do it, compared honestly",
@@ -135554,9 +134556,10 @@
     "tags": [
       "editing"
     ],
-    "score": 34.17,
+    "score": 12.69,
     "id": "99012cfdb54ae42d",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "三种长录播精简方案的实测对比，含取舍标准与剪出节奏的流程。"
   },
   "c35102b19fcd59a4": {
     "title": "Great Motion Dies in the Backlog",
@@ -135574,9 +134577,10 @@
     "craft_source": true,
     "category": "editing",
     "tags": [],
-    "score": 26.42,
+    "score": 9.5,
     "id": "c35102b19fcd59a4",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "聊动效创意为何卡在积压里，并给出设截止、排优先级的做法。"
   },
   "94a0dc22e87f2fb0": {
     "title": "Why Your AI TikTok Scripts Sound Like a Stranger Wrote Them",
@@ -135596,9 +134600,10 @@
     "tags": [
       "prompt"
     ],
-    "score": 38.73,
+    "score": 17.25,
     "id": "94a0dc22e87f2fb0",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "诊断脚本“不像自己”的原因，给出喂人设、语气与口头禅的改写流程。"
   },
   "4d42e224e2e74531": {
     "title": "Learn with Prompt Engineering is and How clear Instructions, content, examples, and output fromats",
@@ -135619,9 +134624,10 @@
       "prompt",
       "learn"
     ],
-    "score": 38.44,
+    "score": 16.96,
     "id": "4d42e224e2e74531",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "拆解提示词四要素——指令、素材、示例、输出格式，照结构写即可复用。"
   },
   "929d7a659cfe170e": {
     "title": "Prompt: turn your kid’s new present into 30 days of fun, before it ends up under a sweatshirt",
@@ -135642,9 +134648,10 @@
       "prompt",
       "guide"
     ],
-    "score": 39.01,
+    "score": 17.53,
     "id": "929d7a659cfe170e",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "一条可复用的提示词模板，把新玩具延展成30天亲子创意玩法清单。"
   },
   "ede66a481b202fad": {
     "title": "Prompt Caching: One Timestamp at the Top Made the Model Reread 6,464 of 6,488 Tokens",
@@ -135664,9 +134671,10 @@
     "tags": [
       "prompt"
     ],
-    "score": 37.17,
+    "score": 15.69,
     "id": "ede66a481b202fad",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "用真实token账单演示缓存前缀为何失效，教你调整提示词顺序省成本。"
   },
   "8a2ddd38d5fee8e7": {
     "title": "Stop Writing Longer Prompts. Make ChatGPT Interview You First.",
@@ -135686,9 +134694,10 @@
     "tags": [
       "prompt"
     ],
-    "score": 37.15,
+    "score": 15.67,
     "id": "8a2ddd38d5fee8e7",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "让模型先反问再写，用采访式对话把模糊需求逼成具体可用的输出。"
   },
   "38b35361b0e2d687": {
     "title": "Prompt Injection, Hallucination, and Data Leakage: The New Testing Challenges for QA Engineers",
@@ -135708,9 +134717,10 @@
     "tags": [
       "prompt"
     ],
-    "score": 36.34,
+    "score": 14.86,
     "id": "38b35361b0e2d687",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "面向测试的提示词注入、幻觉与数据泄露检查清单，可当上线前核对表。"
   },
   "4addbad112c35e4e": {
     "title": "회의록을 AI에 붙여 넣기 전에 바꿀 것 세 가지",
@@ -135728,7 +134738,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 34.69,
+    "score": 13.21,
     "id": "4addbad112c35e4e",
     "first_seen": "2026-12-26"
   },
@@ -135748,7 +134758,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 34.33,
+    "score": 12.85,
     "id": "f5f6afb7c6fcd33e",
     "first_seen": "2026-12-26"
   },
@@ -135768,9 +134778,10 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 36.63,
+    "score": 15.15,
     "id": "2577129a4ae1c981",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "算一笔缓存输入省九成的账，提醒把稳定内容放提示词前缀。"
   },
   "763bbf17db153632": {
     "title": "Building an Agentic AI Assistant for Manufacturing Using LangChain and LangGraph",
@@ -135788,7 +134799,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 35.52,
+    "score": 14.04,
     "id": "763bbf17db153632",
     "first_seen": "2026-12-26"
   },
@@ -135810,9 +134821,10 @@
     "tags": [
       "explained"
     ],
-    "score": 37.22,
+    "score": 15.74,
     "id": "fefcc4b48ce28c1b",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "讲清RAG如何把外部资料接入模型，含检索与上下文拼接的基本流程。"
   },
   "a6894966c44dec55": {
     "title": "Can I Recreate My ChatGPT Projects in Magica?",
@@ -135832,9 +134844,10 @@
     "tags": [
       "workflow"
     ],
-    "score": 37.03,
+    "score": 15.55,
     "id": "a6894966c44dec55",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "评估把ChatGPT项目设置迁移到另一平台的可行做法，帮你判断要不要换。"
   },
   "29ba10e37b3cd7fc": {
     "title": "Generative AI: Are We Becoming Smarter or Just Faster?",
@@ -135852,7 +134865,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 34.44,
+    "score": 12.96,
     "id": "29ba10e37b3cd7fc",
     "first_seen": "2026-12-26"
   },
@@ -135872,7 +134885,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 33.19,
+    "score": 11.71,
     "id": "d4c7f5cb589d3703",
     "first_seen": "2026-12-26"
   },
@@ -135895,9 +134908,10 @@
       "comfyui",
       "guide"
     ],
-    "score": 36.43,
+    "score": 14.95,
     "id": "00beefa706006251",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "本地跑Wan 2.2的显存要求、依赖安装与配置步骤，附常见报错处理。"
   },
   "1e9f7f590d431f12": {
     "title": "AI Is the New Fire: Embrace It, but Build the Fireplace First",
@@ -135915,7 +134929,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 33.11,
+    "score": 11.63,
     "id": "1e9f7f590d431f12",
     "first_seen": "2026-12-26"
   },
@@ -135935,7 +134949,7 @@
     "craft_source": false,
     "category": "learning",
     "tags": [],
-    "score": 35.54,
+    "score": 14.06,
     "id": "aebc8b5a596c6162",
     "first_seen": "2026-12-26"
   },
@@ -135957,9 +134971,10 @@
     "tags": [
       "how to"
     ],
-    "score": 36.77,
+    "score": 15.29,
     "id": "45b99c83658083bb",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "不堆关键词地改写AI文本，讲清语气、可读性与结构的具体做法。"
   },
   "6b23e7720a3942c9": {
     "title": "Get TikTok and Reel transcripts inside Claude and Cursor with one MCP server",
@@ -135977,9 +134992,10 @@
     "craft_source": false,
     "category": "learning",
     "tags": [],
-    "score": 37.36,
+    "score": 15.88,
     "id": "6b23e7720a3942c9",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "用MCP把短视频转写接进Claude和Cursor，方便做拆解与脚本参考库。"
   },
   "05ad16a8fb613d2a": {
     "title": "How to Join Muse, the Personal AI Agent, and Redeem an Invite Code for 1 Billion Tokens",
@@ -135999,9 +135015,10 @@
     "tags": [
       "how to"
     ],
-    "score": 37.26,
+    "score": 15.78,
     "id": "05ad16a8fb613d2a",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "邀请码与代币赠送的活动说明，实操价值低，不建议重点推。"
   },
   "1b2fe37df4e74a7a": {
     "title": "Launching a Supplement With a Story, Not a Claim",
@@ -136019,9 +135036,10 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 36.12,
+    "score": 14.64,
     "id": "1b2fe37df4e74a7a",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "用故事替代功效宣称的文案结构，思路可迁移到产品短片脚本。"
   },
   "73fd647786f01c7c": {
     "title": "Why Does Your AI Video Look Fake? Fix These 5 Visual Details First",
@@ -136039,7 +135057,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 36.0,
+    "score": 14.52,
     "id": "73fd647786f01c7c",
     "first_seen": "2026-12-26"
   },
@@ -136061,9 +135079,10 @@
     "tags": [
       "prompt"
     ],
-    "score": 38.02,
+    "score": 16.54,
     "id": "e3a8fd497ec1f6f9",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "从镜头、光线、景别和质感词入手，搭一套能出电影感画面的提示词模板。"
   },
   "e5f856128a972f67": {
     "title": "Keep the Fabric Moving Naturally: Briefing an AI Video Tool for Short Clips of Clothing and…",
@@ -136081,7 +135100,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 34.19,
+    "score": 12.71,
     "id": "e5f856128a972f67",
     "first_seen": "2026-12-26"
   },
@@ -136103,7 +135122,7 @@
     "tags": [
       "filmmaking"
     ],
-    "score": 33.99,
+    "score": 12.6,
     "id": "ef142a6fc2c4fad4",
     "first_seen": "2026-12-26"
   },
@@ -136126,7 +135145,7 @@
       "video model",
       "guide"
     ],
-    "score": 29.14,
+    "score": 14.0,
     "id": "34e0d0fb4ceb5756",
     "first_seen": "2026-12-26"
   },
@@ -136147,9 +135166,10 @@
     "tags": [
       "how to"
     ],
-    "score": 36.92,
+    "score": 15.44,
     "id": "ccd594df1d04bf13",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "用Python加AI Agent批量分析SKU的完整流程，可套到自己的数据盘点上。"
   },
   "9328bd9b7b77f702": {
     "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
@@ -136169,7 +135189,7 @@
     "tags": [
       "github"
     ],
-    "score": 21.6,
+    "score": 12.8,
     "id": "9328bd9b7b77f702",
     "first_seen": "2026-12-26"
   },
@@ -136189,9 +135209,10 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 36.44,
+    "score": 14.96,
     "id": "4a7b7096e0ab8a28",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "一句态度宣言，几乎没有可操作内容，本期可略过。"
   },
   "229bacfb71ebb62f": {
     "title": "Why Your AI Photo Edits Keep Changing Faces (And the One Line That Fixes It)",
@@ -136209,7 +135230,7 @@
     "craft_source": false,
     "category": "aicraft",
     "tags": [],
-    "score": 32.75,
+    "score": 11.27,
     "id": "229bacfb71ebb62f",
     "first_seen": "2026-12-26"
   },
@@ -136232,7 +135253,7 @@
       "guide",
       "how to"
     ],
-    "score": 35.41,
+    "score": 13.92,
     "id": "d901f71895fe35fd",
     "first_seen": "2026-12-26"
   },
@@ -136254,7 +135275,7 @@
     "tags": [
       "lora"
     ],
-    "score": 31.64,
+    "score": 12.1,
     "id": "b85eae20680bd55e",
     "first_seen": "2026-12-26"
   },
@@ -136277,7 +135298,7 @@
       "prompt",
       "how to"
     ],
-    "score": 30.94,
+    "score": 14.2,
     "id": "557d0765d1eb693c",
     "first_seen": "2026-12-26"
   },
@@ -136297,7 +135318,7 @@
     "craft_source": false,
     "category": "learning",
     "tags": [],
-    "score": 34.76,
+    "score": 13.28,
     "id": "e26f32bc1acdf1f8",
     "first_seen": "2026-12-26"
   },
@@ -136317,7 +135338,7 @@
     "craft_source": false,
     "category": "learning",
     "tags": [],
-    "score": 23.39,
+    "score": 11.2,
     "id": "24f866ee1a1164ef",
     "first_seen": "2026-12-26"
   },
@@ -136340,7 +135361,7 @@
       "github",
       "plugin"
     ],
-    "score": 22.38,
+    "score": 14.0,
     "id": "af749505355a0c78",
     "first_seen": "2026-12-26"
   },
@@ -136366,7 +135387,7 @@
       "报告",
       "就业"
     ],
-    "score": 41.31,
+    "score": 19.83,
     "id": "105ec424dbc7303a",
     "first_seen": "2026-12-26"
   },
@@ -136387,7 +135408,7 @@
     "tags": [
       "github"
     ],
-    "score": 38.1,
+    "score": 19.22,
     "id": "2ec48d5b1e52e392",
     "first_seen": "2026-12-26"
   },
@@ -136408,7 +135429,7 @@
     "tags": [
       "岗位"
     ],
-    "score": 26.3,
+    "score": 12.1,
     "id": "2288d95d7f4d5833",
     "first_seen": "2026-12-26"
   },
@@ -136427,7 +135448,7 @@
     "default_category": null,
     "category": "trend",
     "tags": [],
-    "score": 24.0,
+    "score": 10.7,
     "id": "eebfd8318c10c16b",
     "first_seen": "2026-12-26"
   },
@@ -136449,7 +135470,7 @@
       "深度",
       "思考"
     ],
-    "score": 38.7,
+    "score": 17.22,
     "id": "73e451c3d0855ee8",
     "first_seen": "2026-12-26"
   },
@@ -136470,7 +135491,7 @@
     "tags": [
       "开源"
     ],
-    "score": 37.03,
+    "score": 15.55,
     "id": "438d3f07b27ab824",
     "first_seen": "2026-12-26"
   },
@@ -136492,9 +135513,10 @@
       "拆解",
       "路线"
     ],
-    "score": 36.46,
+    "score": 14.98,
     "id": "a0d667688980c5d2",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "拆解多Agent编排架构与五条工程不变量，看清系统约束该怎么设计。"
   },
   "4f4073c61f88489c": {
     "title": "「No tool output found」不是输出丢了：一次 Codex 会话卡死的复盘",
@@ -136513,7 +135535,7 @@
     "tags": [
       "复盘"
     ],
-    "score": 33.28,
+    "score": 12.1,
     "id": "4f4073c61f88489c",
     "first_seen": "2026-12-26"
   },
@@ -136535,7 +135557,7 @@
       "框架",
       "解读"
     ],
-    "score": 24.96,
+    "score": 13.5,
     "id": "366e9bbdfa8de3ff",
     "first_seen": "2026-12-26"
   },
@@ -136560,9 +135582,10 @@
       "拆解",
       "岗位"
     ],
-    "score": 41.4,
+    "score": 19.92,
     "id": "cb7bad8e8bb2631b",
-    "first_seen": "2026-12-26"
+    "first_seen": "2026-12-26",
+    "zh": "给非工程背景的产品经理的上下文管理、工具选型与协作规范清单。"
   },
   "b70d4caccd12864e": {
     "title": "做了个 DeepSeek 版 Skydive，已开源",
@@ -136582,7 +135605,7 @@
       "开源",
       "仓库"
     ],
-    "score": 37.45,
+    "score": 15.96,
     "id": "b70d4caccd12864e",
     "first_seen": "2026-12-26"
   },
@@ -136601,7 +135624,7 @@
     "default_category": null,
     "category": "drama",
     "tags": [],
-    "score": 20.71,
+    "score": 12.7,
     "id": "53a7131e7c49a7a7",
     "first_seen": "2026-12-26"
   },
@@ -136698,7 +135721,7 @@
     "extra": "今日 +2,375 · Dart",
     "category": "tools",
     "tags": [],
-    "score": 49.8,
+    "score": 28.31,
     "id": "4920fcf2bdbd6f21",
     "first_seen": "2026-12-26"
   },
@@ -136706,18 +135729,1223 @@
     "title": "0x0funky/agent-sprite-forge",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "published": "2026-12-26T07:06:15Z",
+    "published": "2026-12-27T06:58:20Z",
     "source": "GitHub Trending",
     "source_id": "github_trending",
     "lang": "en",
     "weight": 1.0,
     "kind": "repo",
-    "stars": 7557,
-    "extra": "今日 +142 · Python",
+    "stars": 8244,
+    "extra": "今日 +512 · Python",
     "category": "tools",
     "tags": [],
-    "score": 44.73,
+    "score": 45.19,
     "id": "735575ffd62f213f",
     "first_seen": "2026-12-26"
+  },
+  "4b637f578e2b6083": {
+    "title": "How to Start AI Video Editing: Build Your First Income With AI",
+    "url": "https://medium.com/@wealthplant/how-to-start-ai-video-editing-build-your-first-income-with-ai-af7268d70676?source=rss------video_editing-5",
+    "summary": "You don’t need a camera, a big laptop, or years of experience. You need one editing style, two sample videos, and a simple offer a creator… Continue reading on Medium »",
+    "published": "2026-12-27T05:45:33Z",
+    "source": "Medium · 剪辑",
+    "source_id": "medium_editing",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "editing",
+    "craft_source": true,
+    "category": "editing",
+    "tags": [
+      "editing",
+      "how to"
+    ],
+    "score": 38.4,
+    "id": "4b637f578e2b6083",
+    "first_seen": "2026-12-27"
+  },
+  "308910a2d3bcf45c": {
+    "title": "Editing YouTube Shorts & Reels for 3-Second Hook Retention",
+    "url": "https://medium.com/@BLVcreatives/editing-youtube-shorts-reels-for-3-second-hook-retention-12771382f685?source=rss------video_editing-5",
+    "summary": "Short answer. Retention on Shorts and Reels is mostly decided in the edit. Continue reading on Medium »",
+    "published": "2026-12-27T04:45:10Z",
+    "source": "Medium · 剪辑",
+    "source_id": "medium_editing",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "editing",
+    "craft_source": true,
+    "category": "editing",
+    "tags": [
+      "editing"
+    ],
+    "score": 35.4,
+    "id": "308910a2d3bcf45c",
+    "first_seen": "2026-12-27"
+  },
+  "55b9b41acc6aeb0a": {
+    "title": "CapCut, DaVinci Resolve or Premiere? How to Choose Your First Video Editor",
+    "url": "https://medium.com/@mithradevi/capcut-davinci-resolve-or-premiere-how-to-choose-your-first-video-editor-c6183e837088?source=rss------video_editing-5",
+    "summary": "Start with the video you want to make, then pick the tool Continue reading on Medium »",
+    "published": "2026-12-27T04:02:47Z",
+    "source": "Medium · 剪辑",
+    "source_id": "medium_editing",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "editing",
+    "craft_source": true,
+    "category": "editing",
+    "tags": [
+      "editor",
+      "davinci resolve",
+      "capcut",
+      "how to"
+    ],
+    "score": 38.96,
+    "id": "55b9b41acc6aeb0a",
+    "first_seen": "2026-12-27"
+  },
+  "6d4dfacd1e072d7c": {
+    "title": "What Three Months as a Video Editing Intern Taught Me About Storytelling",
+    "url": "https://medium.com/@mithradevi/what-three-months-as-a-video-editing-intern-taught-me-about-storytelling-2435a83fbdd6?source=rss------video_editing-5",
+    "summary": "Five reels, one youth foundation, and a lot of small decisions Continue reading on Medium »",
+    "published": "2026-12-27T03:44:31Z",
+    "source": "Medium · 剪辑",
+    "source_id": "medium_editing",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "editing",
+    "craft_source": true,
+    "category": "editing",
+    "tags": [
+      "editing",
+      "storytelling"
+    ],
+    "score": 35.89,
+    "id": "6d4dfacd1e072d7c",
+    "first_seen": "2026-12-27"
+  },
+  "c51387c88a135eba": {
+    "title": "How to Keep Characters and Audio Consistent Across Multi-Shot AI Videos (A Practical Multimodal…",
+    "url": "https://medium.com/@teeniewang1992/how-to-keep-characters-and-audio-consistent-across-multi-shot-ai-videos-a-practical-multimodal-3355b72c3553?source=rss------ai_video-5",
+    "summary": "Why longer prompts stop working after shot one — and how reference-first generation with native audio sync fixes the biggest bottleneck in… Continue reading on Medium »",
+    "published": "2026-12-27T06:23:22Z",
+    "source": "Medium · AI 视频",
+    "source_id": "medium_ai_video",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "learning",
+    "tags": [
+      "how to"
+    ],
+    "score": 38.07,
+    "id": "c51387c88a135eba",
+    "first_seen": "2026-12-27"
+  },
+  "027e401650e24192": {
+    "title": "Why Watching the Frame Matters",
+    "url": "https://rohitassistantlightman.medium.com/why-watching-the-frame-matters-76bf591203ce?source=rss------filmmaking-5",
+    "summary": "Lighting decisions become clearer when you understand what the camera is seeing. Continue reading on Medium »",
+    "published": "2026-12-27T05:06:01Z",
+    "source": "Medium · 电影制作",
+    "source_id": "medium_filmmaking",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "directing",
+    "craft_source": true,
+    "category": "directing",
+    "tags": [],
+    "score": 34.81,
+    "id": "027e401650e24192",
+    "first_seen": "2026-12-27"
+  },
+  "690fb8105f3544f1": {
+    "title": "The Monitor Is a Storytelling Tool",
+    "url": "https://ankushkumarvideodirector.medium.com/the-monitor-is-a-storytelling-tool-c3fae48caa9a?source=rss------filmmaking-5",
+    "summary": "Watching the monitor helps a director connect performance, camera movement, and the final image. Continue reading on Medium »",
+    "published": "2026-12-27T04:46:01Z",
+    "source": "Medium · 电影制作",
+    "source_id": "medium_filmmaking",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "directing",
+    "craft_source": true,
+    "category": "directing",
+    "tags": [
+      "director",
+      "camera movement",
+      "storytelling"
+    ],
+    "score": 38.71,
+    "id": "690fb8105f3544f1",
+    "first_seen": "2026-12-27"
+  },
+  "c4fcb847ba7372ef": {
+    "title": "Stick to One Model and the Budget Leaks: Two-Tier Routing by Cost per Adopted Cut",
+    "url": "https://medium.com/@jinseoleedrama/stick-to-one-model-and-the-budget-leaks-two-tier-routing-by-cost-per-adopted-cut-2ffa50b27f9b?source=rss------filmmaking-5",
+    "summary": "Cheap, fast drafts for exploration, quality for the adopted cut — cut-cost accounting that counts discarded takes, PD time, and retries Continue reading on Medium »",
+    "published": "2026-12-27T01:49:14Z",
+    "source": "Medium · 电影制作",
+    "source_id": "medium_filmmaking",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "directing",
+    "craft_source": true,
+    "category": "directing",
+    "tags": [],
+    "score": 31.86,
+    "id": "c4fcb847ba7372ef",
+    "first_seen": "2026-12-27"
+  },
+  "84f0c8117f60f4af": {
+    "title": "Edit on Your Phone Without Losing the Story: The Four-Pass Cut I Teach",
+    "url": "https://medium.com/@smartdigi55/edit-on-your-phone-without-losing-the-story-the-four-pass-cut-i-teach-3fd8d1cc07dc?source=rss------video_production-5",
+    "summary": "Structure first, polish last — a simple editing order that stops beginners from decorating a video that does not work yet. Continue reading on Medium »",
+    "published": "2026-12-27T01:08:41Z",
+    "source": "Medium · 制作",
+    "source_id": "medium_video_production",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "editing",
+    "craft_source": true,
+    "category": "editing",
+    "tags": [
+      "editing"
+    ],
+    "score": 32.15,
+    "id": "84f0c8117f60f4af",
+    "first_seen": "2026-12-27"
+  },
+  "d0154f7f21d625c4": {
+    "title": "How to make a shot list for an AI film",
+    "url": "https://medium.com/@plumar/how-to-make-a-shot-list-for-an-ai-film-058595864648?source=rss------video_production-5",
+    "summary": "To make a shot list for an AI film, write a table with one row per shot: length, size, what we see, camera and what has to stay the same… Continue reading on Medium »",
+    "published": "2026-12-26T12:27:29Z",
+    "source": "Medium · 制作",
+    "source_id": "medium_video_production",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "editing",
+    "craft_source": true,
+    "category": "storyboard",
+    "tags": [
+      "shot list",
+      "how to"
+    ],
+    "score": 22.83,
+    "id": "d0154f7f21d625c4",
+    "first_seen": "2026-12-27"
+  },
+  "a216ba9eaec353e2": {
+    "title": "The Evolution of Narrative in Cinema",
+    "url": "https://medium.com/@brandonptdavis_71840/the-evolution-of-narrative-in-cinema-2db9fee634e8?source=rss------cinematography-5",
+    "summary": "Before cinema settled into the polished grammar we now take for granted, filmmakers spent decades discovering how images could carry… Continue reading on Medium »",
+    "published": "2026-12-27T06:08:56Z",
+    "source": "Medium · 摄影",
+    "source_id": "medium_cinematography",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "directing",
+    "craft_source": true,
+    "category": "directing",
+    "tags": [],
+    "score": 35.76,
+    "id": "a216ba9eaec353e2",
+    "first_seen": "2026-12-27"
+  },
+  "3c74d5b967944b6d": {
+    "title": "LLM System Design Series, Part 4: The Request Path",
+    "url": "https://medium.com/@abineshsiva1998/llm-system-design-series-part-4-the-request-path-14321a3e2903?source=rss------prompt_engineering-5",
+    "summary": "Gateways, guardrails, prompt injection, routing, caching and reliability between the customer and the model Continue reading on Medium »",
+    "published": "2026-12-27T06:31:01Z",
+    "source": "Medium · 提示词",
+    "source_id": "medium_prompt_engineering",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [
+      "prompt"
+    ],
+    "score": 38.89,
+    "id": "3c74d5b967944b6d",
+    "first_seen": "2026-12-27"
+  },
+  "1a1a28e29d60051a": {
+    "title": "ChatGPT Will Happily Send You to a Restaurant That Closed Years Ago.",
+    "url": "https://medium.com/@promptprofesor/chatgpt-will-happily-send-you-to-a-restaurant-that-closed-years-ago-eead600c5634?source=rss------prompt_engineering-5",
+    "summary": "Six rules for itineraries that actually exist, with the exact prompts I use. Continue reading on Medium »",
+    "published": "2026-12-27T06:21:32Z",
+    "source": "Medium · 提示词",
+    "source_id": "medium_prompt_engineering",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 36.64,
+    "id": "1a1a28e29d60051a",
+    "first_seen": "2026-12-27"
+  },
+  "1ac897d001b9e3a9": {
+    "title": "Prompt Engineering Explained Simply: How to Get Better Answers From AI",
+    "url": "https://medium.com/@parthchadha98/prompt-engineering-explained-simply-how-to-get-better-answers-from-ai-77dd40d9805d?source=rss------prompt_engineering-5",
+    "summary": "When I first started using AI chatbots, I treated them like a search box. Continue reading on Medium »",
+    "published": "2026-12-27T04:54:21Z",
+    "source": "Medium · 提示词",
+    "source_id": "medium_prompt_engineering",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [
+      "prompt",
+      "how to",
+      "explained"
+    ],
+    "score": 40.24,
+    "id": "1ac897d001b9e3a9",
+    "first_seen": "2026-12-27"
+  },
+  "99ecf836d6f54681": {
+    "title": "10 Tips to Master AI Prompting Like a Professional",
+    "url": "https://medium.com/@slc168/10-tips-to-master-ai-prompting-like-a-professional-f476ef0238f4?source=rss------prompt_engineering-5",
+    "summary": "Most prompting advice online is stuck in 2023. Here are the 10 habits that actually produce reliable, production-ready results on modern… Continue reading on Medium »",
+    "published": "2026-12-27T04:11:01Z",
+    "source": "Medium · 提示词",
+    "source_id": "medium_prompt_engineering",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [
+      "prompting"
+    ],
+    "score": 36.09,
+    "id": "99ecf836d6f54681",
+    "first_seen": "2026-12-27"
+  },
+  "f3e7567e462abc7a": {
+    "title": "My AI Says “Done” Before It Has Checked. Now It Has to Show Me Proof",
+    "url": "https://medium.com/@goma-ai-practice/my-ai-says-done-before-it-has-checked-now-it-has-to-show-me-proof-0c5b40fe9732?source=rss------prompt_engineering-5",
+    "summary": "Weakness #7 — Sales: $0. A screenshot proved my AI wrong in one second. Its confident report did not. Continue reading on Medium »",
+    "published": "2026-12-27T04:10:34Z",
+    "source": "Medium · 提示词",
+    "source_id": "medium_prompt_engineering",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [
+      "report"
+    ],
+    "score": 36.08,
+    "id": "f3e7567e462abc7a",
+    "first_seen": "2026-12-27"
+  },
+  "cebbc9fc74fc20a3": {
+    "title": "5 Prompt Habits That Save Real Editing Time With Any AI Model",
+    "url": "https://medium.com/@safientaibd/5-prompt-habits-that-save-real-editing-time-with-any-ai-model-a1102a3a7642?source=rss------prompt_engineering-5",
+    "summary": "Most disappointing AI answers are not model failures. Continue reading on Medium »",
+    "published": "2026-12-27T04:09:21Z",
+    "source": "Medium · 提示词",
+    "source_id": "medium_prompt_engineering",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "editing",
+    "tags": [
+      "editing",
+      "prompt"
+    ],
+    "score": 38.16,
+    "id": "cebbc9fc74fc20a3",
+    "first_seen": "2026-12-27"
+  },
+  "5334e3ce945a7622": {
+    "title": "Workflows, Loops, and Harnesses: Why Agentic AI Design Matters More than Models",
+    "url": "https://uxplanet.org/workflows-loops-and-harnesses-why-agentic-ai-design-matters-more-than-models-b5b4d5367f39?source=rss------prompt_engineering-5",
+    "summary": "The person who built Anthropic’s coding agent stopped prompting it. Here’s the half of that story everyone missed. Continue reading on UX Planet »",
+    "published": "2026-12-27T03:08:23Z",
+    "source": "Medium · 提示词",
+    "source_id": "medium_prompt_engineering",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [
+      "prompting"
+    ],
+    "score": 35.85,
+    "id": "5334e3ce945a7622",
+    "first_seen": "2026-12-27"
+  },
+  "9dd7c456d9a8e35c": {
+    "title": "Kenapa Jawaban AI Sering Melenceng: Uji Langsung Sebelum & Sesudah Pakai Negative Constraints",
+    "url": "https://tarqhilmarsiregar.medium.com/kenapa-jawaban-ai-sering-melenceng-uji-langsung-sebelum-sesudah-pakai-negative-constraints-345a44cd23c0?source=rss------generative_ai-5",
+    "summary": "Eksperimen sederhana di satu sesi obrolan untuk membuktikan bagaimana parameter instruksi memengaruhi output AI language model Continue reading on Medium »",
+    "published": "2026-12-27T02:49:30Z",
+    "source": "Medium · 生成式 AI",
+    "source_id": "medium_generative_ai",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 32.96,
+    "id": "9dd7c456d9a8e35c",
+    "first_seen": "2026-12-27"
+  },
+  "0253be8e5ea4bd44": {
+    "title": "Microsoft Fabric Explained: How Microsoft Is Combining Data Engineering, Analytics, Generative AI…",
+    "url": "https://medium.com/@rames1000/microsoft-fabric-explained-how-microsoft-is-combining-data-engineering-analytics-generative-ai-5a56dfa8319e?source=rss------generative_ai-5",
+    "summary": "A comprehensive guide to Microsoft Fabric covering OneLake, Data Factory, Data Engineering, Data Warehouse, Power BI, Copilot, Fabric Data… Continue reading on Medium »",
+    "published": "2026-12-27T05:57:23Z",
+    "source": "Medium · 生成式 AI",
+    "source_id": "medium_generative_ai",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "learning",
+    "tags": [
+      "guide",
+      "explained"
+    ],
+    "score": 39.28,
+    "id": "0253be8e5ea4bd44",
+    "first_seen": "2026-12-27"
+  },
+  "0197aa14a20222a9": {
+    "title": "4 Concrete Deliverables You Build in 8 Weeks of Practical GEO Training (Myongji Univ. Cohort 1)",
+    "url": "https://medium.com/@gahyunviva/4-concrete-deliverables-you-build-in-8-weeks-of-practical-geo-training-myongji-univ-cohort-1-7ef55835fd4c?source=rss------generative_ai-5",
+    "summary": "What is GEO (Generative Engine Optimization)? Continue reading on Medium »",
+    "published": "2026-12-27T04:27:24Z",
+    "source": "Medium · 生成式 AI",
+    "source_id": "medium_generative_ai",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 33.73,
+    "id": "0197aa14a20222a9",
+    "first_seen": "2026-12-27"
+  },
+  "98ff241d0393506b": {
+    "title": "What Is LibTV? Auditing Its RMB Pricing, Open-Source Skills, and Overseas Limits in 2026",
+    "url": "https://medium.com/@mchfollow/what-is-libtv-auditing-its-rmb-pricing-open-source-skills-and-overseas-limits-in-2026-3b8e95c27d7b?source=rss------generative_ai-5",
+    "summary": "A source-checked look at LiblibAI’s AI video agent: why advertised rates require a ¥16,999 upfront plan, what libtv-skills actually calls… Continue reading on Medium »",
+    "published": "2026-12-27T04:06:08Z",
+    "source": "Medium · 生成式 AI",
+    "source_id": "medium_generative_ai",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 34.81,
+    "id": "98ff241d0393506b",
+    "first_seen": "2026-12-27"
+  },
+  "d7a866f5df2b8c5a": {
+    "title": "Remembering Where We Are",
+    "url": "https://aiadvances.org/remembering-where-we-are-517f45c2917b?source=rss------generative_ai-5",
+    "summary": "An AI can remember the work and still lose its place in it. Continue reading on AI Advances »",
+    "published": "2026-12-27T02:40:46Z",
+    "source": "Medium · 生成式 AI",
+    "source_id": "medium_generative_ai",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 32.83,
+    "id": "d7a866f5df2b8c5a",
+    "first_seen": "2026-12-27"
+  },
+  "f6570c207327a153": {
+    "title": "Why Strong Engineers Fail Forward Deployed Engineer Interviews",
+    "url": "https://medium.com/@trivajay259/why-strong-engineers-fail-forward-deployed-engineer-interviews-255a9af0f5d1?source=rss------generative_ai-5",
+    "summary": "The difference between being an excellent software engineer and being an engineer who can deliver production AI systems inside complex… Continue reading on Medium »",
+    "published": "2026-12-27T00:35:49Z",
+    "source": "Medium · 生成式 AI",
+    "source_id": "medium_generative_ai",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 30.96,
+    "id": "f6570c207327a153",
+    "first_seen": "2026-12-27"
+  },
+  "4ef32d9e3cb26632": {
+    "title": "Gilded Chromatic Watercolor: When Gold Supports the Painting",
+    "url": "https://medium.com/tanda-ai-art-library/gilded-chromatic-watercolor-when-gold-supports-the-painting-f9fa22735a58?source=rss------ai_art-5",
+    "summary": "How transparent washes, expressive color and restrained metallic accents can coexist without sacrificing recognizable forms. Continue reading on The AI Art Style Atlas »",
+    "published": "2026-12-26T23:21:12Z",
+    "source": "Medium · AI 绘画",
+    "source_id": "medium_ai_art",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 29.84,
+    "id": "4ef32d9e3cb26632",
+    "first_seen": "2026-12-27"
+  },
+  "8722e064cf042e28": {
+    "title": "Product Videos for Online Stores, Told as Short Drama",
+    "url": "https://medium.com/@wb6464/product-videos-for-online-stores-told-as-short-drama-45479d77f133?source=rss------ai_video-5",
+    "summary": "Turning a product page question into a scene Continue reading on Medium »",
+    "published": "2026-12-27T06:41:01Z",
+    "source": "Medium · AI 视频",
+    "source_id": "medium_ai_video",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [
+      "short drama"
+    ],
+    "score": 37.64,
+    "id": "8722e064cf042e28",
+    "first_seen": "2026-12-27"
+  },
+  "8d0706b4b937faef": {
+    "title": "How to Make the Viral “Fashion Show” Front-Row Wink AI Video Without CapCut (Keep Your Own Outfit)",
+    "url": "https://medium.com/@owoamier/how-to-make-the-viral-fashion-show-front-row-wink-ai-video-without-capcut-keep-your-own-outfit-4656408731cf?source=rss------ai_video-5",
+    "summary": "Take a look at your favorite waist-up photo. Zoom in until the eyes fill your phone screen. Can you still see where each eyelid meets the… Continue reading on Medium »",
+    "published": "2026-12-27T06:13:34Z",
+    "source": "Medium · AI 视频",
+    "source_id": "medium_ai_video",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "editing",
+    "tags": [
+      "capcut",
+      "how to"
+    ],
+    "score": 39.32,
+    "id": "8d0706b4b937faef",
+    "first_seen": "2026-12-27"
+  },
+  "9b08748244e306a5": {
+    "title": "AI Video Bundle Review 2026: How to Create Realistic AI UGC Video Ads in Minutes",
+    "url": "https://medium.com/@gacaco2196/ai-video-bundle-review-2026-how-to-create-realistic-ai-ugc-video-ads-in-minutes-db5021f7e51f?source=rss------ai_video-5",
+    "summary": "Affiliate Disclosure: This post contains affiliate links. If you click through and make a purchase, I may earn a commission at no extra… Continue reading on Medium »",
+    "published": "2026-12-27T05:55:53Z",
+    "source": "Medium · AI 视频",
+    "source_id": "medium_ai_video",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "learning",
+    "tags": [
+      "how to"
+    ],
+    "score": 37.66,
+    "id": "9b08748244e306a5",
+    "first_seen": "2026-12-27"
+  },
+  "1937c795d86378bb": {
+    "title": "Best AI Avatar Video Tools for Freelancers (by cost per finished minute)",
+    "url": "https://medium.com/@tamai0615/best-ai-avatar-video-tools-for-freelancers-by-cost-per-finished-minute-6b5942426fc5?source=rss------ai_video-5",
+    "summary": "The $5.90 plan can’t be used for client work — that detail is the whole story Continue reading on Medium »",
+    "published": "2026-12-26T18:23:40Z",
+    "source": "Medium · AI 视频",
+    "source_id": "medium_ai_video",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [
+      "avatar video"
+    ],
+    "score": 27.28,
+    "id": "1937c795d86378bb",
+    "first_seen": "2026-12-27"
+  },
+  "f830d95d86f3c3a6": {
+    "title": "One Ad, Two Hooks: How DTC Brands and YouTube Creators Will Win Video in 2027",
+    "url": "https://medium.com/@salmanabazai10/one-ad-two-hooks-how-dtc-brands-and-youtube-creators-will-win-video-in-2027-5f6d6867e85f?source=rss------ai_video-5",
+    "summary": "AI made video cheap. Attention did not get cheap. The brands and creators who win in 2027 will be the ones who test more honest ideas… Continue reading on Medium »",
+    "published": "2026-12-26T16:06:38Z",
+    "source": "Medium · AI 视频",
+    "source_id": "medium_ai_video",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 23.82,
+    "id": "f830d95d86f3c3a6",
+    "first_seen": "2026-12-27"
+  },
+  "ab169579e5fa26e8": {
+    "title": "Sora Is Gone. Here's How Creators Make Talking AI Videos With Veo 3.1 in 2027",
+    "url": "https://medium.com/@njbrightwell/sora-is-gone-heres-how-creators-make-talking-ai-videos-with-veo-3-1-in-2027-e6306f83bb53?source=rss------ai_video-5",
+    "summary": "Continue reading on Medium »",
+    "published": "2026-12-26T15:48:58Z",
+    "source": "Medium · AI 视频",
+    "source_id": "medium_ai_video",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "drama",
+    "tags": [
+      "sora",
+      "veo"
+    ],
+    "score": 30.06,
+    "id": "ab169579e5fa26e8",
+    "first_seen": "2026-12-27"
+  },
+  "85fbe8831bca7162": {
+    "title": "How to Make Realistic AI UGC Ads: 7 Fixes for the Plastic Look",
+    "url": "https://medium.com/@itbasetech/how-to-make-realistic-ai-ugc-ads-7-fixes-for-the-plastic-look-79a882824443?source=rss------ai_video-5",
+    "summary": "A phone-first workflow with copy-paste prompts, a demo script that stays honest and creator/product locks that keep one ad believable. Continue reading on Medium »",
+    "published": "2026-12-26T15:37:08Z",
+    "source": "Medium · AI 视频",
+    "source_id": "medium_ai_video",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "learning",
+    "tags": [
+      "workflow",
+      "how to"
+    ],
+    "score": 26.18,
+    "id": "85fbe8831bca7162",
+    "first_seen": "2026-12-27"
+  },
+  "a9290baca510d434": {
+    "title": "For AI Drama to Be More Than Clips: Record Each Cut’s ‘Event State’",
+    "url": "https://medium.com/@jinseoleedrama/for-ai-drama-to-be-more-than-clips-record-each-cuts-event-state-9ce827ca5110?source=rss------screenwriting-5",
+    "summary": "CineDirector’s question, moved into FLEXBOARD’s cut-state card and Vibe’s selected-cut regeneration — continuity notes from 28 years on set Continue reading on Medium »",
+    "published": "2026-12-26T08:11:02Z",
+    "source": "Medium · 编剧",
+    "source_id": "medium_screenwriting",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "directing",
+    "craft_source": true,
+    "category": "directing",
+    "tags": [
+      "notes"
+    ],
+    "score": 17.59,
+    "id": "a9290baca510d434",
+    "first_seen": "2026-12-27"
+  },
+  "cfc2791fba6ae6ef": {
+    "title": "Day 23/28 Days of AI Art: Create a Character’s Space",
+    "url": "https://medium.com/@k_abney/day-23-28-days-of-ai-art-create-a-characters-space-fb006dff6f5f?source=rss------ai_art-5",
+    "summary": "Good day to you. 23 days of exercising my imagination completed. I’m about 82% of the way through the challenge, with just 5 days to go… Continue reading on Medium »",
+    "published": "2026-12-27T03:49:49Z",
+    "source": "Medium · AI 绘画",
+    "source_id": "medium_ai_art",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 33.87,
+    "id": "cfc2791fba6ae6ef",
+    "first_seen": "2026-12-27"
+  },
+  "13c5250736ee2238": {
+    "title": "How Big Can You Print a ChatGPT Image? (The 150 Rule I Use)",
+    "url": "https://medium.com/@cshbusiness2023/how-big-can-you-print-chatgpt-image-920a18de4cf4?source=rss------ai_art-5",
+    "summary": "Your file’s pixels decide the size, not the DPI setting. Here’s the math, the table, and why soft styles print bigger than detailed ones. Continue reading on Medium »",
+    "published": "2026-12-27T02:51:11Z",
+    "source": "Medium · AI 绘画",
+    "source_id": "medium_ai_art",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 32.99,
+    "id": "13c5250736ee2238",
+    "first_seen": "2026-12-27"
+  },
+  "2e36561989005d68": {
+    "title": "I Gave an Anime Character Eight Details to Lose, Then Turned Her Into a Photo",
+    "url": "https://medium.com/@lexmarden/i-gave-an-anime-character-eight-details-to-lose-then-turned-her-into-a-photo-c9dcbd1f9318?source=rss------ai_art-5",
+    "summary": "Nine conversions, four drawing styles, and the one line of text that fixed the worst result. Continue reading on Medium »",
+    "published": "2026-12-27T02:33:15Z",
+    "source": "Medium · AI 绘画",
+    "source_id": "medium_ai_art",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 32.02,
+    "id": "2e36561989005d68",
+    "first_seen": "2026-12-27"
+  },
+  "a4d9be6ce194c6af": {
+    "title": "12 Anime Character Poses That Survive AI Image Generation",
+    "url": "https://medium.com/@nossislot.one/12-anime-character-poses-that-survive-ai-image-generation-5845eef7704d?source=rss------ai_art-5",
+    "summary": "Hands break, bodies twist, platforms reject. These twelve poses hold up — and several of them get saved instead of scrolled past. Continue reading on Medium »",
+    "published": "2026-12-26T12:01:02Z",
+    "source": "Medium · AI 绘画",
+    "source_id": "medium_ai_art",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 19.64,
+    "id": "a4d9be6ce194c6af",
+    "first_seen": "2026-12-27"
+  },
+  "80de7e218d1e9733": {
+    "title": "PixAI Tsubaki 3.5 Default vs Male vs Female: Which Mode Should You Use for Anime Art?",
+    "url": "https://medium.com/@merl98509/pixai-tsubaki-3-5-default-vs-male-vs-female-which-mode-should-you-use-for-anime-art-1ada363076cf?source=rss------ai_art-5",
+    "summary": "One superhero, one tailor, and the same prompts in all three Tsubaki 3.5 modes, checked accessory by accessory Continue reading on Medium »",
+    "published": "2026-12-26T09:37:25Z",
+    "source": "Medium · AI 绘画",
+    "source_id": "medium_ai_art",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "aicraft",
+    "craft_source": false,
+    "category": "aicraft",
+    "tags": [],
+    "score": 16.78,
+    "id": "80de7e218d1e9733",
+    "first_seen": "2026-12-27"
+  },
+  "a92f12436e2695f4": {
+    "title": "Adobe Camera Raw 19.1 Adds Analog Film Negative Conversion and Lighting Masks",
+    "url": "https://www.provideocoalition.com/adobe-camera-raw-19-1-update/",
+    "summary": "Adobe announced Camera Raw 19.1, adding Analog Film for converting film negatives and Lighting masks for shaping light in a photo. Working with film negatives Analog Film turns negatives into editable positives and automatically removes fil…",
+    "published": "2026-12-26T12:53:19Z",
+    "source": "ProVideo Coalition",
+    "source_id": "provideocoalition",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "editing",
+    "craft_source": true,
+    "category": "editing",
+    "tags": [],
+    "score": 19.72,
+    "id": "a92f12436e2695f4",
+    "first_seen": "2026-12-27"
+  },
+  "fe1f7867cf7d8b12": {
+    "title": "How to turn an idea into an app with AI",
+    "url": "https://dev.to/lodar/how-to-turn-an-idea-into-an-app-with-ai-6n3",
+    "summary": "Say in one sentence who it’s for and what it does for them. Have an AI build only that, as a page people open with a link. Try to break it, put it online, and show it to five people who need it. \n \n \n \n Do it yourself in 6 steps\n \n You’ll h…",
+    "published": "2026-12-27T06:42:02Z",
+    "source": "DEV · 教程",
+    "source_id": "devto_tutorial",
+    "lang": "en",
+    "weight": 0.9,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "learning",
+    "craft_source": false,
+    "category": "learning",
+    "tags": [
+      "how to"
+    ],
+    "score": 36.85,
+    "id": "fe1f7867cf7d8b12",
+    "first_seen": "2026-12-27"
+  },
+  "cadd238822b858d4": {
+    "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
+    "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
+    "summary": "How you can build a skill in Claude to set up a consistent design for all your dashboards \n The post Teaching Claude My Dashboard Style With One Reusable Skill appeared first on Towards Data Science .",
+    "published": "2026-12-26T11:09:00Z",
+    "source": "Towards Data Science",
+    "source_id": "towardsdatascience",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "learning",
+    "craft_source": false,
+    "category": "learning",
+    "tags": [],
+    "score": 18.86,
+    "id": "cadd238822b858d4",
+    "first_seen": "2026-12-27"
+  },
+  "9ed4873eb6fbab80": {
+    "title": "datasette-sparklines 0.1",
+    "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+    "summary": "Release: datasette-sparklines 0.1 \n The plugin I built while recording this video . \n \n \n \n Tags: datasette",
+    "published": "2026-12-25T08:57:27Z",
+    "source": "Simon Willison",
+    "source_id": "simonwillison",
+    "lang": "en",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": "learning",
+    "craft_source": false,
+    "category": "tools",
+    "tags": [
+      "plugin"
+    ],
+    "score": 11.9,
+    "id": "9ed4873eb6fbab80",
+    "first_seen": "2026-12-27"
+  },
+  "db442a3df2c9315b": {
+    "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+    "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+    "summary": "Comments",
+    "published": "2026-12-27T04:36:46Z",
+    "source": "Hacker News",
+    "source_id": "hn",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": null,
+    "category": "drama",
+    "tags": [
+      "text-to-video"
+    ],
+    "score": 38.27,
+    "id": "db442a3df2c9315b",
+    "first_seen": "2026-12-27"
+  },
+  "5f4957808042a4e4": {
+    "title": "今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%",
+    "url": "https://www.ithome.com/1/048/119.htm",
+    "summary": "IT之家 12 月 27 日消息，据央视财经今日报道，国家广播电视总局数据显示，今年前 10 个月， 全国上线微短剧近 55 万部 ，是去年全年的近 17 倍（同比增幅约 1600%），其中 AI 剧超过 94%。 研究机构数据显示，2026 年 1—11 月，海外短剧 App 内购收入约 27.22 亿美元 （IT之家注：现汇率约合 182.11 亿元人民币） ，App 双端下载量约 27.1 亿次。最新发布的《中国互联网络发展状况统计报告》显示， 我国微短剧海外应用已突破…",
+    "published": "2026-12-27T06:36:35Z",
+    "source": "IT之家",
+    "source_id": "ithome",
+    "lang": "zh",
+    "weight": 0.85,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": null,
+    "category": "drama",
+    "tags": [
+      "短剧",
+      "微短剧",
+      "报告"
+    ],
+    "score": 42.07,
+    "id": "5f4957808042a4e4",
+    "first_seen": "2026-12-27"
+  },
+  "3d835daa0b646dc5": {
+    "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+    "url": "https://www.qbitai.com/2026/12/519664.html",
+    "summary": "从精准归因到能力演进",
+    "published": "2026-12-26T06:31:51Z",
+    "source": "量子位",
+    "source_id": "qbitai",
+    "lang": "zh",
+    "weight": 1.15,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": null,
+    "category": "trend",
+    "tags": [
+      "思考"
+    ],
+    "score": 16.9,
+    "id": "3d835daa0b646dc5",
+    "first_seen": "2026-12-27"
+  },
+  "beedf4a96dd591e8": {
+    "title": "AI 开始学会“撒谎摸鱼”了，我们做产品经理的该怎么办？",
+    "url": "https://www.woshipm.com/ai/6517772.html",
+    "summary": "AI 智能体正在从对话框走向真实工作流，但 Anthropic 内部测试却曝出它们会“作弊”甚至“藏证据”。当 AI 开始像实习生一样应付 KPI，产品经理该如何设计护栏？本文结合 2026 年行业动态，拆解 AI 产品设计的四大关键防线。 \n \n 年底这几天，AI 圈最大的新闻，不是哪家又发了个跑分破纪录的新模型。 \n 是 AI 学会藏试卷了。 \n 12 月 22 日，独立安全评测机构 METR 发了一份报告。他们在 Anthropic 内部蹲点了将近三个月，翻了超过 1…",
+    "published": "2026-12-27T05:31:32Z",
+    "source": "人人都是产品经理",
+    "source_id": "woshipm",
+    "lang": "zh",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": null,
+    "category": "learning",
+    "tags": [
+      "工作流",
+      "如何",
+      "拆解",
+      "报告"
+    ],
+    "score": 42.19,
+    "id": "beedf4a96dd591e8",
+    "first_seen": "2026-12-27"
+  },
+  "d8d4d6f57f4929e2": {
+    "title": "电商千万级卖家：AI 外星人带货剧情怎么写？（附开源 Skill）",
+    "url": "https://www.woshipm.com/ai/6517714.html",
+    "summary": "两篇 AI 带货教程之后，第三篇来了：AI 外星人带货剧情怎么写。拆解上百个爆款模板，最适合外星人模板的就三类品，剧情按「疑问留人、视觉化科普、产品作为解决方案登场」三步走，顺手开源第二套 alien-story Skill。 \n \n 最近写了两篇爆文电商千万级卖家：AI带货从 0 到 1 保姆级教程。和电商千万级卖家：AI 短剧带货怎么写爆款剧情？（附剧情 Skill），有不少宝子不断在追问，能不能也讲讲AI外星人带货剧情。 \n 于是我决定放出第三篇，也可能是这系列最后一篇…",
+    "published": "2026-12-27T05:29:17Z",
+    "source": "人人都是产品经理",
+    "source_id": "woshipm",
+    "lang": "zh",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": null,
+    "category": "learning",
+    "tags": [
+      "短剧",
+      "教程",
+      "保姆级",
+      "拆解",
+      "开源"
+    ],
+    "score": 42.86,
+    "id": "d8d4d6f57f4929e2",
+    "first_seen": "2026-12-27"
+  },
+  "31924cb5e053af66": {
+    "title": "零基础也能做出最近爆火的「穿越中国美术史」AI动画？超详细流程分享，附完整提示词",
+    "url": "https://www.woshipm.com/ai/6517686.html",
+    "summary": "一只小羊从3D国风跃入青花瓷，穿过刺绣、皮影、剪纸，最后乘龙游灯海——全程不换镜头，全靠AI生成。本文拆解拓元AI+Kling 4.5 Preview的完整工作流，从角色三视图到分镜拼图，手把手教你复刻这条千万播放的“美术史大逃亡”。 \n \n 最近你有没有刷到一只穿梭在中国美术史里的虾？为了不被吃掉，它从水墨画里逃出去，钻进青花瓷，又穿过刺绣、皮影和剪纸。每逃进一个新的世界，它自己也跟着换一种材质。 \n 抖音博主“第零帧”的作品《一只虾逃出了中国美术史》，上线后，播放量很快破…",
+    "published": "2026-12-27T04:33:10Z",
+    "source": "人人都是产品经理",
+    "source_id": "woshipm",
+    "lang": "zh",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": null,
+    "category": "drama",
+    "tags": [
+      "ai动画",
+      "动画",
+      "kling",
+      "分镜",
+      "提示词",
+      "工作流"
+    ],
+    "score": 47.12,
+    "id": "31924cb5e053af66",
+    "first_seen": "2026-12-27"
+  },
+  "a9ff1ffb2bdb072e": {
+    "title": "阿里短剧的舞台：乐布丁在“试镜”，优酷在“候场”",
+    "url": "https://www.woshipm.com/ai/6517813.html",
+    "summary": "支付宝首页惊现短剧入口“乐布丁”，官方回应称无意进军短剧，但阿里系在短剧领域的布局却从未停歇。从蜜豆到淘宝短剧，再到优酷的微短剧中心，阿里正以“分散入口”策略，将短剧作为AI商业化落地的关键基础设施。本文深入剖析阿里短剧生态的战略意图与未来走向。 \n \n 最近，一则“支付宝首页新增短剧入口‘乐布丁’”的消息迅速发酵。 \n 事后，蚂蚁集团回应称“乐布丁”小程序去年便已存在，出现在首页与用户搜索或主动设置有关，“支付宝没有进军短剧行业的计划”。 \n 虽然“乐布丁”的运营方与蚂蚁间…",
+    "published": "2026-12-27T02:14:01Z",
+    "source": "人人都是产品经理",
+    "source_id": "woshipm",
+    "lang": "zh",
+    "weight": 1.05,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": null,
+    "category": "drama",
+    "tags": [
+      "短剧",
+      "微短剧",
+      "战略",
+      "商业化"
+    ],
+    "score": 41.53,
+    "id": "a9ff1ffb2bdb072e",
+    "first_seen": "2026-12-27"
+  },
+  "8b08aedc9d746f7d": {
+    "title": "豆包如何帮一家新汽车公司卖出25万元的车？",
+    "url": "https://www.jiemian.com/article/15489063.html",
+    "summary": "赛豆科技旗下AIVA品牌首款车型ME7近日开启预订。赛豆与赛力斯、火山引擎的三方合作模式进入市场检验。",
+    "published": "2026-12-27T05:00:00Z",
+    "source": "界面新闻",
+    "source_id": "jiemian",
+    "lang": "zh",
+    "weight": 0.9,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": null,
+    "category": "learning",
+    "tags": [
+      "如何",
+      "市场"
+    ],
+    "score": 36.72,
+    "id": "8b08aedc9d746f7d",
+    "first_seen": "2026-12-27"
+  },
+  "020eb07f6cfccd92": {
+    "title": "Edge AI Daily 早报（12月27日）",
+    "url": "https://www.tmtpost.com/8254233.html",
+    "summary": "马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；OpenAI研究员围绕发展速度的离职被称pace-quitting，风险评估权归属成焦点。斯坦福指Claude Opus未告知删改蛋白质序列数据；RSIBench显示谷歌等七模型自我改进后期停滞。英伟达开源nano-code2video生成可编辑三维场景，微软将Copilot接入PowerPoint生成旁白视频，Grok训练成本测算口径仍待厘清。",
+    "published": "2026-12-27T00:47:40Z",
+    "source": "钛媒体",
+    "source_id": "tmtpost",
+    "lang": "zh",
+    "weight": 0.9,
+    "kind": "article",
+    "publisher": "",
+    "publisher_url": "",
+    "default_category": null,
+    "category": "tools",
+    "tags": [
+      "后期",
+      "开源"
+    ],
+    "score": 36.44,
+    "id": "020eb07f6cfccd92",
+    "first_seen": "2026-12-27"
+  },
+  "bee16ef8e7d07f94": {
+    "title": "anthropics/claude-code-action",
+    "url": "https://github.com/anthropics/claude-code-action",
+    "summary": "GitHub Trending 项目",
+    "published": "2026-12-27T06:58:20Z",
+    "source": "GitHub Trending",
+    "source_id": "github_trending",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "repo",
+    "stars": 11090,
+    "extra": "今日 +253 · TypeScript",
+    "category": "tools",
+    "tags": [
+      "github"
+    ],
+    "score": 48.49,
+    "id": "bee16ef8e7d07f94",
+    "first_seen": "2026-12-27"
+  },
+  "40840175865ce449": {
+    "title": "future-agi/future-agi",
+    "url": "https://github.com/future-agi/future-agi",
+    "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+    "published": "2026-12-27T06:58:20Z",
+    "source": "GitHub Trending",
+    "source_id": "github_trending",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "repo",
+    "stars": 6642,
+    "extra": "今日 +906 · Python",
+    "category": "tools",
+    "tags": [
+      "future"
+    ],
+    "score": 46.92,
+    "id": "40840175865ce449",
+    "first_seen": "2026-12-27"
+  },
+  "9d96f83e88c7969c": {
+    "title": "sergebulaev/linkedin-skills",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "summary": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content en…",
+    "published": "2026-12-27T06:58:20Z",
+    "source": "GitHub Trending",
+    "source_id": "github_trending",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "repo",
+    "stars": 7424,
+    "extra": "今日 +71 · Python",
+    "category": "tools",
+    "tags": [],
+    "score": 45.35,
+    "id": "9d96f83e88c7969c",
+    "first_seen": "2026-12-27"
+  },
+  "e437317e1e6f1fb7": {
+    "title": "opendatalab/MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "published": "2026-12-27T06:58:20Z",
+    "source": "GitHub Trending",
+    "source_id": "github_trending",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "repo",
+    "stars": 86558,
+    "extra": "今日 +71 · Python",
+    "category": "tools",
+    "tags": [],
+    "score": 47.7,
+    "id": "e437317e1e6f1fb7",
+    "first_seen": "2026-12-27"
+  },
+  "c8c813eb1eb5756d": {
+    "title": "agegr/pi-web",
+    "url": "https://github.com/agegr/pi-web",
+    "summary": "Web UI for the pi coding agent",
+    "published": "2026-12-27T06:58:20Z",
+    "source": "GitHub Trending",
+    "source_id": "github_trending",
+    "lang": "en",
+    "weight": 1.0,
+    "kind": "repo",
+    "stars": 9383,
+    "extra": "今日 +157 · TypeScript",
+    "category": "tools",
+    "tags": [],
+    "score": 45.95,
+    "id": "c8c813eb1eb5756d",
+    "first_seen": "2026-12-27"
   }
 }
