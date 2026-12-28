@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-27",
-  "summary": "今天可重点学习：用四遍剪辑法和3秒钩子提升短视频节奏，借提示词把镜头描述写成导演指令；分镜阶段把提示词当分镜脚本，并补齐角色/音频跨镜头一致性、AI带货剧情脚本等实操工作流。",
+  "date": "2026-12-28",
+  "summary": "今天的可学内容集中在「把 AI 当剧组用」：从素材整理、豆包工作+剪映插件的自动化剪辑，到给 AI 写镜头描述、把分镜转成 shot list 的完整前置流程。提示词部分偏向生产化结构、固定 seed 测试和单镜头长视频的实测数据，另有音画同步到最终导出的实操细节，适合直接照着做。",
   "picks": [
     {
-      "title": "Edit on Your Phone Without Losing the Story: The Four-Pass Cut I Teach",
-      "url": "https://medium.com/@smartdigi55/edit-on-your-phone-without-losing-the-story-the-four-pass-cut-i-teach-3fd8d1cc07dc?source=rss------video_production-5",
-      "why": "手机剪辑不丢故事的“四遍剪辑法”，适合直接套用到短片和口播。",
-      "id": "84f0c8117f60f4af"
+      "title": "How Do You Organize and Manage Footage Before Editing?",
+      "url": "https://roohdaarie.medium.com/how-do-you-organize-and-manage-footage-before-editing-9e7889663147?source=rss------post_production-5",
+      "why": "剪辑前如何归档、命名和筛选素材的流程，能直接减少后期返工。",
+      "id": "a69e59b327331148"
     },
     {
-      "title": "Editing YouTube Shorts & Reels for 3-Second Hook Retention",
-      "url": "https://medium.com/@BLVcreatives/editing-youtube-shorts-reels-for-3-second-hook-retention-12771382f685?source=rss------video_editing-5",
-      "why": "拆解 Shorts/Reels 前3秒留人节奏，剪辑师可直接用来改开头。",
-      "id": "308910a2d3bcf45c"
+      "title": "豆包工作接入剪映插件实现一句话剪辑视频",
+      "url": "https://www.woshipm.com/ai/6502216.html",
+      "why": "用豆包工作+剪映插件一句话出片的完整演示，适合作为自动化剪辑的入门模板。",
+      "id": "0755764463a0891c"
     },
     {
       "title": "我把编剧、导演、制片、剪辑，都装进了豆包工作",
       "url": "https://www.woshipm.com/ai/6502812.html",
-      "why": "中文实操：用豆包工作串起编剧、导演、制片、剪辑的AI协作流程。",
+      "why": "中文实操：把编剧、导演、制片、剪辑四个角色都塞进豆包工作的多智能体流水线。",
       "id": "2ad9801860674b45"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把提示词写成镜头描述，是AI视频里最直接的“导演语言”训练。",
+      "why": "讲清如何把分镜意图写成镜头描述提示词，是 AI 视频导演化最核心的一步。",
       "id": "87a34c0e0b39e005"
     },
     {
-      "title": "The Monitor Is a Storytelling Tool",
-      "url": "https://ankushkumarvideodirector.medium.com/the-monitor-is-a-storytelling-tool-c3fae48caa9a?source=rss------filmmaking-5",
-      "why": "从监视器视角讲现场判断，帮助理解镜头选择和表演捕捉。",
-      "id": "690fb8105f3544f1"
+      "title": "Stop Prompting Claude for Videos. Give It a Director",
+      "url": "https://medium.com/cross-commit/stop-prompting-claude-for-videos-give-it-a-director-af6f5ca1195b?source=rss------ai_video-5",
+      "why": "别再让 Claude 直接生成视频，而是先给它一个「导演」角色设定再开工。",
+      "id": "7c1333928bec84d4"
+    },
+    {
+      "title": "How to Write a Shot List for an AI Video Model",
+      "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
+      "why": "面向 AI 视频模型的 shot list 写法，把景别、运镜、时长逐条落到可执行提示。",
+      "id": "f08d2875189be053"
     },
     {
       "title": "The Prompt Is the Storyboard: How I Direct AI Video Scenes for Gulf Brands",
       "url": "https://medium.com/@yehyamofed/the-prompt-is-the-storyboard-how-i-direct-ai-video-scenes-for-gulf-brands-1088eb7916bc?source=rss------video_production-5",
-      "why": "把提示词当分镜脚本，示范如何为品牌AI视频逐场景导演。",
+      "why": "把提示词当分镜来写，商业项目里保证场景连贯与品牌一致的方法。",
       "id": "163b87eae2b40afb"
     },
     {
-      "title": "10 Tips to Master AI Prompting Like a Professional",
-      "url": "https://medium.com/@slc168/10-tips-to-master-ai-prompting-like-a-professional-f476ef0238f4?source=rss------prompt_engineering-5",
-      "why": "10条提示词习惯，适合系统提升AI创作与编辑效率。",
-      "id": "99ecf836d6f54681"
+      "title": "Prompt Engineering for Production: Structure, Examples, and Testing",
+      "url": "https://medium.com/@vyomgoyal2004/prompt-engineering-for-production-structure-examples-and-testing-597914cc7c02?source=rss------prompt_engineering-5",
+      "why": "生产级提示词工程的结构化写法与测试方法，适合团队沉淀提示词资产。",
+      "id": "7d54ca055f6d24f5"
     },
     {
-      "title": "Day 23/28 Days of AI Art: Create a Character’s Space",
-      "url": "https://medium.com/@k_abney/day-23-28-days-of-ai-art-create-a-characters-space-fb006dff6f5f?source=rss------ai_art-5",
-      "why": "用角色空间搭建练习AI美术一致性，适合做角色设定和场景延展。",
-      "id": "cfc2791fba6ae6ef"
+      "title": "How to Direct a 25-Second Single-Take New Year 2027 AI Video Over NYC (Prompt, Cost & Model Test)",
+      "url": "https://aiadvances.org/how-to-direct-a-25-second-single-take-new-year-2027-ai-video-over-nyc-prompt-cost-model-test-af7259b68e5d?source=rss------prompt_engineering-5",
+      "why": "25 秒单镜头长视频的提示词、成本与模型对比实测，可当长镜头预演参考。",
+      "id": "0f38191c767c1f84"
     },
     {
-      "title": "How to Keep Characters and Audio Consistent Across Multi-Shot AI Videos (A Practical Multimodal…",
-      "url": "https://medium.com/@teeniewang1992/how-to-keep-characters-and-audio-consistent-across-multi-shot-ai-videos-a-practical-multimodal-3355b72c3553?source=rss------ai_video-5",
-      "why": "解决多镜头AI视频的角色与音频连续性，是系列化短片的关键教程。",
-      "id": "c51387c88a135eba"
-    },
-    {
-      "title": "电商千万级卖家：AI 外星人带货剧情怎么写？（附开源 Skill）",
-      "url": "https://www.woshipm.com/ai/6517714.html",
-      "why": "中文案例+开源Skill，讲清AI外星人带货剧情怎么写。",
-      "id": "d8d4d6f57f4929e2"
+      "title": "How to Sync Audio and Video Through the Final Export",
+      "url": "https://danielcolestudio.medium.com/how-to-sync-audio-and-video-through-the-final-export-b45b99f87eb0?source=rss------video_production-5",
+      "why": "音画同步一直对到最终导出的操作细节，是成片交付阶段最容易踩的坑。",
+      "id": "eb8c0a19d674912f"
     }
   ]
 }
