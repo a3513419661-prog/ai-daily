@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-29",
-  "summary": "今天可重点学习 AI 视频的“导演化”写法：把运镜、景别和镜头描述写进提示词，再用分镜与镜头清单先规划后生成。剪辑侧有两篇可落地的方法，分别来自混合模式导致的画面发灰问题和“指着画面改剪辑”的交互式工作流；创作侧则强调，短故事和单点创意比堆工具更重要。",
+  "date": "2026-12-30",
+  "summary": "今天的实操干货集中在三块：剪辑上怎么判断切点、以及 AI 视频的收尾节奏；导演层面把镜头描述和提示词当成同一门语言来写，再用灯光和镜头配合来定调；分镜则给出可直接照抄的镜头清单写法，以及提升多镜头画面差异度的网格提示法。AI 创作侧补了提示词工程基础和一套中文的零成本项目复盘，适合照着改自己的流程。",
   "picks": [
     {
-      "title": "Screen Blend at 100% Is Why Your 4K Footage Looks Like Fog",
-      "url": "https://medium.com/@weezzlery/screen-blend-at-100-is-why-your-4k-footage-looks-like-fog-4652449590f8?source=rss------color_grading-5",
-      "why": "讲清 Screen 混合模式到 100% 为什么让 4K 素材发灰，可直接用于后期排查与调色。",
-      "id": "aaff9399f01bf063"
+      "title": "Hold the Last Frame of Your AI Video Two Seconds Longer",
+      "url": "https://medium.com/@metachain.art/hold-the-last-frame-of-your-ai-video-two-seconds-longer-7df94e305b3e?source=rss------video_production-5",
+      "why": "AI 视频结尾多停两秒的小技巧，直接改善成片的收尾观感与情绪落地。",
+      "id": "77159831c99772f6"
     },
     {
-      "title": "AI Creator Today: Stop Describing the Edit. Point at It.",
-      "url": "https://medium.com/@themontubaruah/ai-creator-today-stop-describing-the-edit-point-at-it-47b3a0394908?source=rss------video_editing-5",
-      "why": "介绍“别描述剪辑，直接指着画面改”的 AI 剪辑工作流，实操性强。",
-      "id": "b3bbadbcfaf04752"
+      "title": "How Do You Know When to Cut a Shot?",
+      "url": "https://roohdaarie.medium.com/how-do-you-know-when-to-cut-a-shot-095d04f1358e?source=rss------post_production-5",
+      "why": "讲清楚判断该不该切的依据，是剪辑节奏最值得反复练的基本功。",
+      "id": "ab2598004819aa2c"
     },
     {
-      "title": "CinePrompt AI Director: How to Write AI Video Prompts for a Moving Camera",
-      "url": "https://medium.com/@aitoolsarena_71798/cineprompt-ai-director-how-to-write-ai-video-prompts-for-a-moving-camera-e87625233a15?source=rss------filmmaking-5",
-      "why": "专门讲如何为移动镜头写 AI 视频提示词，覆盖运镜语言。",
-      "id": "9c52d3d74f6b8e74"
+      "title": "我把编剧、导演、制片、剪辑，都装进了豆包工作",
+      "url": "https://www.woshipm.com/ai/6502812.html",
+      "why": "中文实操复盘，把编剧、导演、剪辑装进豆包工作，可直接照搬的流程思路。",
+      "id": "2ad9801860674b45"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把“提示词即导演”拆成可执行的镜头描述写法，适合 AI 影视化。",
+      "why": "把镜头描述当导演指令来写提示词，是 AI 视频电影感的核心方法论。",
       "id": "87a34c0e0b39e005"
     },
     {
-      "title": "Which Camera Lens Should You Use for Different Movie Genres?",
-      "url": "https://medium.com/@ramnalla.aws/which-camera-lens-should-you-use-for-different-movie-genres-97e8c5f681db?source=rss------cinematography-5",
-      "why": "按影片类型讲镜头选择，补足镜头语言与视觉判断。",
-      "id": "a08d591c649ec7f9"
-    },
-    {
-      "title": "FlexBoard 3.0: Direct First, Then Generate — A Five-Step Cut-by-Cut Storyboard Workflow",
-      "url": "https://medium.com/@jinseoleedrama/flexboard-3-0-direct-first-then-generate-a-five-step-cut-by-cut-storyboard-workflow-c4e83b86ff9b?source=rss------filmmaking-5",
-      "why": "五步逐镜头分镜工作流，强调先导演再生成。",
-      "id": "a9efe87b52e9683f"
+      "title": "Lighting and Lens Work Together",
+      "url": "https://rohitassistantlightman.medium.com/lighting-and-lens-work-together-f2f75e54020f?source=rss------filmmaking-5",
+      "why": "讲透灯光与镜头焦段的配合关系，能直接套用到实拍和 AI 生成画面。",
+      "id": "e8b525e98a72ee39"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "教你为 AI 视频模型写镜头清单，生成前先把分镜落到表格。",
+      "why": "给 AI 视频模型写镜头清单的模板化写法，开工前就能抄。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "Your AI Story Reel Does Not Need Better Tools — It Needs a Smaller Story",
-      "url": "https://medium.com/@muhiburrehmankhalid/your-ai-story-reel-does-not-need-better-tools-it-needs-a-smaller-story-aabe2f91aa00?source=rss------ai_video-5",
-      "why": "指出 AI 故事短片的问题常不在工具，而在故事太大，给出收缩故事的方法。",
-      "id": "1860d7256c52d132"
+      "title": "A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct",
+      "url": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/",
+      "why": "一个网格提示词让 Gemini 分镜镜头差异度提升 1.57 倍，可验证的技巧。",
+      "id": "6ad2db64ba6bbea5"
     },
     {
-      "title": "How Can You Turn One Idea Into a Short AI Video Without Wasting Credits?",
-      "url": "https://medium.com/@skyhuangmax/how-can-you-turn-one-idea-into-a-short-ai-video-without-wasting-credits-6714caf6860a?source=rss------ai_video-5",
-      "why": "从一个想法到短 AI 视频的省积分流程，适合控制生成成本。",
-      "id": "96888c2b8f6975ff"
+      "title": "Claude 101: Mastering Prompt Engineering",
+      "url": "https://natigmamishov.medium.com/claude-101-mastering-prompt-engineering-417c4b6c5884?source=rss------prompt_engineering-5",
+      "why": "提示词工程入门系统梳理，适合补基础、统一团队写法。",
+      "id": "ff53a142d3766346"
     },
     {
-      "title": "How to Write Better AI Image Prompts And Actually Generate That You Want",
-      "url": "https://asifaazad0.medium.com/how-to-write-better-ai-image-prompts-and-actually-generate-the-you-want-8efbd2ab3c2d?source=rss------prompt_engineering-5",
-      "why": "系统讲如何写更有效的 AI 图像提示词，并真正生成想要的结果。",
-      "id": "c380ac5045eeb96f"
+      "title": "普通人怎么用 AI 接住元旦春节大流量？我的 0 成本「新年画坊」3 天上线全复盘",
+      "url": "https://www.woshipm.com/ai/6519390.html",
+      "why": "中文全复盘，普通人零成本 3 天上线一个 AI 内容小项目的完整路径。",
+      "id": "f7b8ad99169b2389"
+    },
+    {
+      "title": "How to Turn Text into Videos with AI Using Fliki (Beginner Guide)",
+      "url": "https://medium.com/@lydia9picks/how-to-turn-text-into-videos-with-ai-using-fliki-beginner-guide-254dd2a3ca6c?source=rss------ai_video-5",
+      "why": "新手向 AI 文本转视频教程，步骤完整可跟做。",
+      "id": "a0fd314ff2338533"
     }
   ]
 }
