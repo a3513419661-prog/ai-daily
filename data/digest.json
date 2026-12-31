@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-30",
-  "summary": "今天的实操干货集中在三块：剪辑上怎么判断切点、以及 AI 视频的收尾节奏；导演层面把镜头描述和提示词当成同一门语言来写，再用灯光和镜头配合来定调；分镜则给出可直接照抄的镜头清单写法，以及提升多镜头画面差异度的网格提示法。AI 创作侧补了提示词工程基础和一套中文的零成本项目复盘，适合照着改自己的流程。",
+  "date": "2026-12-31",
+  "summary": "今天的内容集中在「把 AI 真正用进片子」的实操环节：如何写镜头描述和镜头清单让 AI 视频可控、如何用豆包工作把编剧到剪辑串成一条流水线，以及提示词、声音简报、A/B 对比提示词这些能立刻上手的小方法。剪辑和分镜部分以工作流示范为主，适合照着做一遍再改自己的项目。",
   "picks": [
-    {
-      "title": "Hold the Last Frame of Your AI Video Two Seconds Longer",
-      "url": "https://medium.com/@metachain.art/hold-the-last-frame-of-your-ai-video-two-seconds-longer-7df94e305b3e?source=rss------video_production-5",
-      "why": "AI 视频结尾多停两秒的小技巧，直接改善成片的收尾观感与情绪落地。",
-      "id": "77159831c99772f6"
-    },
-    {
-      "title": "How Do You Know When to Cut a Shot?",
-      "url": "https://roohdaarie.medium.com/how-do-you-know-when-to-cut-a-shot-095d04f1358e?source=rss------post_production-5",
-      "why": "讲清楚判断该不该切的依据，是剪辑节奏最值得反复练的基本功。",
-      "id": "ab2598004819aa2c"
-    },
     {
       "title": "我把编剧、导演、制片、剪辑，都装进了豆包工作",
       "url": "https://www.woshipm.com/ai/6502812.html",
-      "why": "中文实操复盘，把编剧、导演、剪辑装进豆包工作，可直接照搬的流程思路。",
+      "why": "把编剧、导演、制片、剪辑塞进一个豆包工作流的完整示范，可拆开复用于自己的短片项目。",
       "id": "2ad9801860674b45"
+    },
+    {
+      "title": "AI大睡理论：终于对视频剪辑动手了",
+      "url": "https://www.woshipm.com/ai/6520240.html",
+      "why": "从剪辑视角谈 AI 介入节奏与素材处理，能直接对照自己的粗剪流程做改造。",
+      "id": "64f5f1e40ae9177c"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "把镜头描述当导演指令来写提示词，是 AI 视频电影感的核心方法论。",
+      "why": "提示词即导演：教你把镜头描述写成可拍的景别、机位、运动与光线，是 AI 视频的底层写法。",
       "id": "87a34c0e0b39e005"
     },
     {
-      "title": "Lighting and Lens Work Together",
-      "url": "https://rohitassistantlightman.medium.com/lighting-and-lens-work-together-f2f75e54020f?source=rss------filmmaking-5",
-      "why": "讲透灯光与镜头焦段的配合关系，能直接套用到实拍和 AI 生成画面。",
-      "id": "e8b525e98a72ee39"
+      "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+      "url": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
+      "why": "实测让 AI 自己当导演完成一部跨年动画，能看到创意分派与人工把关的分工边界。",
+      "id": "1bca84ef6c77ad92"
+    },
+    {
+      "title": "Framing a Simple Moment",
+      "url": "https://ankushkumarvideodirector.medium.com/framing-a-simple-moment-5f9c83d525b8?source=rss------filmmaking-5",
+      "why": "用一个简单瞬间讲清构图与取景的取舍，是镜头语言的基础练习素材。",
+      "id": "6936bdb06c8a9b28"
     },
     {
       "title": "How to Write a Shot List for an AI Video Model",
       "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "给 AI 视频模型写镜头清单的模板化写法，开工前就能抄。",
+      "why": "给 AI 视频模型写镜头清单的具体格式与字段，可直接当模板套用。",
       "id": "f08d2875189be053"
     },
     {
-      "title": "A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct",
-      "url": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/",
-      "why": "一个网格提示词让 Gemini 分镜镜头差异度提升 1.57 倍，可验证的技巧。",
-      "id": "6ad2db64ba6bbea5"
+      "title": "测完 TapNow 画布小程序，我发现了 AI 拍片的新玩法。。。",
+      "url": "https://www.woshipm.com/ai/6520249.html",
+      "why": "TapNow 画布小程序实测，展示用画布串起镜头与素材的 AI 拍片新流程。",
+      "id": "83b38b2d5d31d7f7"
     },
     {
-      "title": "Claude 101: Mastering Prompt Engineering",
-      "url": "https://natigmamishov.medium.com/claude-101-mastering-prompt-engineering-417c4b6c5884?source=rss------prompt_engineering-5",
-      "why": "提示词工程入门系统梳理，适合补基础、统一团队写法。",
-      "id": "ff53a142d3766346"
+      "title": "Write Down What We Should Hear: Briefing Sound in AI-Generated Video Clips",
+      "url": "https://medium.com/@heriona888/write-down-what-we-should-hear-briefing-sound-in-ai-generated-video-clips-250b906b407d?source=rss------ai_video-5",
+      "why": "把「应该听到什么」写进 AI 视频简报，补齐多数人只顾画面不顾声音的短板。",
+      "id": "d756fbab96d5b034"
     },
     {
-      "title": "普通人怎么用 AI 接住元旦春节大流量？我的 0 成本「新年画坊」3 天上线全复盘",
-      "url": "https://www.woshipm.com/ai/6519390.html",
-      "why": "中文全复盘，普通人零成本 3 天上线一个 AI 内容小项目的完整路径。",
-      "id": "f7b8ad99169b2389"
+      "title": "What Are the Common Prompt Engineering Mistakes Beginners Make?",
+      "url": "https://medium.com/@ready2wrkga/what-are-the-common-prompt-engineering-mistakes-beginners-make-e51fdd8f49c3?source=rss------prompt_engineering-5",
+      "why": "新手提示词常见误区归纳，适合自查最近几条出不了的 Prompt 卡在哪一步。",
+      "id": "96880f27764fea13"
     },
     {
-      "title": "How to Turn Text into Videos with AI Using Fliki (Beginner Guide)",
-      "url": "https://medium.com/@lydia9picks/how-to-turn-text-into-videos-with-ai-using-fliki-beginner-guide-254dd2a3ca6c?source=rss------ai_video-5",
-      "why": "新手向 AI 文本转视频教程，步骤完整可跟做。",
-      "id": "a0fd314ff2338533"
+      "title": "How to compare two AI video prompts without changing everything at once",
+      "url": "https://medium.com/@hello_74370/how-to-compare-two-ai-video-prompts-without-changing-everything-at-once-a172406feea7?source=rss------ai_video-5",
+      "why": "教一次只改一个变量来对比两条视频提示词，把调提示词变成可复现的实验。",
+      "id": "a2b6ba8f14ca3a6f"
     }
   ]
 }
