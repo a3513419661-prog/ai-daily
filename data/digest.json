@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-31",
-  "summary": "今天的内容集中在「把 AI 真正用进片子」的实操环节：如何写镜头描述和镜头清单让 AI 视频可控、如何用豆包工作把编剧到剪辑串成一条流水线，以及提示词、声音简报、A/B 对比提示词这些能立刻上手的小方法。剪辑和分镜部分以工作流示范为主，适合照着做一遍再改自己的项目。",
+  "date": "2027-01-01",
+  "summary": "今天能直接学到的是：用留存曲线反推剪辑点、用对白场景调出张力，以及把提示词当成分镜和导演指令来写镜头描述；同时也适合参考豆包工作串起编剧-导演-剪辑的实操工作流、上下文工程与固定提示句式，以及 ComfyUI 采样器与调度器的底层用法。",
   "picks": [
+    {
+      "title": "Your Shorts Retention Graph Is an Edit List",
+      "url": "https://medium.com/@BLVcreatives/your-shorts-retention-graph-is-an-edit-list-cc14cac71f88?source=rss------video_editing-5",
+      "why": "从 Shorts 留存曲线反推剪辑清单，直接教你剪节奏和删冗余。",
+      "id": "9571c9bf1f311b3a"
+    },
+    {
+      "title": "How Do You Edit a Dialogue Scene for Tension?",
+      "url": "https://roohdaarie.medium.com/how-do-you-edit-a-dialogue-scene-for-tension-7b0af8c67ae1?source=rss------video_editing-5",
+      "why": "拆解对白场景如何剪出张力，适合练剪辑节奏与情绪控制。",
+      "id": "07629588995bc09d"
+    },
     {
       "title": "我把编剧、导演、制片、剪辑，都装进了豆包工作",
       "url": "https://www.woshipm.com/ai/6502812.html",
-      "why": "把编剧、导演、制片、剪辑塞进一个豆包工作流的完整示范，可拆开复用于自己的短片项目。",
+      "why": "中文实操案例：把编剧、导演、制片、剪辑串进豆包工作流。",
       "id": "2ad9801860674b45"
-    },
-    {
-      "title": "AI大睡理论：终于对视频剪辑动手了",
-      "url": "https://www.woshipm.com/ai/6520240.html",
-      "why": "从剪辑视角谈 AI 介入节奏与素材处理，能直接对照自己的粗剪流程做改造。",
-      "id": "64f5f1e40ae9177c"
     },
     {
       "title": "Prompting Is Directing: How to Write Shot Descriptions for Cinematic AI Video",
       "url": "https://medium.com/@koboshi1989/prompting-is-directing-how-to-write-shot-descriptions-for-cinematic-ai-video-4052c313ca32?source=rss------ai_art-5",
-      "why": "提示词即导演：教你把镜头描述写成可拍的景别、机位、运动与光线，是 AI 视频的底层写法。",
+      "why": "把提示词写成镜头描述，直接对应导演化 AI 视频的现场语言。",
       "id": "87a34c0e0b39e005"
     },
     {
       "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
       "url": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
-      "why": "实测让 AI 自己当导演完成一部跨年动画，能看到创意分派与人工把关的分工边界。",
+      "why": "中文实测 MAGI-2.5，看 AI 自主当导演拍动画的流程与边界。",
       "id": "1bca84ef6c77ad92"
     },
     {
-      "title": "Framing a Simple Moment",
-      "url": "https://ankushkumarvideodirector.medium.com/framing-a-simple-moment-5f9c83d525b8?source=rss------filmmaking-5",
-      "why": "用一个简单瞬间讲清构图与取景的取舍，是镜头语言的基础练习素材。",
-      "id": "6936bdb06c8a9b28"
+      "title": "The Prompt Is the Storyboard: How I Direct AI Video Scenes for Gulf Brands",
+      "url": "https://medium.com/@yehyamofed/the-prompt-is-the-storyboard-how-i-direct-ai-video-scenes-for-gulf-brands-1088eb7916bc?source=rss------video_production-5",
+      "why": "把提示词当分镜脚本用，讲清楚如何为 AI 视频写场景调度。",
+      "id": "163b87eae2b40afb"
     },
     {
-      "title": "How to Write a Shot List for an AI Video Model",
-      "url": "https://medium.com/@hytonexu/how-to-write-a-shot-list-for-an-ai-video-model-7e0cc67565b5?source=rss------ai_video-5",
-      "why": "给 AI 视频模型写镜头清单的具体格式与字段，可直接当模板套用。",
-      "id": "f08d2875189be053"
+      "title": "How to Turn a Screenplay Into a Storyboard: A Practical Guide for Filmmakers",
+      "url": "https://medium.com/@arpitcoder25/how-to-turn-a-screenplay-into-a-storyboard-a-practical-guide-for-filmmakers-e1fef06978c3?source=rss------screenwriting-5",
+      "why": "从剧本到分镜的实用步骤，可直接迁移到 AI 视频前期规划。",
+      "id": "a2b5b5bc85f008ec"
     },
     {
-      "title": "测完 TapNow 画布小程序，我发现了 AI 拍片的新玩法。。。",
-      "url": "https://www.woshipm.com/ai/6520249.html",
-      "why": "TapNow 画布小程序实测，展示用画布串起镜头与素材的 AI 拍片新流程。",
-      "id": "83b38b2d5d31d7f7"
+      "title": "Context Engineering: Why Prompting Matters Less Than Context Shaping",
+      "url": "https://medium.com/@yhimanshu22/context-engineering-why-prompting-matters-less-than-context-shaping-e7fbc9e7c8d2?source=rss------prompt_engineering-5",
+      "why": "从“写提示词”升级到“做上下文工程”，提升复杂创作任务稳定性。",
+      "id": "7ed0a41f690e6a08"
     },
     {
-      "title": "Write Down What We Should Hear: Briefing Sound in AI-Generated Video Clips",
-      "url": "https://medium.com/@heriona888/write-down-what-we-should-hear-briefing-sound-in-ai-generated-video-clips-250b906b407d?source=rss------ai_video-5",
-      "why": "把「应该听到什么」写进 AI 视频简报，补齐多数人只顾画面不顾声音的短板。",
-      "id": "d756fbab96d5b034"
+      "title": "Five More Lines I Add to AI Requests",
+      "url": "https://medium.com/@hectormaxwell/five-more-lines-i-add-to-ai-requests-3cffd494e80e?source=rss------prompt_engineering-5",
+      "why": "五个可直接抄用的补充句式，适合快速优化 AI 请求质量。",
+      "id": "8e05acb425de9579"
     },
     {
-      "title": "What Are the Common Prompt Engineering Mistakes Beginners Make?",
-      "url": "https://medium.com/@ready2wrkga/what-are-the-common-prompt-engineering-mistakes-beginners-make-e51fdd8f49c3?source=rss------prompt_engineering-5",
-      "why": "新手提示词常见误区归纳，适合自查最近几条出不了的 Prompt 卡在哪一步。",
-      "id": "96880f27764fea13"
-    },
-    {
-      "title": "How to compare two AI video prompts without changing everything at once",
-      "url": "https://medium.com/@hello_74370/how-to-compare-two-ai-video-prompts-without-changing-everything-at-once-a172406feea7?source=rss------ai_video-5",
-      "why": "教一次只改一个变量来对比两条视频提示词，把调提示词变成可复现的实验。",
-      "id": "a2b6ba8f14ca3a6f"
+      "title": "ComfyUI Samplers and Schedulers Guide: Presets, Shift, Math",
+      "url": "https://medium.com/@furkangozukara/comfyui-samplers-and-schedulers-guide-presets-shift-math-f4a8815873dc?source=rss------generative_ai-5",
+      "why": "系统讲 ComfyUI 采样器与调度器，适合补 AI 视频/图像工作流底层。",
+      "id": "859f0b2203488996"
     }
   ]
 }
